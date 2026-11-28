@@ -5,7 +5,7 @@ Suomenkielinen affiliate-sivusto, joka vertailee Suomessa myytäviä tekstiilipe
 ## Tekniikka ja julkaisu
 
 - **Astro 7**, `@astrojs/sitemap`, Tailwind 4 (Vite-plugin). Pääosa tyyleistä on käsin kirjoitettua CSS:ää tiedostossa `src/styles/site.css` (sama kuin painepesurit.fi:ssä).
-- Node 22 (nvm: `~/.nvm/versions/node/v22.23.2`). Dev-palvelin: `.claude/launch.json` → `tekstiilipesuri-dev`, portti 4331 (painepesurit.fi käyttää porttia 4321).
+- Node 22 (nvm, `~/.nvm`; ota käyttöön `source ~/.nvm/nvm.sh && nvm use 22`, uusi kone 2026-11-28). Dev-palvelin: `.claude/launch.json` → `tekstiilipesuri-dev`, portti 4331 (painepesurit.fi käyttää porttia 4321).
 - **Kanoninen domain on `https://tekstiilipesuri.com`.** `site` tiedostossa `astro.config.mjs` on oltava sama kuin domain, jolta sisältö tarjoillaan.
 - **GitHub:** `Wibah/Tekstiilipesuri` (yksityinen), päähaara `main` (luotu 2026-10-05).
 - **Vercel:** projekti `tekstiilipesuri` (Ville Hinkkanen's projects, luotu 2026-10-10). Jokainen push `main`-haaraan julkaisee osoitteeseen https://tekstiilipesuri.com (ja esikatseluun tekstiilipesuri.vercel.app), joten aja `npm run build` ennen pushia.

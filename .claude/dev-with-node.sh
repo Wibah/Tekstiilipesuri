@@ -1,3 +1,5 @@
 #!/bin/zsh
-export PATH="$HOME/.nvm/versions/node/v22.23.2/bin:$PATH"
+export NVM_DIR="$HOME/.nvm"
+. "$NVM_DIR/nvm.sh"
+nvm use 22 >/dev/null
 exec npm run dev -- --host --port 4331
