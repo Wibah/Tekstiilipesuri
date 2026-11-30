@@ -56,7 +56,7 @@ const ukk = [
 	<main class="article-layout">
 		<Murupolku polku={[{ nimi: 'Etusivu', sivu: '/' }, { nimi: 'Kärcher-tekstiilipesurit', sivu: '/karcher-tekstiilipesurit/' }]} />
 		<TuoteSchema tuote={suositus} />
-		<TuoteHero tuote={suositus} otsikko="Kärcher tekstiilipesurit – kaikki mallit ja hinnat 2026" yla="Kärcher · Koko mallisto" merkinta="Suosituksemme">
+		<TuoteHero tuote={suositus} otsikko="Kärcher tekstiilipesurit – kaikki mallit ja hinnat 2026" merkinta="Suosituksemme">
 			<p>Kärcher myy Suomessa kahta tekstiilipesurisarjaa. SE-sarja on kotikäyttöön, ja Kärcher.comissa on nyt myynnissä {myynnissaKoti.length} SE-mallia hintaan {hintavali(myynnissaKoti)}. Puzzi-sarja on ammattikäyttöön, ja Puzzeja vuokraavat myös vuokraamot.</p>
 			<p>Suosittelemme useimpiin koteihin Kärcher {suositus.nimi} -mallia. Se painaa {luku(t.painoKg!)} kg, pesee sohvan ja auton penkit, ja lattiasuulakkeella pesee myös pienen maton.</p>
 		</TuoteHero>

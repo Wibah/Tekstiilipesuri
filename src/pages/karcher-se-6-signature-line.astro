@@ -43,7 +43,7 @@ const ukk = [
 	<main class="article-layout">
 		<Murupolku polku={[{ nimi: 'Etusivu', sivu: '/' }, { nimi: 'Kärcher', sivu: '/karcher-tekstiilipesurit/' }, { nimi: 'Kärcher SE 6 Signature Line', sivu: mallisivut['SE 6'] }]} />
 		<TuoteSchema tuote={suositus} />
-		<TuoteHero tuote={suositus} otsikko="Kärcher SE 6 Signature Line -tekstiilipesuri" yla="Kärcher · Tekstiilipesuri ja märkä-kuivaimuri" merkinta="Signature Line">
+		<TuoteHero tuote={suositus} otsikko="Kärcher SE 6 Signature Line -tekstiilipesuri" merkinta="Signature Line">
 			<p>Kärcher SE 6 Signature Line on Kärcherin kotikäyttöön tarkoitettu tekstiilipesuri, joka toimii myös märkä-kuivaimurina. Sen teho on {luku(t.tehoW!)} W, kummankin säiliön tilavuus on {luku(t.puhdasvesiL!)} litraa, ja se painaa {luku(t.painoKg!)} kg. Laite pesee matot, sohvat ja auton penkit.</p>
 			<p>SE 6 maksaa {kauppa(suositus)} {euroa(suositus.hinta!)}{alennus ? ` (ennen ${euroa(suositus.hintaEnnenAlennusta!)})` : ''}. Mukana tulee litra RM 519 -pesuainetta, kun SE 5:n mukana sitä on 100 ml.</p>
 		</TuoteHero>

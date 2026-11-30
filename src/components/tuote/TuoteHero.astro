@@ -6,11 +6,10 @@ import { luku, akkukayttoinen, type Tuote } from '../../lib/tuotteet';
 interface Props {
 	tuote: Tuote;
 	otsikko: string;
-	yla: string;
 	merkinta?: string;
 }
 
-const { tuote, otsikko, yla, merkinta } = Astro.props;
+const { tuote, otsikko, merkinta } = Astro.props;
 const t = tuote.tekniset;
 const avainluvut = [
 	{ nimi: 'Teho', arvo: t.tehoW, yksikko: 'W' },
@@ -22,7 +21,6 @@ const avainluvut = [
 <section class="tp-hero" id={tuote.id}>
 	<TuoteKuva merkinta={merkinta} kuva={tuote.kuva} alt={`${tuote.merkki} ${tuote.nimi} tekstiilipesuri`} />
 	<div>
-		<span class="tp-label">{yla}</span>
 		<h1>{otsikko}</h1>
 		<div class="tp-lede"><slot /></div>
 		<dl class="tp-avainluvut" style={`--sarakkeet: ${avainluvut.length}`}>

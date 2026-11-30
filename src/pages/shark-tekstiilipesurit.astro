@@ -52,7 +52,7 @@ const ukk = [
 	<main class="article-layout">
 		<Murupolku polku={[{ nimi: 'Etusivu', sivu: '/' }, { nimi: 'Shark-tekstiilipesurit', sivu: SIVU }]} />
 		<TuoteSchema tuote={px200} />
-		<TuoteHero tuote={px200} otsikko="Shark tekstiilipesuri – StainStriker ja StainForce" yla="Shark · Kannettavat mallit" merkinta="Suosituksemme">
+		<TuoteHero tuote={px200} otsikko="Shark tekstiilipesuri – StainStriker ja StainForce" merkinta="Suosituksemme">
 			<p>Shark myy Suomessa kolmea kannettavaa tekstiilipesuria tahrojen, sohvien, portaiden ja auton penkkien pesuun: johdolliset StainStriker PX200EUT ja StainStriker HairPro PX250EUT sekä akkukäyttöisen StainForce HX100EUT:n. Hinnat ovat nyt {euroa(Math.min(...hinnat))}–{euroa(Math.max(...hinnat))}.</p>
 			<p>Suosittelemme StainStriker PX200EUT:ta, koska {px200.hinta! <= Math.min(...hinnat) ? 'se on malleista edullisin ja ' : ''}Independent valitsi sen testissään (23.4.2026) parhaaksi nopeisiin tahroihin.</p>
 		</TuoteHero>

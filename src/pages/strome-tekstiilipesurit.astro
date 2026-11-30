@@ -53,7 +53,7 @@ const arviot = v('Arviot').replace(/^([\d.]+)\/5 \((\d+) arviota\)$/, (_, k, n) 
 	<main class="article-layout">
 		<Murupolku polku={[{ nimi: 'Etusivu', sivu: '/' }, { nimi: 'Ströme-tekstiilipesuri', sivu: SIVU }]} />
 		<TuoteSchema tuote={s} />
-		<TuoteHero tuote={s} otsikko="Ströme tekstiilipesuri – PowerClean 56A" yla="Ströme · Verkkokauppa.comin oma merkki" merkinta="Ströme">
+		<TuoteHero tuote={s} otsikko="Ströme tekstiilipesuri – PowerClean 56A" merkinta="Ströme">
 			<p>Ströme PowerClean 56A on Verkkokauppa.comin oman Ströme-merkin tekstiilipesuri mattojen, huonekalujen ja auton penkkien pesuun. Sen teho on {luku(t.tehoW!)} W, puhdasvesisäiliö {ml(t.puhdasvesiL!)} ja likavesisäiliö {ml(t.likavesiL!)}, ja se painaa {luku(t.painoKg!)} kg. Laitteessa on itsepuhdistus.</p>
 			<p>PowerClean 56A maksaa Verkkokauppa.comissa {euroa(s.hinta!)}, ja sitä myydään mustana ja valkoisena. PowerClean 56A on tällä hetkellä Verkkokauppa.comin ainoa Ströme-tekstiilipesuri.</p>
 		</TuoteHero>
