@@ -295,7 +295,7 @@ td:first-child { font-weight: 600; color: var(--vari-teksti-2); }
 /* Valkoinen sisältöpaneeli heron alla kuten ikkunanpesurobotti.fi:n etusivulla. */
 .es-paneeli { background: var(--vari-pinta); padding: 2.5rem; border-radius: 12px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03); }
 .es-sisalto { margin-top: 1rem; }
-.es-osio:first-child { margin-top: 2rem; }
+.es-osio:first-child { margin-top: 0; }
 .hero-cta + .es-kysymys { margin-top: 1.4rem; }
 .es-osio { margin-top: 3rem; }
 .es-otsikko { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
@@ -308,9 +308,6 @@ td:first-child { font-weight: 600; color: var(--vari-teksti-2); }
 .es-pikavalinnat { display: flex; flex-wrap: wrap; gap: 0.45rem; }
 .es-pikavalinnat a { background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.4); color: #fff; text-decoration: none; font-weight: 600; font-size: 0.92rem; padding: 0.4rem 0.9rem; border-radius: 999px; backdrop-filter: blur(4px); }
 .es-pikavalinnat a:hover { background: #fff; color: var(--vari-otsikko); }
-.es-luottamus { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--vari-viiva); border: 1px solid var(--vari-viiva); border-radius: 12px; overflow: hidden; }
-.es-luottamus div { background: #fff; padding: 0.85rem 1rem; font-size: 0.92rem; color: var(--vari-himmea); }
-.es-luottamus b { display: block; color: var(--vari-teksti); font-size: 1.15rem; }
 .es-merkit { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.7rem; margin-top: 1.2rem; }
 .es-merkki { border: 1px solid var(--vari-viiva); border-radius: 10px; padding: 0.75rem 0.85rem; text-decoration: none; background: #fff; }
 .es-merkki:hover { border-color: var(--vari-otsikko); }
@@ -376,8 +373,7 @@ footer { margin-top: 5rem; padding: 3rem 2rem 1.5rem 2rem; border-top: 1px solid
 
 /* Toplistan ja etusivun mobiilisäännöt: oltava perustyylien jälkeen, jotta ne voittavat. */
 @media (max-width: 768px) {
-	.es-luottamus, .es-kortit, .es-kortit-4, .es-opas { grid-template-columns: 1fr; }
-	.es-merkit { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+		.es-merkit { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 769px) and (max-width: 960px) {
 	.es-merkit { grid-template-columns: repeat(3, minmax(0, 1fr)); }
