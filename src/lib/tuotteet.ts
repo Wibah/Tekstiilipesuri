@@ -79,6 +79,14 @@ export const karcherComissa = (tt: Tuote[]) => tt.filter((t) => t.myynnissa && t
 export const versionimi = (t: Tuote) => t.nimi.replace(/\s*\*EU$/, '');
 
 // 389 → "389 €", 311.2 → "311,20 €"
+// Ostonapin teksti (Villen päätös 2026-11-30, kuten ikkunanpesurobotti.fi:ssä): "Siirry kauppaan", kun hinta näkyy,
+// "Katso tuotetiedot", kun nappi vie valmistajan tuotesivulle (vainTuotetiedot), ja "Katso hinta", kun hintaa ei näytetä.
+// Ei "Katso tarjous" -tekstiä, koska tarjous-sana edellyttää alennettua hintaa. Datan napinTeksti-kenttää ei käytetä.
+export function ostonappi(t: { hinta: number | null; vainTuotetiedot?: boolean }): string {
+	if (t.hinta != null) return 'Siirry kauppaan';
+	return t.vainTuotetiedot ? 'Katso tuotetiedot' : 'Katso hinta';
+}
+
 export function euroa(hinta: number): string {
 	const desimaalit = Number.isInteger(hinta) ? 0 : 2;
 	return new Intl.NumberFormat('fi-FI', {

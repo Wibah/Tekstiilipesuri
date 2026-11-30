@@ -1,5 +1,5 @@
 ---
-import { euroa, paiva, type Tuote } from '../../lib/tuotteet';
+import { euroa, paiva, ostonappi, type Tuote } from '../../lib/tuotteet';
 
 interface Props {
 	tuote: Tuote;
@@ -36,7 +36,7 @@ const alennus = tuote.hinta != null && tuote.hintaEnnenAlennusta != null && tuot
 			<span class="tp-ei-myynnissa">Ei tällä hetkellä myynnissä verkossa</span>
 		)}
 		<a class="tp-nappi" href={ostopaikka.url} target="_blank" rel={tuote.affiliate ? 'sponsored nofollow noopener' : 'nofollow noopener'}>
-			{tuote.myynnissa || tuote.vainTuotetiedot ? `${ostopaikka.napinTeksti} →` : 'Katso tuote valmistajan sivulla →'}
+			{tuote.myynnissa || tuote.vainTuotetiedot ? `${ostonappi(tuote)} →` : 'Katso tuote valmistajan sivulla →'}
 		</a>
 	</div>
 	<p class="tp-osto-huom">{tuote.nimi} · {tuote.vainTuotetiedot ? 'tiedot haettu' : 'hinta tarkistettu'} {paiva(tuote.haettu)}</p>

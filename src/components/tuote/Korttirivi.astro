@@ -4,7 +4,7 @@
 // (osto ja mallin oma sivu). Käytössä merkkisivuilla (Merkkikortit), etusivun toplistassa (ToplistaRivi) ja
 // mallisivujen vaihtoehdoissa (Tuotekortti). Kuvaton kortti näytetään ilman kuva-aluetta.
 import { Image } from 'astro:assets';
-import { euroa, luku, sailiot, akkukayttoinen, type Tuote } from '../../lib/tuotteet';
+import { euroa, luku, sailiot, akkukayttoinen, ostonappi, type Tuote } from '../../lib/tuotteet';
 
 interface Props {
 	tuote: Tuote;
@@ -37,7 +37,7 @@ const rivit = [
 	.filter(Boolean)
 	.map(iso);
 if (akkukayttoinen(t)) rivit.unshift(k.akkujanniteV != null ? `Akkukäyttöinen, ${luku(k.akkujanniteV)} V` : 'Akkukäyttöinen');
-const napinTeksti = t.myynnissa || t.vainTuotetiedot ? t.ostopaikka.napinTeksti : 'Katso tuote valmistajan sivulla';
+const napinTeksti = t.myynnissa || t.vainTuotetiedot ? ostonappi(t) : 'Katso tuote valmistajan sivulla';
 // Toisen napin teksti: annettu otsikko sellaisenaan, muuten merkki ja mallinimi.
 const sivunNimi = otsikkoAnnettu ?? `${t.merkki} ${t.nimi}`;
 // Mallisivulla oleva malli linkitetään sivulle, muuten kohtaan sivulla (kortin id on tuotteen id).
