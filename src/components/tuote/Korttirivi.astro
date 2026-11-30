@@ -38,7 +38,8 @@ const rivit = [
 	.map(iso);
 if (akkukayttoinen(t)) rivit.unshift(k.akkujanniteV != null ? `Akkukäyttöinen, ${luku(k.akkujanniteV)} V` : 'Akkukäyttöinen');
 const napinTeksti = t.myynnissa || t.vainTuotetiedot ? ostonappi(t) : 'Katso tuote valmistajan sivulla';
-// Toisen napin teksti: annettu otsikko sellaisenaan, muuten merkki ja mallinimi.
+// Toisen napin teksti on "Katso tiedot ja hinta" kuten ikkunanpesurobotti.fi:ssä (Villen päätös 2026-11-30).
+// Ruudunlukijalle nimetään myös malli: annettu otsikko sellaisenaan, muuten merkki ja mallinimi.
 const sivunNimi = otsikkoAnnettu ?? `${t.merkki} ${t.nimi}`;
 // Mallisivulla oleva malli linkitetään sivulle, muuten kohtaan sivulla (kortin id on tuotteen id).
 const linkki = sivu && ankkuri ? `${sivu}#${ankkuri}` : sivu;
@@ -67,7 +68,7 @@ const linkki = sivu && ankkuri ? `${sivu}#${ankkuri}` : sivu;
 			)}
 			<div class="mk-napit">
 				<a href={t.ostopaikka.url} target="_blank" rel={rel} class="mk-osta">{napinTeksti}</a>
-				{sivu && <a href={linkki} class="mk-tiedot">Katso {sivunNimi}</a>}
+				{sivu && <a href={linkki} class="mk-tiedot" aria-label={`Katso tiedot ja hinta: ${sivunNimi}`}>Katso tiedot ja hinta</a>}
 			</div>
 		</div>
 	</div>
