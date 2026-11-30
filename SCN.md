@@ -57,7 +57,7 @@ Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin
 | `/` | `/tekstiilipesurin-pesuaine/` | Pesuaine | Alas (tuki) |
 | `/` | `/karcher-tekstiilipesurit/` | Kärcher-opas → | Alas (tuki) |
 | `/` | `/karcher-se-3-compact/` | Kärcher SE 3 Compact | Sivuttain |
-| `/` | `/karcher-se-4-plus/` | SE 4:ssä | Sivuttain |
+| `/` | `/karcher-se-4-plus/` | SE 4 | Sivuttain |
 | `/` | `/karcher-puzzi-8-1/` | Puzzi 8/1 | Sivuttain |
 | `/` | `/akkukayttoinen-tekstiilipesuri/` | Akkukäyttöinen tekstiilipesuri Ei johtoa, joten sopii autoon ja paikkoihin ilman | Alas (tuki) |
 | `/` | `/tekstiilipesuri-vai-hoyrypesuri/` | tekstiilipesuri vai höyrypesuri | Alas (tuki) |

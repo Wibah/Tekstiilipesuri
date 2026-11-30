@@ -8,6 +8,7 @@
 // npm run hae:varusteet (Kärcherin feed ja varustesivujen Sopii-tekstit). Myynnistä poistuneita malleja ei mainita.
 import Layout from '../layouts/Layout.astro';
 import Murupolku from '../components/Murupolku.astro';
+import Otsikkonauha from '../components/Otsikkonauha.astro';
 import Ukk from '../components/Ukk.astro';
 import varusteet from '../data/varusteet/karcher-se.json';
 import { merkinTuotteet, euroa, paiva, mallisivut } from '../lib/tuotteet';
@@ -64,8 +65,7 @@ const ukk = [
 >
 	<main class="article-layout">
 		<Murupolku polku={[{ nimi: 'Etusivu', sivu: '/' }, { nimi: 'Kärcher', sivu: '/karcher-tekstiilipesurit/' }, { nimi: 'Varaosat', sivu: '/karcher-tekstiilipesuri-varaosat/' }]} />
-		<span class="tp-label">Opas</span>
-		<h1>Kärcher tekstiilipesuri varaosat ja lisävarusteet</h1>
+		<Otsikkonauha otsikko="Kärcher tekstiilipesuri varaosat ja lisävarusteet" />
 		<p>Kärcherin tekstiilipesuriin saa kahdenlaisia osia. Lisävarusteita, kuten suodattimia, suuttimia ja tukikahvan, myydään Kärcher.comin verkkokaupassa. Varaosat, kuten letkut, säiliöt ja tiivisteet, tilataan Kärcheriltä sähköpostilla tai ostetaan valtuutetusta huoltoliikkeestä. Kummassakin tapauksessa tarvitset laitteen tuotenumeron, joka on tyyppikilvessä.</p>
 
 		<h2>Näin tilaat Kärcherin varaosan</h2>

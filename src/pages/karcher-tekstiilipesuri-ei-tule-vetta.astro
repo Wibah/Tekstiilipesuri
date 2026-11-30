@@ -6,6 +6,7 @@
 // verkkoversioina 2026-10-11. Kirjoitettu tekstiilipesuri-writer-skillillä. Myynnistä poistuneita malleja ei mainita.
 import Layout from '../layouts/Layout.astro';
 import Murupolku from '../components/Murupolku.astro';
+import Otsikkonauha from '../components/Otsikkonauha.astro';
 import Ukk from '../components/Ukk.astro';
 
 const ohje = (id: string) => `https://s1.kaercher-media.com/documents/manuals/html/${id}/FI.html`;
@@ -49,8 +50,7 @@ const ukk = [
 >
 	<main class="article-layout">
 		<Murupolku polku={[{ nimi: 'Etusivu', sivu: '/' }, { nimi: 'Kärcher', sivu: '/karcher-tekstiilipesurit/' }, { nimi: 'Ei tule vettä', sivu: '/karcher-tekstiilipesuri-ei-tule-vetta/' }]} />
-		<span class="tp-label">Opas</span>
-		<h1>Kärcher tekstiilipesurista ei tule vettä – syyt ja korjaus</h1>
+		<Otsikkonauha otsikko="Kärcher tekstiilipesurista ei tule vettä – syyt ja korjaus" />
 		<p>Kun Kärcherin tekstiilipesurin suuttimesta ei tule vettä, Kärcherin käyttöohjeet listaavat syiksi seuraavat: puhdasvesisäiliö on tyhjä tai väärin paikallaan, säiliön pohjan suodatin on tukossa tai suutin ei ole kunnolla kiinni letkussa. Nämä kolme voit korjata itse. Jos mikään niistä ei auta, vika voi olla puhdistusainepumpussa, joka korjataan huollossa.</p>
 		<p>Ohjeet perustuvat nykyisten SE-mallien suomenkielisiin käyttöohjeisiin. Linkit malleittain ovat sivun lopun <a href="#kayttoohjeet">käyttöohjetaulukossa</a>.</p>
 

@@ -5,6 +5,7 @@
 // (tietopohja). SE 3-18:n käyntiajat Kärcherin käyttöohjeesta (BTA-5916492). Mallit ja luvut tuotedatasta.
 import Layout from '../layouts/Layout.astro';
 import Murupolku from '../components/Murupolku.astro';
+import Otsikkonauha from '../components/Otsikkonauha.astro';
 import Korttirivi from '../components/tuote/Korttirivi.astro';
 import Ukk from '../components/Ukk.astro';
 import { tuote, luku, euroa, mallisivut } from '../lib/tuotteet';
@@ -43,8 +44,7 @@ const ukk = [
 >
 	<main class="article-layout">
 		<Murupolku polku={[{ nimi: 'Etusivu', sivu: '/' }, { nimi: 'Auton penkkien pesu', sivu: SIVU }]} />
-		<span class="tp-label">Opas</span>
-		<h1>Auton penkkien pesu tekstiilipesurilla</h1>
+		<Otsikkonauha otsikko="Auton penkkien pesu tekstiilipesurilla" />
 		<p>Auton kangaspenkit ja tekstiilimatot pestään kannettavalla tekstiilipesurilla, jossa on pieni verhoilu- tai rakosuulake. Paras on akkukäyttöinen malli, koska autolla ei yleensä ole pistorasiaa lähellä. Brittiläisissä autotesteissä paras oli Bissell SpotClean Cordless, ja Kärcherin akkumalli SE 3-18 Compact sai hyvän arvion.</p>
 		<p>Imuroi auto ennen pesua, käytä vähän vaahtoavaa pesuainetta ja tee lopuksi vetoja pelkällä imulla, jotta penkit kuivuvat nopeammin.</p>
 

@@ -6,6 +6,7 @@
 // 16.3.2026, CAR Magazine 13.4.2026, io-tech 2022 (tietopohja).
 import Layout from '../layouts/Layout.astro';
 import Murupolku from '../components/Murupolku.astro';
+import Otsikkonauha from '../components/Otsikkonauha.astro';
 import Korttirivi from '../components/tuote/Korttirivi.astro';
 import Ukk from '../components/Ukk.astro';
 import { tuote, luku, euroa, mallisivut } from '../lib/tuotteet';
@@ -61,8 +62,7 @@ const ukk = [
 >
 	<main class="article-layout">
 		<Murupolku polku={[{ nimi: 'Etusivu', sivu: '/' }, { nimi: 'Akkukäyttöinen tekstiilipesuri', sivu: SIVU }]} />
-		<span class="tp-label">Vertailu</span>
-		<h1>Akkukäyttöinen tekstiilipesuri</h1>
+		<Otsikkonauha otsikko="Akkukäyttöinen tekstiilipesuri" />
 		<p>Akkukäyttöinen tekstiilipesuri toimii ilman johtoa, joten se sopii autoon, portaisiin ja paikkoihin, joissa pistorasia on kaukana. Tarkistamissamme suomalaisissa verkkokaupoissa on kotikäyttöön kolme akkukäyttöistä tekstiilipesurisarjaa: Kärcher SE 3-18 Compact, Bissell SpotClean Cordless ja Shark StainForce. Akku rajaa työn kokoa, sillä Kärcherin mukaan SE 3-18 toimii yhdellä latauksella noin 12–24 minuuttia akusta riippuen.</p>
 		<p>Valitse akkumalli, jos peset autoa tai tuoreita tahroja. Jos peset koko sohvan tai isoja mattoja, johdollinen malli on varmempi.</p>
 

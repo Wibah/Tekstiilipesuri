@@ -7,6 +7,7 @@
 import { getEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import Murupolku from '../components/Murupolku.astro';
+import Otsikkonauha from '../components/Otsikkonauha.astro';
 import PesuaineTaulu from '../components/tuote/PesuaineTaulu.astro';
 import Ukk from '../components/Ukk.astro';
 import { euroa, luku, paiva, paatuote, mallisivut } from '../lib/tuotteet';
@@ -63,8 +64,7 @@ const ukk = [
 >
 	<main class="article-layout">
 		<Murupolku polku={[{ nimi: 'Etusivu', sivu: '/' }, { nimi: 'Tekstiilipesurin pesuaine', sivu: '/tekstiilipesurin-pesuaine/' }]} />
-		<span class="tp-label">Opas</span>
-		<h1>Tekstiilipesuri pesuaine – mitkä aineet sopivat mihinkin pesureihin?</h1>
+		<Otsikkonauha otsikko="Tekstiilipesuri pesuaine – mitkä aineet sopivat mihinkin pesureihin?" />
 		<p>Tekstiilipesuriin laitetaan vähän vaahtoavaa tekstiilipesuainetta, joka on tehty juuri ruiskutus- ja imupesuun. Kärcherin kotikäyttöön tarkoitettuihin malleihin sopii RM 519 ({euroa(rm519.hinta!)} / litra) tai sen luonnollisista ainesosista valmistettu versio RM 519N ({euroa(rm519n.hinta!)} / litra). Puzzi-ammattilaitteisiin Kärcher myy RM 760 -pesuainetta tabletteina ja jauheena.</p>
 		<p>Tällä sivulla ovat kaikki Kärcher.comin tekstiilipesuaineet ja -hoitoaineet, niiden erot ja annostelu. Lopussa on vinkkejä siihen, miten pesuainetta käytetään niin, ettei kankaaseen jää jäämiä.</p>
 

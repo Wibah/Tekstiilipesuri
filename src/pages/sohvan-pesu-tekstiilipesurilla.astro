@@ -5,6 +5,7 @@
 // TM 22.2.2025, io-tech 2022). Mallit ja luvut tuotedatasta.
 import Layout from '../layouts/Layout.astro';
 import Murupolku from '../components/Murupolku.astro';
+import Otsikkonauha from '../components/Otsikkonauha.astro';
 import Korttirivi from '../components/tuote/Korttirivi.astro';
 import Ukk from '../components/Ukk.astro';
 import { merkinTuotteet, tuote, luku, euroa, mallisivut } from '../lib/tuotteet';
@@ -42,8 +43,7 @@ const ukk = [
 >
 	<main class="article-layout">
 		<Murupolku polku={[{ nimi: 'Etusivu', sivu: '/' }, { nimi: 'Sohvan pesu', sivu: SIVU }]} />
-		<span class="tp-label">Opas</span>
-		<h1>Sohvan pesu tekstiilipesurilla</h1>
+		<Otsikkonauha otsikko="Sohvan pesu tekstiilipesurilla" />
 		<p>Sohva pestään kannettavalla tekstiilipesurilla tai monitoimimallilla, jossa on verhoilusuulake. Laite ruiskuttaa veden ja pesuaineen seosta kankaaseen ja imee sen heti takaisin irronneen lian kanssa. Laitteeseen laitetaan vähän vaahtoavaa tekstiilipesuainetta. Ennen pesua sohva imuroidaan, pesumerkintä tarkistetaan ja ainetta kokeillaan piilossa olevaan kohtaan.</p>
 		<p>Tuoreet tahrat lähtevät yleensä hyvin, mutta vanhat rasvatahrat usein vain vaalenevat. Kangas jää kosteaksi, joten varaa aikaa kuivumiselle.</p>
 

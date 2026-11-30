@@ -1,50 +1,67 @@
 ---
+// Päävalikko ikkunanpesurobotti.fi:n Paavalikko.astron mukaan: aktiivinen osio korostetaan sivun polun perusteella.
+// Uusi sivu lisätään tämän tiedoston listoihin.
+const polku = Astro.url.pathname;
+const valikot = [
+	{
+		otsikko: 'Kärcher',
+		linkit: [
+			['/karcher-tekstiilipesurit/', 'Kaikki Kärcher-tekstiilipesurit'],
+			['/karcher-se-3-compact/', 'Kärcher SE 3 Compact'],
+			['/karcher-se-2/', 'Kärcher SE 2'],
+			['/karcher-se-4-plus/', 'Kärcher SE 4 Plus'],
+			['/karcher-se-5/', 'Kärcher SE 5'],
+			['/karcher-se-6-signature-line/', 'Kärcher SE 6 Signature Line'],
+			['/karcher-puzzi-8-1/', 'Kärcher Puzzi 8/1'],
+			['/karcher-tekstiilipesuri-varaosat/', 'Kärcher-varaosat'],
+			['/karcher-tekstiilipesuri-ei-tule-vetta/', 'Vianetsintä: ei tule vettä'],
+		],
+	},
+	{
+		otsikko: 'Bissell',
+		linkit: [
+			['/bissell-tekstiilipesurit/', 'Kaikki Bissell-tekstiilipesurit'],
+			['/bissell-spotclean-pro/', 'Bissell SpotClean Pro'],
+		],
+	},
+	{
+		otsikko: 'Muut merkit',
+		linkit: [
+			['/tefal-tekstiilipesurit/', 'Tefal'],
+			['/ryobi-tekstiilipesurit/', 'Ryobi'],
+			['/strome-tekstiilipesurit/', 'Ströme'],
+			['/shark-tekstiilipesurit/', 'Shark'],
+		],
+	},
+	{
+		otsikko: 'Oppaat',
+		linkit: [
+			['/sohvan-pesu-tekstiilipesurilla/', 'Sohvan pesu tekstiilipesurilla'],
+			['/maton-pesu-tekstiilipesurilla/', 'Maton pesu tekstiilipesurilla'],
+			['/auton-penkkien-pesu-tekstiilipesurilla/', 'Auton penkkien pesu'],
+			['/akkukayttoinen-tekstiilipesuri/', 'Akkukäyttöinen tekstiilipesuri'],
+			['/tekstiilipesurin-pesuaine/', 'Tekstiilipesurin pesuaine'],
+			['/tekstiilipesuri-vuokraus-vai-osto/', 'Vuokraa vai osta'],
+			['/tekstiilipesuri-vai-hoyrypesuri/', 'Tekstiilipesuri vai höyrypesuri'],
+		],
+	},
+];
 ---
 <header>
 	<a href="/" class="logo">🛋️ Tekstiilipesuri.com</a>
 	<button class="hamburger" id="navToggle" aria-label="Avaa valikko" aria-expanded="false" aria-controls="mainNav">
 		<span></span><span></span><span></span>
 	</button>
-	<nav id="mainNav">
-		<a href="/" class="nav-link">Etusivu</a>
-		<div class="dropdown">
-			<button class="dropbtn" aria-expanded="false">Kärcher ▾</button>
-			<div class="dropdown-content">
-				<a href="/karcher-tekstiilipesurit/">Kaikki Kärcher-tekstiilipesurit</a>
-				<a href="/karcher-se-3-compact/">Kärcher SE 3 Compact</a>
-				<a href="/karcher-se-2/">Kärcher SE 2</a>
-				<a href="/karcher-se-4-plus/">Kärcher SE 4 Plus</a>
-				<a href="/karcher-se-5/">Kärcher SE 5</a>
-				<a href="/karcher-se-6-signature-line/">Kärcher SE 6 Signature Line</a>
-				<a href="/karcher-puzzi-8-1/">Kärcher Puzzi 8/1</a>
-				<a href="/karcher-tekstiilipesuri-varaosat/">Kärcher-varaosat</a>
-				<a href="/karcher-tekstiilipesuri-ei-tule-vetta/">Vianetsintä: ei tule vettä</a>
+	<nav id="mainNav" aria-label="Päävalikko">
+		<a href="/" class:list={['nav-link', { 'nav-aktiivinen': polku === '/' }]}>Etusivu</a>
+		{valikot.map((v) => (
+			<div class="dropdown">
+				<button class:list={['dropbtn', { 'nav-aktiivinen': v.linkit.some(([url]) => url === polku) }]} aria-expanded="false">{v.otsikko} ▾</button>
+				<div class="dropdown-content">
+					{v.linkit.map(([url, nimi]) => <a href={url} class:list={{ 'nav-nykyinen': url === polku }}>{nimi}</a>)}
+				</div>
 			</div>
-		</div>
-		<div class="dropdown">
-			<button class="dropbtn" aria-expanded="false">Bissell ▾</button>
-			<div class="dropdown-content">
-				<a href="/bissell-tekstiilipesurit/">Kaikki Bissell-tekstiilipesurit</a>
-				<a href="/bissell-spotclean-pro/">Bissell SpotClean Pro</a>
-			</div>
-		</div>
-		<div class="dropdown">
-			<button class="dropbtn" aria-expanded="false">Muut merkit ▾</button>
-			<div class="dropdown-content">
-				<a href="/tefal-tekstiilipesurit/">Tefal</a>
-				<a href="/ryobi-tekstiilipesurit/">Ryobi</a>
-				<a href="/strome-tekstiilipesurit/">Ströme</a>
-				<a href="/shark-tekstiilipesurit/">Shark</a>
-			</div>
-		</div>
-		<div class="dropdown">
-			<button class="dropbtn" aria-expanded="false">Oppaat ▾</button>
-			<div class="dropdown-content">
-				<a href="/tekstiilipesurin-pesuaine/">Tekstiilipesurin pesuaine</a>
-				<a href="/tekstiilipesuri-vuokraus-vai-osto/">Vuokraa vai osta</a>
-				<a href="/tekstiilipesuri-vai-hoyrypesuri/">Tekstiilipesuri vai höyrypesuri</a>
-			</div>
-		</div>
+		))}
 	</nav>
 </header>
 

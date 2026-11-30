@@ -5,6 +5,7 @@
 // 2026-10-05 höyrypesuri.fi:n feedilaskennan kanssa). Kirjoitettu tekstiilipesuri-writer-skillillä (2026-10-05).
 import Layout from '../layouts/Layout.astro';
 import Murupolku from '../components/Murupolku.astro';
+import Otsikkonauha from '../components/Otsikkonauha.astro';
 import Ukk from '../components/Ukk.astro';
 import Korttirivi from '../components/tuote/Korttirivi.astro';
 import { paatuote, tuote, mallisivut } from '../lib/tuotteet';
@@ -47,8 +48,7 @@ const ukk = [
 >
 	<main class="article-layout">
 		<Murupolku polku={[{ nimi: 'Etusivu', sivu: '/' }, { nimi: 'Tekstiilipesuri vai höyrypesuri', sivu: '/tekstiilipesuri-vai-hoyrypesuri/' }]} />
-		<span class="tp-label">Vertailu</span>
-		<h1>Tekstiilipesuri vai höyrypesuri?</h1>
+		<Otsikkonauha otsikko="Tekstiilipesuri vai höyrypesuri?" />
 		<p>Tekstiilipesuri pesee kankaat: sohvat, nojatuolit, matot, patjat ja auton penkit. Höyrypesuri puhdistaa kovat pinnat, kuten laatat, saumat, lieden ja kylpyhuoneen. Jos haluat pestä sohvan tai maton, tarvitset tekstiilipesurin.</p>
 
 		<h2>Höyrypesuri vai tekstiilipesuri: ero lyhyesti</h2>

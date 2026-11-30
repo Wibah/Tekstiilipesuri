@@ -1,0 +1,40 @@
+/*
+ * Tekstiilipesuri.comin väripaletti, sama kuin ikkunanpesurobotti.fi:ssä (Villen pyyntö 2026-11-30: sivusto
+ * samanlaiseksi kuin ikkunanpesurobotti.fi). Kaikki sivut ja komponentit käyttävät näitä muuttujia, joten paletin
+ * voi vaihtaa tästä yhdestä tiedostosta. Älä kirjoita paletin värejä sivuille heksakoodeina.
+ * 60/30/10: tausta ja pinnat 60 %, otsikot ja teksti 30 %, korostus (linkit ja valikko) ja osta-nappi 10 %.
+ * Kaikkien tekstivärien kontrasti on vähintään 4,5:1 (ikkunanpesurobotti.fi:n saavutettavuuskorjaus 2026-10-09).
+ * Plussa- ja miinuslaatikoiden vihreä ja punainen sekä affiliate-ilmoituksen keltainen eivät kuulu palettiin.
+ */
+:root {
+	/* 60 %: taustat ja pinnat */
+	--vari-tausta: #f4f7fb;
+	--vari-pinta: #ffffff;
+
+	/* 30 %: otsikot ja teksti */
+	--vari-otsikko: #18447e;
+	--vari-teksti: #1e3553;
+	--vari-teksti-2: #2c4461;
+	--vari-teksti-3: #475d78;
+	--vari-heikko: #5b6b80;
+	--vari-himmea: #5f6f84; /* oli #94a3b8, kontrasti 2,56 → 5,13 (saavutettavuus 2026-10-09) */
+
+	/* Viivat ja vaaleat alueet */
+	--vari-viiva: #dce4ee;
+	--vari-viiva-vaalea: #eef2f7;
+	--vari-viiva-tumma: #c3cfdd;
+
+	/* 10 %: korostus eli linkit, valikko ja logo */
+	--vari-logo: #18447e;
+	--vari-korostus: #005ee6; /* oli #0066ff, kontrasti vaalealla taustalla 4,50 → 5,22 */
+	--vari-korostus-tumma: #0052cc;
+	--vari-korostus-vaalea: #e6eef9;
+	--vari-korostus-vaalein: #f0f5ff;
+	--vari-korostus-reuna: #b3d1ff;
+	--vari-korostus-rgb: 0, 94, 230;
+
+	/* 10 %: osta-napit */
+	--vari-osta: #15803d; /* oli #22c55e, valkoisen tekstin kontrasti 2,28 → 5,02 */
+	--vari-osta-hover: #166534;
+	--vari-osta-rgb: 21, 128, 61;
+}
