@@ -304,7 +304,6 @@ td:first-child { font-weight: 600; color: var(--vari-teksti-2); }
 .es-otsikko { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
 .es-otsikko h2 { margin: 0.15rem 0 0; border: 0; padding: 0; }
 .es-lisaa { font-weight: 600; text-decoration: none; white-space: nowrap; }
-.es-osio > p { max-width: 70ch; }
 .es-sisalto .faq-container { background: #fff; border: 1px solid var(--vari-viiva); }
 .es-sisalto .model-box h3 { margin-top: 0; }
 .es-kysymys { display: block; color: #fff; font-weight: 700; margin-bottom: 0.5rem; text-shadow: 0 1px 8px rgba(0,0,0,0.5); }
