@@ -63,9 +63,9 @@ header {
 	position: relative;
 	overflow: hidden;
 	margin: -2rem 0 2rem;
-	/* Kuva on 3:1 (Midjourney Reframe 2026-12-01), joten hero on samaa muotoa ja kuva näkyy kokonaan. Korkeus lasketaan
-	   leveydestä (ei aspect-ratiota, koska se yhdessä minimikorkeuden kanssa levensi sivua puhelimessa). */
-	min-height: max(420px, 33.33vw);
+	/* Kuva on 3:1 (Midjourney Reframe 2026-12-01). Korkeus kasvaa leveyden mukana, mutta enintään 480 px (Villen
+	   palaute 2026-12-01: 3:1-korkeus oli isoilla näytöillä liian suuri); isoilla näytöillä kuva rajautuu ylhäältä ja alhaalta. */
+	min-height: clamp(400px, 30vw, 480px);
 	display: flex;
 	align-items: flex-end;
 	width: 100vw;
