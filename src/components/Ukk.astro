@@ -20,12 +20,14 @@ const jsonLd = {
 };
 ---
 <h2>Usein kysytyt kysymykset</h2>
+<!-- Vastaukset ovat avattavien kysymysten takana (Villen pyyntö 2026-12-01). details/summary pitää vastauksen HTML:ssä,
+     joten hakukoneet lukevat sen, ja FAQPage-data on sama kuin ennen. -->
 <div class="faq-container">
 	{kysymykset.map(({ kysymys, vastaus }) => (
-		<div class="faq-block">
-			<span class="faq-q">{kysymys}</span>
+		<details class="faq-block">
+			<summary class="faq-q">{kysymys}</summary>
 			<p class="faq-a" set:html={vastaus} />
-		</div>
+		</details>
 	))}
 </div>
 <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />

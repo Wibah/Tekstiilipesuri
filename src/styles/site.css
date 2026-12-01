@@ -139,11 +139,17 @@ tr:nth-child(even) { background-color: var(--vari-tausta); }
 td:first-child { font-weight: 600; color: var(--vari-teksti-2); }
 
 /* --- FAQ --- */
-.faq-container { background: var(--vari-tausta); padding: 1.5rem; border-radius: 8px; margin-top: 1.5rem; }
-.faq-block { margin-bottom: 1.5rem; }
-.faq-block:last-child { margin-bottom: 0; }
-.faq-q { font-weight: bold; color: var(--vari-teksti); font-size: 1.1rem; display: block; margin-bottom: 0.3rem; }
-.faq-a { color: var(--vari-teksti-3); margin: 0; }
+/* Avattavat kysymykset (details/summary). */
+.faq-container { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; }
+.faq-block { background: var(--vari-pinta); border: 1px solid var(--vari-viiva); border-radius: 10px; }
+.faq-block[open] { border-color: var(--vari-viiva-tumma); }
+.faq-q { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 1.2rem; font-weight: 700; color: var(--vari-otsikko); font-size: 1.05rem; }
+.faq-q::-webkit-details-marker { display: none; }
+.faq-q::after { content: ''; flex: 0 0 auto; width: 0.55rem; height: 0.55rem; border-right: 2px solid var(--vari-korostus); border-bottom: 2px solid var(--vari-korostus); transform: rotate(45deg); margin-top: -0.3rem; transition: transform 0.15s; }
+.faq-block[open] > .faq-q::after { transform: rotate(-135deg); margin-top: 0.2rem; }
+.faq-q:hover { color: var(--vari-korostus); }
+.faq-q:focus-visible { outline: 3px solid #f2c200; outline-offset: 2px; border-radius: 10px; }
+.faq-a { color: var(--vari-teksti-2); margin: 0; padding: 0 1.2rem 1.1rem; }
 
 /* --- AFFILIATE-ILMOITUS --- */
 .affiliate-disclosure {
@@ -304,7 +310,6 @@ td:first-child { font-weight: 600; color: var(--vari-teksti-2); }
 .es-otsikko { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
 .es-otsikko h2 { margin: 0.15rem 0 0; border: 0; padding: 0; }
 .es-lisaa { font-weight: 600; text-decoration: none; white-space: nowrap; }
-.es-sisalto .faq-container { background: #fff; border: 1px solid var(--vari-viiva); }
 .es-sisalto .model-box h3 { margin-top: 0; }
 .es-kysymys { display: block; color: #fff; font-weight: 700; margin-bottom: 0.5rem; text-shadow: 0 1px 8px rgba(0,0,0,0.5); }
 .es-pikavalinnat { display: flex; flex-wrap: wrap; gap: 0.45rem; }
