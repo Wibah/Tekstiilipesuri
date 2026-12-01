@@ -10,6 +10,8 @@ import vuokrahinnat from '../data/vuokrahinnat.json';
 import Korttirivi from '../components/tuote/Korttirivi.astro';
 import Ukk from '../components/Ukk.astro';
 import Kokemuslomake from '../components/Kokemuslomake.astro';
+import { Image } from 'astro:assets';
+import heroKuva from '../assets/tekstiilipesuri-hero.jpg';
 import { paatuote, tuote, merkinTuotteet, euroa, luku, paiva, mallisivut, sarjakuvaukset, hintavali, karcherComissa, versionimi } from '../lib/tuotteet';
 
 const se3 = await paatuote('SE 3');
@@ -97,9 +99,10 @@ const ukk = [
 	description="Tekstiilipesuri vertailu 2026: hyvä tekstiilipesuri kotikäyttöön, hinnat, tarjoukset, testit ja käyttäjien kokemukset."
 >
 	<main>
-		<!-- Hero ikkunanpesurobotti.fi:n mallin mukaan. Kuva lisätään myöhemmin (Villen päätös 2026-11-30): lisää silloin
-		     <Image src={heroKuva} class="hero-photo-img" … /> overlayn edelle ja anna sama kuva Otsikkonauhalle. -->
+		<!-- Hero ikkunanpesurobotti.fi:n mallin mukaan. Kuva: Midjourney 2026-12-01 (suulake sohvalla, järvi taustalla),
+		     peilattu niin, että suulake on oikealla ja otsikko järven päällä vasemmalla. -->
 		<section class="hero-photo">
+			<Image src={heroKuva} alt="Tekstiilipesurin verhoilusuulake pesee harmaata kangassohvaa" widths={[640, 960, 1280, 1600, 1920, 2560]} sizes="100vw" quality={70} class="hero-photo-img" loading="eager" fetchpriority="high" />
 			<div class="hero-photo-overlay"></div>
 			<div class="hero-photo-content">
 				<h1>Tekstiilipesuri vertailu 2026 – ostajan opas</h1>
