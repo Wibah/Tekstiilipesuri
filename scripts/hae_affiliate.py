@@ -45,7 +45,7 @@ ULOS = JUURI / 'src/data/affiliate.json'
 VERSIOT = JUURI / 'src/data/tuotteet/nilfisk-versiot.json'
 KUVAT = JUURI / 'src/assets/tuotteet'
 
-ASID = '2113484494'  # painepesurit.fi:n kanava Adtractionissa (ei ikkunanpesurobotti.fi:n 2083764081)
+ASID = '2137691255'  # tekstiilipesuri.comin oma kanava (2026-12-01); ei painepesurit.fi:n eikä ikkunanpesurobotti.fi:n kanavaa
 FEED_URL = (
     'https://secure.adtraction.com/productfeed.htm?type=feed&format=CSV&encoding=UTF8&epi=0&zip=0'
     '&cdelim=tab&tdelim=singlequote&sd=0&sn=0&flat=0&apid={apid}&asid=' + ASID + '&gsh=1&pfid={pfid}&gt=0'

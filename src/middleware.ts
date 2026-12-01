@@ -5,10 +5,9 @@ import { defineMiddleware } from 'astro:middleware';
 //    (epi=<sivun polku>, etusivulla epi=etusivu) ennen url=-osaa, jotta Adtractionin raporteista näkee,
 //    miltä sivulta klikki ja myynti tulivat. https://help.adtraction.com/en/articles/1563109-get-started-with-epi
 // 2. Lisää affiliate-ilmoituksen vain sivuille, joilla on oikeita affiliate-linkkejä (ks. CLAUDE.md).
-// Tekstiilipesuri.comin Adtraction-kanava puuttuu vielä (haetaan, kun sivusto on julkaistu). Vaihda tähän
-// kanavan tunnus muodossa 'as=<kanava>'. Painepesurit.fi:n (2113484494) ja ikkunanpesurobotti.fi:n (2083764081)
-// kanavia ei käytetä täällä.
-const KANAVA = 'as=TEKSTIILIPESURI_KANAVA_PUUTTUU';
+// Tekstiilipesuri.comin oma Adtraction-kanava (Ville 2026-12-01). Painepesurit.fi:n (2113484494) ja
+// ikkunanpesurobotti.fi:n (2083764081) kanavia ei käytetä täällä.
+const KANAVA = 'as=2137691255';
 const LINKKI = /href="(https:\/\/[^"]+\/t\/t\?[^"]*)"/g;
 const ILMOITUS =
 	'<p class="tp-lahde tp-affiliate-ilmoitus">Osa tämän sivun ostolinkeistä on kumppanilinkkejä. Kun ostat niiden kautta, kauppa maksaa meille pienen provision. Tuotteen hinta ei nouse sinulle, eikä provisio vaikuta suosituksiimme.</p>';
