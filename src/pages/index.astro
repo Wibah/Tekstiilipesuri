@@ -32,12 +32,12 @@ const alennetut = karcherComissa(karcher).filter((t) => t.hintaEnnenAlennusta !=
 
 // Suositukset: toimituksen valinta Kärcherin datasta. Muiden merkkien malleja ei vielä ole sivuston datassa,
 // joten ne esitellään omassa osiossaan testien kanssa.
+const spotcleanPro = await tuote('bissell-spotclean-pro-1558n');
 const suositukset = [
 	{ t: se3, otsikko: 'Kärcher SE 3 Compact', otsikkoH3: 'Paras tekstiilipesuri kotiin: Kärcher SE 3 Compact', sivu: mallisivut['SE 3'], tagi: 'Paras kotiin', kuvaus: `Kompakti ja ${luku(se3.tekniset.painoKg!)} kg:n painoinen. Pesee sohvan, nojatuolin ja auton penkit, ja Floor-version lattiasuulakkeella myös pienen maton.` },
 	{ t: se4, otsikko: 'Kärcher SE 4', sivu: mallisivut['SE 4'], tagi: 'Matoille', kuvaus: `${luku(se4.tekniset.puhdasvesiL!)} litran säiliöt ja ${luku(se4.tekniset.tyoleveysMm!)} mm:n lattiasuulake. Toimii myös märkä-kuivaimurina.` },
-	{ t: akku, otsikko: 'Kärcher SE 3-18 Compact Home', sivu: mallisivut['SE 3'], tagi: 'Autoon', kuvaus: `Akkukäyttöinen SE 3. Mukana ovat 5,0 Ah:n akku ja pikalaturi${akku.hinta! <= akkuPieni.hinta! ? ', ja hinta on silti alempi kuin pienemmän akun versiossa' : ''}.` },
-	{ t: se2, otsikko: 'Kärcher SE 2 Spot Care', sivu: '/karcher-tekstiilipesurit/', tagi: 'Edullisin', kuvaus: `Kärcher.comin edullisin tekstiilipesuri. Pieni kannettava malli tuoreisiin tahroihin.` },
-	{ t: puzzi, otsikko: 'Kärcher Puzzi 8/1', sivu: mallisivut['Puzzi 8/1'], tagi: 'Vuokralle', kuvaus: `Ammattilaite, jonka puhdasvesisäiliö on ${luku(puzzi.tekniset.puhdasvesiL!)} litraa. Vuokraamoissa noin 39–45 € vuorokaudelta.` },
+	// Kolmas suositus Bisselliltä (Villen pyyntö 2026-12-01: top-lista kolmen tuotteen mittaiseksi, kolmas muu kuin Kärcher).
+	{ t: spotcleanPro, otsikko: 'Bissell SpotClean Pro', sivu: '/bissell-spotclean-pro/', tagi: 'Tahroihin', kuvaus: `Kannettava malli, jossa on ${luku(spotcleanPro.tekniset.puhdasvesiL!)} litran puhdasvesisäiliö. Independent valitsi sen testissään (23.4.2026) parhaaksi pinttyneisiin tahroihin.` },
 ];
 
 const pikavalinnat = [
@@ -119,7 +119,7 @@ const ukk = [
 		<div class="es-sisalto">
 			<section class="es-osio">
 				<div class="es-otsikko"><div><h2 id="suositukset">Hyvä tekstiilipesuri kotikäyttöön – suosituksemme 2026</h2></div></div>
-				<p>Hyvä tekstiilipesuri kotikäyttöön on helppo ottaa esiin, kun tahra syntyy, ja mahtuu kaappiin. Valitsimme kotikäytön suositukset teknisten tietojen, testien ja hinnan perusteella. Mielestämme paras tekstiilipesuri kotikäyttöön on useimmille Kärcher SE 3 Compact, koska se on pieni säilyttää ja pesee sohvat, tuolit ja auton penkit. Mattoihin suosittelemme isompaa SE 4:ää ja isoihin kertapesuihin vuokrattavaa Puzzia.</p>
+				<p>Hyvä tekstiilipesuri kotikäyttöön on helppo ottaa esiin, kun tahra syntyy, ja mahtuu kaappiin. Valitsimme kotikäytön suositukset teknisten tietojen, testien ja hinnan perusteella. Mielestämme paras tekstiilipesuri kotikäyttöön on useimmille Kärcher SE 3 Compact, koska se on pieni säilyttää ja pesee sohvat, tuolit ja auton penkit. Mattoihin suosittelemme isompaa SE 4:ää, pinttyneisiin tahroihin Bissell SpotClean Prota ja isoihin kertapesuihin vuokrattavaa <a href={mallisivut['Puzzi 8/1']}>Puzzia</a>.</p>
 				<div class="mk-lista">
 					{suositukset.map((r, i) => (
 						<Korttirivi tuote={r.t} sija={i + 1} tagi={r.tagi} otsikko={r.otsikko} otsikkoH3={r.otsikkoH3} versio sivu={r.sivu} kuvaus={r.kuvaus} />
