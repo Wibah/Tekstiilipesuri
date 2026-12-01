@@ -61,7 +61,7 @@ const ukk = [
 		<TuoteHero tuote={suositus} otsikko="Kärcher SE 4 Plus -tekstiilipesuri" merkinta="Suosituksemme">
 			<p>Kärcher SE 4 Plus on tekstiilipesuri ja märkä-kuivaimuri samassa laitteessa. Sen teho on {luku(t.tehoW!)} W, kummankin säiliön tilavuus on {luku(t.puhdasvesiL!)} litraa, ja mukana tulee {luku(t.tyoleveysMm!)} mm:n lattiasuulake. Laite pesee mattoja, sohvia ja auton penkkejä ja imuroi muulloin lattioita.</p>
 			<p>SE 4 Plus painaa {luku(t.painoKg!)} kg eli {luku(t.painoKg! - t3.painoKg!)} kg enemmän kuin SE 3 Compact. Isommalla säiliöllä vettä tarvitsee lisätä harvemmin.</p>
-			<p>Suosittelemme SE 4:n versioista Go!Furtheria, jonka mukana tulee lisäksi verhoilusuulake lemmikkien karvoille.</p>
+			<p>Suosittelemme SE 4:n versioista Plussaa, jonka mukana tulevat lattiasuulake, verhoilusuulake ja märkä-kuivaimurointisuulake.</p>
 		</TuoteHero>
 
 		<h2>Kenelle SE 4 Plus sopii?</h2>
@@ -86,8 +86,8 @@ const ukk = [
 		</div>
 
 		<h2>SE 4:n versiot vertailussa</h2>
-		<p>SE 4:ää myydään kolmena versiona. Moottori, säiliöt, letku ja paino ovat kaikissa samat, joten versiot eroavat toisistaan vain suulakkeiden osalta. Go!Furtherin mukana tulee lisäksi verhoilusuulake lemmikkien karvoille. Go!Further maksaa {kauppa(goFurther)} {euroa(goFurther.hinta!)} ja Plus {kauppa(plus)} {euroa(plus.hinta!)}. Kärcherin mukaan Go!Furtherin rungossa on käytetty 25 prosenttia kierrätysmuovia.</p>
-		<p>Suosittelemme Go!Furtheria, koska sen mukana tulee Plussan varusteiden lisäksi lemmikkisuulake, ja sitä myy Kärcherin oma verkkokauppa. Jos et tarvitse lemmikkisuulaketta, Plus riittää{plus.hinta! < goFurther.hinta! ? ', ja se on nyt halvempi' : ''}. Special-version vaihdettava kuivaimurointisuulake ja pitkä rakosuulake ovat hyödyllisiä lähinnä silloin, kun laitetta käytetään paljon myös imurina.</p>
+		<p>SE 4:ää myydään kolmena versiona. Moottori, säiliöt, letku ja paino ovat kaikissa samat, joten versiot eroavat toisistaan vain suulakkeiden osalta. Go!Furtherin mukana tulee lisäksi verhoilusuulake lemmikkien karvoille. {goFurther.hinta != null ? `Go!Further maksaa ${kauppa(goFurther)} ${euroa(goFurther.hinta)} ja Plus ${kauppa(plus)} ${euroa(plus.hinta!)}.` : `Plus maksaa ${kauppa(plus)} ${euroa(plus.hinta!)}.`} Kärcherin mukaan Go!Furtherin rungossa on käytetty 25 prosenttia kierrätysmuovia.</p>
+		<p>Suosittelemme Plussaa, koska siinä on kaikki matto- ja verhoilupesuun tarvittavat suulakkeet.{goFurther.hinta != null ? ` Go!Further kannattaa, jos tarvitset lemmikkisuulaketta.` : ''} Special-version vaihdettava kuivaimurointisuulake ja pitkä rakosuulake ovat hyödyllisiä lähinnä silloin, kun laitetta käytetään paljon myös imurina.</p>
 		<VersioVertailu versiot={se4versiot} paatuoteId={suositus.id} />
 		<p class="tp-lahde">Hinnat: Kärcher.com ja suomalaiset verkkokaupat, tarkistettu {paiva(suositus.haettu)}.</p>
 
@@ -101,7 +101,7 @@ const ukk = [
 			<li><strong><a href={mallisivut['SE 5']}>SE 5 Upholstery</a></strong> on varustettu verhoilun ja mattojen pesuun.{se5u.hinta != null ? ` Se maksaa ${kauppa(se5u)} ${euroa(se5u.hinta)}.` : ''}</li>
 			<li><strong><a href={mallisivut['SE 6']}>SE 6 Signature Line</a></strong> maksaa {euroa(se6.hinta!)}, ja sen mukana tulee litra RM 519 -pesuainetta, vaihdettava kuivaimurointisuulake ja laakasuodatin.</li>
 		</ul>
-		<p>Koska teho ja säiliöt ovat samat, suosittelemme SE 4 Go!Furtheria tai Plussaa. Ne ovat SE-sarjan isoista malleista edullisimpia, ja niissä on lattiasuulake. Kaikki versiot ovat <a href="/karcher-tekstiilipesurit/">Kärcherin mallistotaulukossa</a>.</p>
+		<p>Koska teho ja säiliöt ovat samat, suosittelemme SE 4 Plussaa. Se on SE-sarjan isoista malleista edullisimpia, ja siinä on lattiasuulake. Kaikki versiot ovat <a href="/karcher-tekstiilipesurit/">Kärcherin mallistotaulukossa</a>.</p>
 		<p class="tp-lahde">SE 5 Carin tiedot: <a href={se5car.lahde} target="_blank" rel="nofollow noopener">Kärcher.com</a>.</p>
 
 		<h2>Näin peset maton SE 4 Plussalla</h2>

@@ -33,7 +33,7 @@
 			"2 in 1, integroitu paine- ja imuletku"
 		],
 		"ominaisuudet": [],
-		"hinta": 133.24,
+		"hinta": 120.49,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -45,7 +45,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/datasheets/machines/fi_FI/1.081-410.0_PI_fi_FI.pdf",
-		"haettu": "2026-10-11"
+		"haettu": "2026-11-30"
 	},
 	{
 		"id": "se-2-spot-pure",
@@ -76,19 +76,19 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 156.26,
+		"hinta": 148.09,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
 		"kumppanikauppa": true,
 		"ostopaikka": {
 			"nimi": "CS Megastore",
-			"url": "https://www.csmegastore.fi/i/25516881/kärcher-se-2-spot-pure-matonpuhdistin-1-081-416-0",
+			"url": "https://www.csmegastore.fi/i/25553884/kärcher-se-2-spot-pure-matonpuhdistin-1-081-416-0",
 			"napinTeksti": "Katso tarjous"
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/manuals/html/BTA-5939401-000-04/FI.html",
-		"haettu": "2026-10-11"
+		"haettu": "2026-11-30"
 	},
 	{
 		"id": "se-5",
@@ -130,19 +130,19 @@
 			"2 in 1, integroitu paine- ja imuletku"
 		],
 		"ominaisuudet": [],
-		"hinta": 309.85,
+		"hinta": 308.36,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
 		"kumppanikauppa": true,
 		"ostopaikka": {
-			"nimi": "CS Megastore",
-			"url": "https://www.csmegastore.fi/i/21025359/karcher-pyykkipölynimuri-se-5-eu-1-081-230-0",
+			"nimi": "Proshop",
+			"url": "https://www.proshop.fi/Siivous/Kaercher-SE-5-Carpetfurniture-cleaner/3276826",
 			"napinTeksti": "Katso tarjous"
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/datasheets/machines/sv_SE/1.081-230.0_PI_sv_SE.pdf",
-		"haettu": "2026-10-11"
+		"haettu": "2026-11-30"
 	},
 	{
 		"id": "se-3-compact-home-n1",
@@ -179,7 +179,7 @@
 			"2 in 1, integroitu paine- ja imuletku"
 		],
 		"ominaisuudet": [],
-		"hinta": 186.0,
+		"hinta": 200.28,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -191,7 +191,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/datasheets/machines/de_DE/1.081-539.0_PI_de_DE.pdf",
-		"haettu": "2026-10-11"
+		"haettu": "2026-11-30"
 	},
 	{
 		"id": "se-3-18-compact-ilman-akkua",
@@ -230,18 +230,18 @@
 			"Toimii myös märkäkuivaimurina"
 		],
 		"ominaisuudet": [],
-		"hinta": 158.9,
+		"hinta": 156.9,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
 		"kumppanikauppa": true,
 		"ostopaikka": {
-			"nimi": "Proshop",
-			"url": "https://www.proshop.fi/Tekstiilipesuri/Kaercher-Tekstiilipesuri-SE-3-18-Compact/3149630",
+			"nimi": "CS Megastore",
+			"url": "https://www.csmegastore.fi/i/9534762/kärcher-se-3-18-compact-tekstiilipesuri-18-v-ilman-akkua-ja-laturia",
 			"napinTeksti": "Katso tarjous"
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/datasheets/machines/fi_FI/1.081-500.0_PI_fi_FI.pdf",
-		"haettu": "2026-10-11"
+		"haettu": "2026-11-30"
 	}
 ]

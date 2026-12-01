@@ -6,9 +6,11 @@ export type Tuote = CollectionEntry<'tuotteet'>['data'] & { id: string };
 // Muut saman sarjan versiot näytetään mallisivun vertailutaulukossa.
 export const paatuotteet = {
 	'SE 3': 'se-3-compact-floor',
-	// SE 4: Go!Further (Kärcher.com, 12 %) Villen päätöksellä 2026-10-11, koska SE 4 Plus on vain kumppanikaupoissa.
-	'SE 4': 'se-4-go-further-eu',
-	'Puzzi 8/1': 'puzzi-8-1-anniversary-edition',
+	// SE 4: Plus (Villen päätös 2026-12-01). Go!Further oli suosituksena 2026-10-11 alkaen, mutta Kärcher.com ei enää
+	// myy sitä eikä sitä ole yhdessäkään kumppanifeedissä; SE 4 Plus on Kärcherin feedissä ja kumppanikaupoissa.
+	'SE 4': 'se-4-plus',
+	// Puzzi 8/1: Go!Further (2026-12-01), koska Kärcher.com ei enää myy Anniversary Editionia.
+	'Puzzi 8/1': 'puzzi-8-1-go-further',
 	'SE 2': 'se-2-spot-care',
 	'SE 5': 'se-5',
 	'SE 6': 'se-6-signature-line',

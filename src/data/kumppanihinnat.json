@@ -1,12 +1,21 @@
 {
-	"haettu": "2026-10-11",
+	"haettu": "2026-11-30",
 	"tuotteet": {
-		"puzzi-9-1-bp-adv-runkomalli": {
-			"hinta": 734.51,
+		"puzzi-9-1-bp-runkomalli": {
+			"hinta": 874.27,
 			"hintaEnnenAlennusta": null,
 			"ostopaikka": {
 				"nimi": "CS Megastore",
-				"url": "https://www.csmegastore.fi/i/8554284/kärcher-puzzi-9-1-bp-adv-matonpuhdistin-550-w-solo",
+				"url": "https://www.csmegastore.fi/i/8554283/kärcher-professional-puzzi-9-1-bp-akkukäyttöinen-matonpuhdistin-36v-solo",
+				"napinTeksti": "Katso tarjous"
+			}
+		},
+		"puzzi-9-1-bp-adv-runkomalli": {
+			"hinta": 819.68,
+			"hintaEnnenAlennusta": null,
+			"ostopaikka": {
+				"nimi": "CS Megastore",
+				"url": "https://www.csmegastore.fi/i/8554284/kärcher-puzzi-9-1-bp-adv-tekstiilipesukone-550-w-solo",
 				"napinTeksti": "Katso tarjous"
 			}
 		},
@@ -28,12 +37,21 @@
 				"napinTeksti": "Katso tarjous"
 			}
 		},
+		"se-4-plus-special": {
+			"hinta": 282.69,
+			"hintaEnnenAlennusta": null,
+			"ostopaikka": {
+				"nimi": "Proshop",
+				"url": "https://www.proshop.fi/Poelynimuri/Kaercher-Poelynimuri-SE-4-Plus-Special/3308964",
+				"napinTeksti": "Katso tarjous"
+			}
+		},
 		"se-5-car": {
-			"hinta": 301.38,
+			"hinta": 298.87,
 			"hintaEnnenAlennusta": null,
 			"ostopaikka": {
 				"nimi": "CS Megastore",
-				"url": "https://www.csmegastore.fi/i/21854459/kärcher-se-5-auton-tekstiilipesuri",
+				"url": "https://www.csmegastore.fi/i/21854459/kärcher-se-5-auton-matonpuhdistin",
 				"napinTeksti": "Katso tarjous"
 			}
 		}

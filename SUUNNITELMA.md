@@ -52,12 +52,12 @@ Ensimmäinen julkaisu: etusivu, Kärcher-hub, 2–3 mallisivua, pesuaine, vuokra
 ## Feedilaskenta (2026-12-01)
 Feedit ladattiin uudelleen (`npm run lataa:feedit`). **Multitronicin ohjelma on suljettu** (feed: "Site is not approved for program"), joten kauppoja on kahdeksan. Laitteiksi laskettiin vähintään 60 €:n tuotteet, joiden otsikko tai kategoria on tekstiilipesuri, ja pois jätettiin pesuaineet, suulakkeet, sarjat, höyrypesurit ja lattiakoneet. Osa laitteista on feedissä edelleen nimellä "Matonpuhdistusaine" (CS Megastoren Puzzi 8/1 ja 10/1, Bissell 1558N, Pet Pro Plus, MultiClean, HydroSteam Select ja Pet Select). Duplikaatit yhdistettiin EAN-koodilla.
 
-**Tulos: 76 eri tekstiilipesurimallia, joista 67 on varastossa ainakin yhdessä kaupassa.**
+**Tulos: 79 eri tekstiilipesurimallia, joista 70 on varastossa ainakin yhdessä kaupassa.** (Kategoriasuodatin ohitti ensin kolme laitetta, jotka ovat CS Megastoressa imuri- tai lattiapesurikategoriassa: Shark StainForce HX100EUT, Bissell ProHeat 2X Revolution 1858N ja Severin SC 7145. Ne on lisätty lukuihin.)
 
 | Kauppa | Laitteita | Varastossa | Merkit |
 |---|---|---|---|
-| CS Megastore | 59 | 59 | Bissell 23, Kärcher 21, Tefal 2, Shark 2, Philips, Dreame, Viper, UWANT, Polti, Princess, Tineco, Hoover, Adler, Sjö, Clean Koala |
-| Proshop | 36 | 21 | Kärcher 26, Bissell 6, Philips, Tefal, Dreame, Shark |
+| CS Megastore | 62 | 62 | Bissell 24, Kärcher 21, Shark 3, Tefal 2, Severin, Philips, Dreame, Viper, UWANT, Polti, Princess, Tineco, Hoover, Adler, Sjö, Clean Koala |
+| Proshop | 37 | 21 | Kärcher 26, Bissell 7, Philips, Tefal, Dreame, Shark |
 | Staypro | 13 | 4 | Kärcher 8 (ammattimallit), Bissell 3, Elsea, Pela |
 | Kärcher (oma ohjelma) | 12 | 12 | SE 2 Spot Care, SE 3 Compact ja Floor, SE 3-18 Compact akulla ja Home akulla, SE 4 Plus, SE 5 Upholstery, SE 6 Signature Line, Puzzi 2/1 Bp, 8/1, 8/1 Go!Further ja 10/1 |
 | Virtasenkauppa | 4 | 4 | Viper 2, Clen, Maltec |
@@ -65,8 +65,8 @@ Feedit ladattiin uudelleen (`npm run lataa:feedit`). **Multitronicin ohjelma on 
 | Hobbybox | 2 | 0 | Fornorth, Mag-Pro |
 | Uittokalusto | 0 | – | – |
 
-- **Merkit:** Kärcher 30, Bissell 23, Tefal 2, Shark 2, Viper 2 ja yksi malli merkeiltä Dreame, Philips, Tineco, Hoover, UWANT, Polti, Princess, Adler, Sjö, Clean Koala, Nedis, Fornorth, Mag-Pro, Elsea, Pela, Clen ja Maltec.
-- **Muutokset lokakuusta:** Kärcherin oma feedi supistui 16:sta 12 malliin. Siitä puuttuvat nyt SE 4 Go!Further (sivuston SE 4 -suositus), SE 4 Plus Special, Puzzi 8/1 Adv ja Anniversary Edition sekä Puzzi 10/2 Adv. Shark StainForce HX100EUT puuttuu kaikista feedeistä. Bissellin uusia malleja feedeissä: SpotClean C2 20671, C5 Select 3928N, C9 Pro 3911N, Mini Pro 4149N ja Mini Corded Select. PowerWash HydroSteam 4199N ja SpotClean ProHeat 36988 ovat nyt varastossa CS Megastoressa. Uusia pieniä merkkejä: Polti, Princess, Adler, Sjö, Clean Koala ja Nedis.
+- **Merkit:** Kärcher 30, Bissell 24, Shark 3, Tefal 2, Viper 2 ja yksi malli merkeiltä Severin, Dreame, Philips, Tineco, Hoover, UWANT, Polti, Princess, Adler, Sjö, Clean Koala, Nedis, Fornorth, Mag-Pro, Elsea, Pela, Clen ja Maltec.
+- **Muutokset lokakuusta:** Kärcherin oma feedi supistui 16:sta 12 malliin. Siitä puuttuvat nyt SE 4 Go!Further (oli sivuston SE 4 -suositus; vaihdettu SE 4 Plussaan 2026-12-01, koska Go!Further ei ole yhdessäkään feedissä eikä Kärcher.com myy sitä), SE 4 Plus Special, Puzzi 8/1 Adv ja Anniversary Edition sekä Puzzi 10/2 Adv. Bissellin uusia malleja feedeissä: SpotClean C2 20671, C5 Select 3928N, C9 Pro 3911N, Mini Pro 4149N ja Mini Corded Select. PowerWash HydroSteam 4199N ja SpotClean ProHeat 36988 ovat nyt varastossa CS Megastoressa. Uusia pieniä merkkejä: Severin, Polti, Princess, Adler, Sjö, Clean Koala ja Nedis.
 - **Edelleen ilman feediä:** Ryobi, Ströme, Lumira, Parkside, Makita ja Tamforce.
 
 ## Feedilaskenta (2026-10-05)

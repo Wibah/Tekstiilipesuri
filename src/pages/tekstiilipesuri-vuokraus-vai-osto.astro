@@ -76,7 +76,7 @@ const ukk = [
 		<p>Taulukko kertoo, montako vuorokautta laitteen hinnalla saa vuokrata halvimmasta tarkistamastamme vuokraamosta ({halvin} € / vrk). Pesuaine on jätetty laskelmasta pois, koska sitä tarvitaan kummassakin vaihtoehdossa.</p>
 		<div class="tp-taulu">
 			<table class="tp-versiot">
-				<thead><tr><th scope="col">Oma laite</th><th scope="col">Hinta Kärcher.comissa</th><th scope="col">Vastaa vuokravuorokausia</th></tr></thead>
+				<thead><tr><th scope="col">Oma laite</th><th scope="col">Hinta</th><th scope="col">Vastaa vuokravuorokausia</th></tr></thead>
 				<tbody>
 					{laskelma.map(({ t, nimi, sivu }) => (
 						<tr><th scope="row"><a href={sivu}>{nimi}</a></th><td>{euroa(t.hinta!)}</td><td>noin {paivaa(t.hinta!)}</td></tr>
@@ -84,7 +84,7 @@ const ukk = [
 				</tbody>
 			</table>
 		</div>
-		<p class="tp-lahde">Laitteiden hinnat tarkistettu {paiva(se3.haettu)} Kärcher.comista.</p>
+		<p class="tp-lahde">Laitteiden hinnat tarkistettu {paiva(se3.haettu)} Kärcher.comista ja suomalaisista verkkokaupoista.</p>
 		<p>Kun pesukertoja on vuodessa kolme tai enemmän, kompakti oma laite maksaa itsensä takaisin parissa vuodessa. Vuokrauksessa jokainen pesukerta maksaa myös noudon ja palautuksen vaivan, eikä vuokralaite ole käsillä silloin, kun kahvi kaatuu sohvalle. Tuore tahra lähtee helpommin kuin kuivunut, ja tästä testit ovat yksimielisiä.</p>
 
 		<h2>Osta oma tekstiilipesuri, jos…</h2>

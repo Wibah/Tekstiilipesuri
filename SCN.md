@@ -92,7 +92,7 @@ Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin
 | `/karcher-puzzi-8-1/` | `/tekstiilipesuri-vuokraus-vai-osto/` | vuokraus vai osto -sivulla | Sivuttain |
 | `/karcher-puzzi-8-1/` | `/karcher-se-3-compact/` | SE 3 Compact | Sivuttain |
 | `/karcher-puzzi-8-1/` | `/karcher-tekstiilipesurit/` | Kärcher Puzzi 10/1 | Ylös (pilari) |
-| `/karcher-puzzi-8-1/` | `/karcher-se-4-plus/` | Kärcher SE 4 | Sivuttain |
+| `/karcher-puzzi-8-1/` | `/karcher-se-4-plus/` | SE 4 Plus | Sivuttain |
 | `/karcher-puzzi-8-1/` | `/tekstiilipesurin-pesuaine/` | pesuaineoppaassa | Sivuttain |
 | `/karcher-se-2/` | `/karcher-se-3-compact/` | SE 3 Compact Floor | Sivuttain |
 | `/karcher-se-2/` | `/karcher-tekstiilipesurit/` | Kärcher-tekstiilipesurien vertailussa | Ylös (pilari) |
@@ -130,7 +130,7 @@ Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin
 | `/karcher-tekstiilipesuri-varaosat/` | `/karcher-tekstiilipesuri-ei-tule-vetta/` | Kärcher tekstiilipesurista ei tule vettä -sivulla | Sivuttain |
 | `/karcher-tekstiilipesurit/` | `/karcher-se-2/` | Kärcher SE 2 Spot | Alas (tuki) |
 | `/karcher-tekstiilipesurit/` | `/karcher-se-3-compact/` | Kärcher SE 3 Compact | Alas (tuki) |
-| `/karcher-tekstiilipesurit/` | `/karcher-se-4-plus/` | Kärcher SE 4 | Alas (tuki) |
+| `/karcher-tekstiilipesurit/` | `/karcher-se-4-plus/` | SE 4 Plus | Alas (tuki) |
 | `/karcher-tekstiilipesurit/` | `/karcher-se-5/` | Kärcher SE 5 | Alas (tuki) |
 | `/karcher-tekstiilipesurit/` | `/karcher-se-6-signature-line/` | Kärcher SE 6 Signature Line | Alas (tuki) |
 | `/karcher-tekstiilipesurit/` | `/karcher-puzzi-8-1/` | Puzzi 8/1 | Alas (tuki) |
@@ -180,7 +180,7 @@ Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin
 | `/strome-tekstiilipesurit/` | `/` | tekstiilipesurivertailussa | Ylös (pilari) |
 | `/strome-tekstiilipesurit/` | `/tekstiilipesurin-pesuaine/` | tekstiilipesurin pesuaineoppaassa | Sivuttain |
 | `/tefal-tekstiilipesurit/` | `/karcher-se-3-compact/` | SE 3 -mallien | Sivuttain |
-| `/tefal-tekstiilipesurit/` | `/karcher-se-4-plus/` | SE 4 Go!Further | Sivuttain |
+| `/tefal-tekstiilipesurit/` | `/karcher-se-4-plus/` | SE 4 Plus | Sivuttain |
 | `/tefal-tekstiilipesurit/` | `/karcher-tekstiilipesurit/` | Kärcher-tekstiilipesurien sivulla | Sivuttain |
 | `/tefal-tekstiilipesurit/` | `/bissell-tekstiilipesurit/` | Bissell-sivulla | Sivuttain |
 | `/tefal-tekstiilipesurit/` | `/` | tekstiilipesurivertailussa | Ylös (pilari) |
@@ -192,7 +192,7 @@ Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin
 | `/tekstiilipesuri-vai-hoyrypesuri/` | `/karcher-se-4-plus/` | SE 4 | Sivuttain |
 | `/tekstiilipesuri-vuokraus-vai-osto/` | `/karcher-se-2/` | Kärcher SE 2 Spot Care | Sivuttain |
 | `/tekstiilipesuri-vuokraus-vai-osto/` | `/karcher-se-3-compact/` | Kärcher SE 3-18 | Sivuttain |
-| `/tekstiilipesuri-vuokraus-vai-osto/` | `/karcher-se-4-plus/` | Kärcher SE 4 | Sivuttain |
+| `/tekstiilipesuri-vuokraus-vai-osto/` | `/karcher-se-4-plus/` | SE 4 Plus | Sivuttain |
 | `/tekstiilipesuri-vuokraus-vai-osto/` | `/karcher-puzzi-8-1/` | Puzzi 8/1 -sivulla | Sivuttain |
 | `/tekstiilipesuri-vuokraus-vai-osto/` | `/` | tekstiilipesurivertailussa | Ylös (pilari) |
 | `/tekstiilipesurin-pesuaine/` | `/karcher-se-3-compact/` | Kärcher SE 3 Compact ja SE 3-18 | Sivuttain |

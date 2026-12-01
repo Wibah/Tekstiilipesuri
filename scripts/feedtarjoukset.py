@@ -21,7 +21,9 @@ KUVAT = JUURI / 'src/assets/tuotteet'
 # Feedin nimi → kaupan nimi tuotedataan (ei näytetä sivulla).
 KAUPAT = {'estore': 'eStore', 'csmega': 'CS Megastore', 'proshop': 'Proshop', 'multitronic': 'Multitronic',
           'staypro': 'Staypro', 'hobbybox': 'Hobbybox', 'virtasenkauppa': 'Virtasen kauppa', 'uittokalusto': 'Uittokalusto'}
-# Lisävarusteet ja pesuaineet, joiden otsikossa on laitteen tuotenumero.
+# Lisävarusteet ja pesuaineet, joiden otsikossa on laitteen tuotenumero. Suodatin koskee vain alle 60 euron tuotteita,
+# koska feedeissä on laitteita nimellä "Matonpuhdistusaine" ja värinimiä kuten "syvänpunainen" (2026-12-01).
+LISAVARUSTE_RAJA = 60
 LISAVARUSTE = re.compile(r'aine|formula|solution|harja|suutin|suulake|tool|letku|suodatin|pussi|varaosa|säiliö\b', re.I)
 
 
@@ -43,7 +45,9 @@ def tarjoukset(skut, merkki):
             continue
         for r in csv.DictReader(open(polku, encoding='utf-8'), delimiter='\t', quotechar="'"):
             otsikko = r.get('title') or ''
-            if merkki not in ((r.get('brand') or '') + otsikko).lower() or LISAVARUSTE.search(otsikko):
+            if merkki not in ((r.get('brand') or '') + otsikko).lower():
+                continue
+            if LISAVARUSTE.search(otsikko) and (eurot(r.get('price')) or 0) < LISAVARUSTE_RAJA:
                 continue
             teksti = f"{r.get('mpn') or ''} {otsikko}"
             for s in skut:
