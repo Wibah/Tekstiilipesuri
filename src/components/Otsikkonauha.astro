@@ -12,7 +12,7 @@ interface Props {
 	kuva?: ImageMetadata;
 }
 const { otsikko, kuva = heroKuva } = Astro.props;
-// Kaksi kokoa: puhelimella kuva on 330 % leveä (n. 1240 px), muuten 210 % sisällön levyydestä (n. 1600 px).
+// Kaksi kokoa: puhelimella kuva on 330 % leveä (n. 1240 px), muuten 200 % sisällön levyydestä (n. 1600 px).
 const iso = await getImage({ src: kuva, width: 1600, format: 'webp', quality: 65 });
 const pieni = await getImage({ src: kuva, width: 1240, format: 'webp', quality: 60 });
 ---
