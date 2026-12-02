@@ -23,7 +23,7 @@ URL = (
 )
 PP = '2113484494'
 KAUPAT = {
-    'karcher': ('1855383366', '2231', PP),
+    'karcher': ('1855383366', '2231', '2137691255'),  # tekstiilipesuri.comin kanava, Kärcher hyväksyi 2026-12-02
     'estore': ('1960533616', '2749', '2083764081'),
     'csmega': ('1811255735', '1684', PP),
     'proshop': ('1875158453', '2143', PP),

@@ -11,7 +11,7 @@ import Murupolku from '../components/Murupolku.astro';
 import Otsikkonauha from '../components/Otsikkonauha.astro';
 import Ukk from '../components/Ukk.astro';
 import varusteet from '../data/varusteet/karcher-se.json';
-import { merkinTuotteet, euroa, paiva, mallisivut } from '../lib/tuotteet';
+import { merkinTuotteet, euroa, paiva, mallisivut, karcherLinkki } from '../lib/tuotteet';
 
 const VARAOSASIVU = 'https://www.karcher.com/fi/palvelut/asiakaspalvelu/varaosat.html';
 const HUOLTOHAKU = 'https://www.karcher.com/fi/palvelut/asiakaspalvelu/jaelleenmyyjaehaku.html';
@@ -85,7 +85,7 @@ const ukk = [
 				<thead><tr><th scope="col">Suodatin tai pussi</th><th scope="col">Tuotenumero</th><th scope="col">Sopii malleihin</th><th scope="col">Hinta</th></tr></thead>
 				<tbody>
 					{suodattimet.map((x) => (
-						<tr><th scope="row"><a href={x.url} target="_blank" rel={rel}>{x.nimi}</a></th><td>{x.tuotenumero}</td><td>{x.mallit.join(', ')}</td><td>{euroa(x.hinta)}</td></tr>
+						<tr><th scope="row"><a href={karcherLinkki(x.url).url} target="_blank" rel={karcherLinkki(x.url).rel}>{x.nimi}</a></th><td>{x.tuotenumero}</td><td>{x.mallit.join(', ')}</td><td>{euroa(x.hinta)}</td></tr>
 					))}
 				</tbody>
 			</table>

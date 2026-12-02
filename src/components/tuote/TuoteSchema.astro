@@ -33,7 +33,8 @@ const jsonLd = {
 			priceCurrency: 'EUR',
 			availability: 'https://schema.org/InStock',
 			itemCondition: 'https://schema.org/NewCondition',
-			url: tuote.ostopaikka.url,
+			// Affiliate-linkin sijaan kaupan oma tuotesivu (seurantalinkin url-parametri).
+			url: new URL(tuote.ostopaikka.url).searchParams.get('url') ?? tuote.ostopaikka.url,
 			seller: { '@type': 'Organization', name: tuote.ostopaikka.nimi },
 		},
 	}),

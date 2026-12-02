@@ -1,4 +1,5 @@
 import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
+import affiliateData from '../data/affiliate.json';
 
 export type Tuote = CollectionEntry<'tuotteet'>['data'] & { id: string };
 
@@ -81,6 +82,16 @@ export const karcherComissa = (tt: Tuote[]) => tt.filter((t) => t.myynnissa && t
 export const versionimi = (t: Tuote) => t.nimi.replace(/\s*\*EU$/, '');
 
 // 389 → "389 €", 311.2 → "311,20 €"
+// Kärcherin affiliate-linkki pesuaineille ja lisävarusteille (tekstiilipesurit saavat omansa content.config.ts:ssä).
+// Linkit tulevat tiedostosta src/data/affiliate.json (npm run hae:karcher-affiliate): Kärcher.comin tuotesivun
+// 8-numeroinen koodi → seurantalinkki tekstiilipesuri.comin kanavalla. Jos tuote ei ole feedissä varastossa, linkki
+// vie Kärcher.comiin ilman provisiota.
+export function karcherLinkki(url: string): { url: string; rel: string } {
+	const koodi = url.match(/-(\d{8})\.html/)?.[1];
+	const linkki = koodi ? (affiliateData.karcherLinkit as Record<string, string>)[koodi] : undefined;
+	return linkki ? { url: linkki, rel: 'sponsored nofollow noopener' } : { url, rel: 'nofollow noopener' };
+}
+
 // Ostonapin teksti (Villen päätös 2026-11-30, kuten ikkunanpesurobotti.fi:ssä): "Siirry kauppaan", kun hinta näkyy,
 // "Katso tuotetiedot", kun nappi vie valmistajan tuotesivulle (vainTuotetiedot), ja "Katso hinta", kun hintaa ei näytetä.
 // Ei "Katso tarjous" -tekstiä, koska tarjous-sana edellyttää alennettua hintaa. Datan napinTeksti-kenttää ei käytetä.

@@ -13,10 +13,9 @@ import { z } from 'astro/zod';
 const MERKKITIEDOSTOT = ['karcher', 'karcher-lisamallit', 'bissell', 'tefal', 'ryobi', 'strome', 'shark'];
 
 // Affiliate-tiedot (hinta, ostolinkki ja kuva kumppanikaupasta) tulevat erillisestä tiedostosta, jonka
-// tuottaa `npm run hae:affiliate` (scripts/hae_affiliate.py). Ne yhdistetään tässä tuotteisiin, jotta
-// merkkiskriptien ajo ei pyyhi niitä. Tuote saa affiliate-ostopaikan vain, jos se on kaupassa varastossa.
-// Tekstiilipesuri.comilla ei vielä ole Adtraction-kanavaa (haetaan, kun sivusto on julkaistu), joten
-// tiedostossa on toistaiseksi vain feedeistä ladatut kuvat.
+// tuottaa `npm run hae:karcher-affiliate` (scripts/hae_karcher_affiliate.py; Kärcher hyväksyi tekstiilipesuri.comin
+// kanavan 2026-12-02). Ne yhdistetään tässä tuotteisiin, jotta merkkiskriptien ajo ei pyyhi niitä. Tuote saa
+// affiliate-ostopaikan vain, jos Kärcher.com myy sitä ja se on feedissä varastossa.
 async function affiliate(): Promise<{ tuotteet: Record<string, any>; haettu: string }> {
 	try {
 		return JSON.parse(await readFile('src/data/affiliate.json', 'utf8'));
