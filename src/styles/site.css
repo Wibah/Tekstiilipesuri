@@ -380,7 +380,8 @@ footer { margin-top: 5rem; padding: 3rem 2rem 1.5rem 2rem; border-top: 1px solid
 
 /* Toplistan ja etusivun mobiilisäännöt: oltava perustyylien jälkeen, jotta ne voittavat. */
 @media (max-width: 768px) {
-		.es-merkit { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.es-kortit, .es-kortit-4, .es-opas { grid-template-columns: 1fr; }
+	.es-merkit { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 769px) and (max-width: 960px) {
 	.es-merkit { grid-template-columns: repeat(3, minmax(0, 1fr)); }
