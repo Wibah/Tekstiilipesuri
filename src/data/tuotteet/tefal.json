@@ -35,14 +35,15 @@
 		"ominaisuudet": [
 			"Itsepuhdistus (autoclean-lisäosa)"
 		],
-		"hinta": 195.45,
+		"hinta": 142.3,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
 		"kumppanikauppa": true,
+		"affiliate": true,
 		"ostopaikka": {
 			"nimi": "CS Megastore",
-			"url": "https://www.csmegastore.fi/i/25065062/tefal-clean-it-compact-iz3020f0-tekstiilipesukone",
+			"url": "https://go.csmegastore.fi/t/t?a=1811255740&as=2137691255&t=2&tk=1&cupa_sku=25065062&fid=1684&url=https://www.csmegastore.fi/i/25065062/tefal-clean-it-compact-iz3020f0-tekstiilipesukone",
 			"napinTeksti": "Katso tarjous"
 		},
 		"valmistajanKuva": null,
@@ -94,6 +95,7 @@
 		"myynnissa": true,
 		"vainTuotetiedot": false,
 		"kumppanikauppa": false,
+		"affiliate": false,
 		"ostopaikka": {
 			"nimi": "OBH Nordica",
 			"url": "https://www.obhnordica.fi/tefal/tefal-shop/imurit-ja-siivous/spot-cleaners/clean-it-hot--cold",
@@ -142,14 +144,15 @@
 			"Auto-clean-itsepuhdistus",
 			"Johdon säilytystila"
 		],
-		"hinta": 177.55,
+		"hinta": 175.42,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
 		"kumppanikauppa": true,
+		"affiliate": true,
 		"ostopaikka": {
 			"nimi": "CS Megastore",
-			"url": "https://www.csmegastore.fi/i/25635612/tefal-clean-it-iz5020f0-matonpuhdistin-musta",
+			"url": "https://go.csmegastore.fi/t/t?a=1811255740&as=2137691255&t=2&tk=1&cupa_sku=25635612&fid=1684&url=https://www.csmegastore.fi/i/25635612/tefal-clean-it-iz5020f0-matonpuhdistin-musta",
 			"napinTeksti": "Katso tarjous"
 		},
 		"valmistajanKuva": null,

@@ -33,19 +33,20 @@
 			"2 in 1, integroitu paine- ja imuletku"
 		],
 		"ominaisuudet": [],
-		"hinta": 120.49,
+		"hinta": 135.14,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
 		"kumppanikauppa": true,
+		"affiliate": true,
 		"ostopaikka": {
-			"nimi": "Proshop",
-			"url": "https://www.proshop.fi/Tekstiilipesuri/Kaercher-Tekstiilipesuri-SE-2-Spot-carpet-cleaning-machine/3436563",
+			"nimi": "CS Megastore",
+			"url": "https://go.csmegastore.fi/t/t?a=1811255740&as=2137691255&t=2&tk=1&cupa_sku=24907470&fid=1684&url=https://www.csmegastore.fi/i/24907470/k%c3%a4rcher-se-2-spot-tekstiilipesuri-450-w-1-5-l-0-8-l-musta-harmaa-valkoinen",
 			"napinTeksti": "Katso tarjous"
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/datasheets/machines/fi_FI/1.081-410.0_PI_fi_FI.pdf",
-		"haettu": "2026-11-30"
+		"haettu": "2026-12-02"
 	},
 	{
 		"id": "se-2-spot-pure",
@@ -76,19 +77,20 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 148.09,
+		"hinta": 148.64,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
 		"kumppanikauppa": true,
+		"affiliate": true,
 		"ostopaikka": {
 			"nimi": "CS Megastore",
-			"url": "https://www.csmegastore.fi/i/25553884/kärcher-se-2-spot-pure-matonpuhdistin-1-081-416-0",
+			"url": "https://go.csmegastore.fi/t/t?a=1811255740&as=2137691255&t=2&tk=1&cupa_sku=25553884&fid=1684&url=https://www.csmegastore.fi/i/25553884/k%c3%a4rcher-se-2-spot-pure-matonpuhdistin-1-081-416-0",
 			"napinTeksti": "Katso tarjous"
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/manuals/html/BTA-5939401-000-04/FI.html",
-		"haettu": "2026-11-30"
+		"haettu": "2026-12-02"
 	},
 	{
 		"id": "se-5",
@@ -130,19 +132,20 @@
 			"2 in 1, integroitu paine- ja imuletku"
 		],
 		"ominaisuudet": [],
-		"hinta": 308.36,
+		"hinta": 303.01,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
 		"kumppanikauppa": true,
+		"affiliate": true,
 		"ostopaikka": {
-			"nimi": "Proshop",
-			"url": "https://www.proshop.fi/Siivous/Kaercher-SE-5-Carpetfurniture-cleaner/3276826",
+			"nimi": "CS Megastore",
+			"url": "https://go.csmegastore.fi/t/t?a=1811255740&as=2137691255&t=2&tk=1&cupa_sku=21025359&fid=1684&url=https://www.csmegastore.fi/i/21025359/k%c3%a4rcher-se-5-eu-tekstiilipesuri-1000-w-4-l-puhdas-likavesis%c3%a4ili%c3%b6t-1-081-230-0",
 			"napinTeksti": "Katso tarjous"
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/datasheets/machines/sv_SE/1.081-230.0_PI_sv_SE.pdf",
-		"haettu": "2026-11-30"
+		"haettu": "2026-12-02"
 	},
 	{
 		"id": "se-3-compact-home-n1",
@@ -179,19 +182,20 @@
 			"2 in 1, integroitu paine- ja imuletku"
 		],
 		"ominaisuudet": [],
-		"hinta": 200.28,
+		"hinta": 197.14,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
 		"kumppanikauppa": true,
+		"affiliate": true,
 		"ostopaikka": {
-			"nimi": "Proshop",
-			"url": "https://www.proshop.fi/Tekstiilipesuri/Kaercher-Tekstiilipesuri-Spray-extraction-cleaner-SE-3-Compact-Home-N1/3384570",
+			"nimi": "CS Megastore",
+			"url": "https://go.csmegastore.fi/t/t?a=1811255740&as=2137691255&t=2&tk=1&cupa_sku=24147126&fid=1684&url=https://www.csmegastore.fi/i/24147126/k%c3%a4rcher-se-3-compact-home-n1-tekstiilipesukone-1-081-539-0",
 			"napinTeksti": "Katso tarjous"
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/datasheets/machines/de_DE/1.081-539.0_PI_de_DE.pdf",
-		"haettu": "2026-11-30"
+		"haettu": "2026-12-02"
 	},
 	{
 		"id": "se-3-18-compact-ilman-akkua",
@@ -230,18 +234,19 @@
 			"Toimii myös märkäkuivaimurina"
 		],
 		"ominaisuudet": [],
-		"hinta": 156.9,
+		"hinta": 147.99,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
 		"kumppanikauppa": true,
+		"affiliate": true,
 		"ostopaikka": {
 			"nimi": "CS Megastore",
-			"url": "https://www.csmegastore.fi/i/9534762/kärcher-se-3-18-compact-tekstiilipesuri-18-v-ilman-akkua-ja-laturia",
+			"url": "https://go.csmegastore.fi/t/t?a=1811255740&as=2137691255&t=2&tk=1&cupa_sku=9534762&fid=1684&url=https://www.csmegastore.fi/i/9534762/k%c3%a4rcher-se-3-18-compact-tekstiilipesuri-18-v-ilman-akkua-ja-laturia",
 			"napinTeksti": "Katso tarjous"
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/datasheets/machines/fi_FI/1.081-500.0_PI_fi_FI.pdf",
-		"haettu": "2026-11-30"
+		"haettu": "2026-12-02"
 	}
 ]

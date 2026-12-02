@@ -188,7 +188,7 @@ Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin
 | `/tefal-tekstiilipesurit/` | `/tekstiilipesurin-pesuaine/` | pesuaineoppaassa | Sivuttain |
 | `/tefal-tekstiilipesurit/` | `/akkukayttoinen-tekstiilipesuri/` | akkukäyttöisten tekstiilipesurien sivulla | Sivuttain |
 | `/tekstiilipesuri-vai-hoyrypesuri/` | `/` | tekstiilipesurivertailussa | Ylös (pilari) |
-| `/tekstiilipesuri-vai-hoyrypesuri/` | `/bissell-tekstiilipesurit/` | Bissell Revolution HydroSteam | Sivuttain |
+| `/tekstiilipesuri-vai-hoyrypesuri/` | `/bissell-tekstiilipesurit/` | Bissell SpotClean HydroSteam Pro | Sivuttain |
 | `/tekstiilipesuri-vai-hoyrypesuri/` | `/karcher-se-3-compact/` | Kärcher SE 3 Compact | Sivuttain |
 | `/tekstiilipesuri-vai-hoyrypesuri/` | `/karcher-se-4-plus/` | SE 4 | Sivuttain |
 | `/tekstiilipesuri-vuokraus-vai-osto/` | `/karcher-se-2/` | Kärcher SE 2 Spot Care | Sivuttain |

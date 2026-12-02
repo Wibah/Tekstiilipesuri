@@ -60,7 +60,7 @@ for r in raaka:
         'hintaEnnenAlennusta': paras['ennen'] if paras else r['ennen'],
         'myynnissa': bool(paras) or r['varastossa'],
         'vainTuotetiedot': False,
-        'kumppanikauppa': bool(paras),
+        'kumppanikauppa': bool(paras), 'affiliate': bool(paras and paras.get('affiliate')),
         'ostopaikka': {'nimi': paras['nimi'], 'url': paras['url'], 'napinTeksti': 'Katso tarjous'} if paras
         else {'nimi': 'OBH Nordica', 'url': r['u'], 'napinTeksti': 'Katso tarjous'},
         'valmistajanKuva': None,

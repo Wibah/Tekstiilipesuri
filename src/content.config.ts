@@ -34,7 +34,7 @@ async function kumppanihinnat(): Promise<{ tuotteet: Record<string, any>; haettu
 }
 const kumppani = (t: any, k: any, haettu: string) =>
 	k && !t.myynnissa
-		? { ...t, hinta: k.hinta, hintaEnnenAlennusta: k.hintaEnnenAlennusta, ostopaikka: k.ostopaikka, myynnissa: true, vainTuotetiedot: false, kumppanikauppa: true, haettu }
+		? { ...t, hinta: k.hinta, hintaEnnenAlennusta: k.hintaEnnenAlennusta, ostopaikka: k.ostopaikka, myynnissa: true, vainTuotetiedot: false, kumppanikauppa: true, affiliate: Boolean(k.affiliate), haettu }
 		: t;
 // Kärcherin tuotteiden ostopaikkajärjestys (Villen päätös 2026-10-05): 1) Kärcherin oma ohjelma (12 %),
 // 2) eStore (12 %), 3) muut kaupat (noin 4 %). Järjestyksen valitsee hae_affiliate.py, joten tässä

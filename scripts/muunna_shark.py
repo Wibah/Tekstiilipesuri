@@ -59,7 +59,7 @@ for r in raaka:
         'ominaisuudet': [],
         'hinta': paras['hinta'] if paras else None,
         'hintaEnnenAlennusta': paras['ennen'] if paras else None,
-        'myynnissa': bool(paras), 'vainTuotetiedot': not paras, 'kumppanikauppa': bool(paras),
+        'myynnissa': bool(paras), 'vainTuotetiedot': not paras, 'kumppanikauppa': bool(paras), 'affiliate': bool(paras and paras.get('affiliate')),
         'ostopaikka': {'nimi': paras['nimi'], 'url': paras['url'], 'napinTeksti': 'Katso tarjous'} if paras
         else {'nimi': 'SharkNinja', 'url': r['u'], 'napinTeksti': 'Katso tuotetiedot'},
         'valmistajanKuva': None, 'lahde': r['u'], 'haettu': HAETTU,

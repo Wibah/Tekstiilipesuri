@@ -95,7 +95,7 @@ for r in raaka:
         'hintaEnnenAlennusta': paras['ennen'] if paras else None,
         'myynnissa': bool(paras),
         'vainTuotetiedot': not paras,
-        'kumppanikauppa': bool(paras),
+        'kumppanikauppa': bool(paras), 'affiliate': bool(paras and paras.get('affiliate')),
         'ostopaikka': {'nimi': paras['nimi'], 'url': paras['url'], 'napinTeksti': 'Katso tarjous'} if paras
         else {'nimi': 'Bissell.de', 'url': r['u'], 'napinTeksti': 'Katso tuotetiedot'},
         'valmistajanKuva': None,

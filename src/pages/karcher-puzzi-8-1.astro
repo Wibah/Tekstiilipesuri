@@ -37,7 +37,7 @@ const ukk = [
 	},
 	{
 		kysymys: 'Mikä ero on Puzzi 8/1:llä ja Puzzi 8/1 Adv:lla?',
-		vastaus: `Laite on sama. Adv-versiossa on lisäksi 240 mm:n lattiasuulake, pesukahva ja painehuuhteluputki, joten sillä pesee myös mattoja. ${adv.hinta != null ? `Kärcher.comissa Adv maksaa ${euroa(adv.hinta)} ja perusversio ${euroa(perus.hinta!)}.` : `Kärcher.com ei nyt myy Adv-versiota, ja perusversio maksaa siellä ${euroa(perus.hinta!)}.`}`,
+		vastaus: `Laite on sama. Adv-versiossa on lisäksi 240 mm:n lattiasuulake, pesukahva ja painehuuhteluputki, joten sillä pesee myös mattoja. ${adv.hinta != null ? `Adv maksaa ${adv.kumppanikauppa ? 'verkkokaupassa' : 'Kärcher.comissa'} ${euroa(adv.hinta)} ja perusversio Kärcher.comissa ${euroa(perus.hinta!)}.` : `Kärcher.com ei nyt myy Adv-versiota, ja perusversio maksaa siellä ${euroa(perus.hinta!)}.`}`,
 	},
 	{
 		kysymys: 'Mikä on Puzzi 8/1 C?',

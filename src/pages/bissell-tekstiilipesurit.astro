@@ -108,8 +108,8 @@ const ukk = [
 		<p>Pystymalli pesee koko maton tai kokolattiamaton kuten pölynimuri, ja sen harjatela irrottaa likaa syvemmältä kuin kannettavan pesurin pieni suulake. Bissellin pystymallit painavat kuitenkin {luku(Math.min(...pystyPainot))}–{luku(Math.max(...pystyPainot))} kg, vaativat säilytystilaa eivätkä mahdu huonekalujen alle. Sohvan ja portaiden pesuun kannettava SpotClean on kätevämpi.</p>
 		<ul>
 			<li><strong>PowerWash Pet</strong> ({euroa(powerwash.hinta!)}): {luku(k(powerwash).tehoW!)} W, {luku(k(powerwash).puhdasvesiL!)} litran puhdasvesisäiliö, {luku(k(powerwash).painoKg!)} kg.</li>
-			<li><strong>ProHeat 2x Revolution</strong> ({euroa(proheat.hinta!)}): {luku(k(proheat).tehoW!)} W, säiliöt {luku(k(proheat).puhdasvesiL!)} / {luku(k(proheat).likavesiL!)} l, {luku(k(proheat).painoKg!)} kg.</li>
-			<li><strong>Revolution HydroSteam</strong> ({euroa(revolution.hinta!)}): {luku(k(revolution).tehoW!)} W, säiliöt {luku(k(revolution).puhdasvesiL!)} / {luku(k(revolution).likavesiL!)} l, {luku(k(revolution).painoKg!)} kg, ja pesussa on mukana höyry.</li>
+			<li><strong>ProHeat 2x Revolution</strong>{proheat.hinta != null ? ` (${euroa(proheat.hinta)})` : ''}: {luku(k(proheat).tehoW!)} W, säiliöt {luku(k(proheat).puhdasvesiL!)} / {luku(k(proheat).likavesiL!)} l, {luku(k(proheat).painoKg!)} kg.</li>
+			<li><strong>Revolution HydroSteam</strong>{revolution.hinta != null ? ` (${euroa(revolution.hinta)})` : ''}: {luku(k(revolution).tehoW!)} W, säiliöt {luku(k(revolution).puhdasvesiL!)} / {luku(k(revolution).likavesiL!)} l, {luku(k(revolution).painoKg!)} kg, ja pesussa on mukana höyry.</li>
 		</ul>
 		<p>Telegraph valitsi Revolution HydroSteamin testissään (päivitetty 29.9.2026) parhaaksi ostokseksi, koska höyry irrotti kuivuneetkin viinitahrat. Telegraph kuitenkin moitti laitetta painavaksi ja kertoi, että laite kulutti paljon pesuainetta. The Sprucen testissä (päivitetty 2.10.2026) laite oli kova-ääninen, ja matto kuivui noin 15 tunnissa.</p>
 		<div class="mk-lista">{kortit(ryhmat.pysty).map((t) => <Korttirivi tuote={t} taso="h3" />)}</div>

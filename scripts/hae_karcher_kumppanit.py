@@ -44,7 +44,7 @@ hinnat = {}
 for t in ilman:
     paras = valitse(kaikki[t['tuotenumero']])
     if paras:
-        hinnat[t['id']] = {'hinta': paras['hinta'], 'hintaEnnenAlennusta': paras['ennen'], 'ostopaikka': ostopaikka(paras)}
+        hinnat[t['id']] = {'hinta': paras['hinta'], 'hintaEnnenAlennusta': paras['ennen'], 'ostopaikka': ostopaikka(paras), 'affiliate': bool(paras.get('affiliate'))}
         lataa_kuva(t['id'], kaikki[t['tuotenumero']])
 HINNAT.write_text(json.dumps({'haettu': HAETTU, 'tuotteet': hinnat}, ensure_ascii=False, indent='\t') + '\n', encoding='utf-8')
 
@@ -61,7 +61,7 @@ for r in raaka:
         'toimitusSisaltaa': r['toimitus'], 'ominaisuudet': [],
         'hinta': paras['hinta'] if paras else None,
         'hintaEnnenAlennusta': paras['ennen'] if paras else None,
-        'myynnissa': bool(paras), 'vainTuotetiedot': not paras, 'kumppanikauppa': bool(paras),
+        'myynnissa': bool(paras), 'vainTuotetiedot': not paras, 'kumppanikauppa': bool(paras), 'affiliate': bool(paras and paras.get('affiliate')),
         'ostopaikka': ostopaikka(paras) if paras else {'nimi': 'Kärcher', 'url': r['lahde'], 'napinTeksti': 'Katso tuotetiedot'},
         'valmistajanKuva': None, 'lahde': r['lahde'], 'haettu': HAETTU,
     })

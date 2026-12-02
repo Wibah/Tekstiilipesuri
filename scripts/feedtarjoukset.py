@@ -18,6 +18,10 @@ import urllib.request
 JUURI = pathlib.Path(__file__).resolve().parent.parent
 FEEDIT = JUURI / '.feedit'
 KUVAT = JUURI / 'src/assets/tuotteet'
+# Tekstiilipesuri.comin oma Adtraction-kanava. Kun kauppa on hyväksynyt kanavan, sen feed ladataan tällä kanavalla
+# (scripts/lataa_feedit.py), ja feedin linkki on seurantalinkki, joka otetaan ostolinkiksi (affiliate: true).
+# Muiden kauppojen feedit on ladattu painepesurit.fi:n kanavalla, joten niistä käytetään kaupan suoraa tuotesivua.
+OMA_KANAVA = '2137691255'
 # Feedin nimi → kaupan nimi tuotedataan (ei näytetä sivulla).
 KAUPAT = {'estore': 'eStore', 'csmega': 'CS Megastore', 'proshop': 'Proshop', 'multitronic': 'Multitronic',
           'staypro': 'Staypro', 'hobbybox': 'Hobbybox', 'virtasenkauppa': 'Virtasen kauppa', 'uittokalusto': 'Uittokalusto'}
@@ -55,8 +59,10 @@ def tarjoukset(skut, merkki):
                     continue
                 hinta, ale = eurot(r.get('price')), eurot(r.get('sale_price'))
                 url = urllib.parse.parse_qs(urllib.parse.urlparse(r['link']).query).get('url', [None])[0]
+                affiliate = f'as={OMA_KANAVA}' in r['link']
                 if hinta and url:
-                    tulos[s].append({'kauppa': kauppa, 'nimi': nimi, 'url': url, 'kuva': r.get('image_link'),
+                    tulos[s].append({'kauppa': kauppa, 'nimi': nimi, 'url': r['link'] if affiliate else url, 'affiliate': affiliate,
+                                     'kuva': r.get('image_link'),
                                      'hinta': ale if ale and ale < hinta else hinta,
                                      'ennen': hinta if ale and ale < hinta else None})
     # Feedeissä on virhehintoja (esim. 46112.2 €), joten yli 2,5-kertaa mediaanin tai yli 2000 €:n hinnat pois.
@@ -71,10 +77,13 @@ def tarjoukset(skut, merkki):
 
 
 def valitse(tt):
+    """Yksi ostopaikka: eStore (12 %) ensin, sitten halvin kauppa, joka on hyväksynyt tekstiilipesuri.comin kanavan
+    (affiliate-linkki), ja vasta sitten halvin muu kauppa (linkki ilman provisiota; 2026-12-02)."""
     if not tt:
         return None
     estore = [t for t in tt if t['kauppa'] == 'estore']
-    return min(estore or tt, key=lambda t: t['hinta'])
+    affiliate = [t for t in tt if t.get('affiliate')]
+    return min(estore or affiliate or tt, key=lambda t: t['hinta'])
 
 
 def lataa_kuva(tunnus, tt):
