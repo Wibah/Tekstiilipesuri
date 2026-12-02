@@ -46,7 +46,7 @@ Kaikki 2026-10-11 suunnitellut sivut on tehty. Seuraavat mahdolliset solmut, kun
 3. **Käyttökohteet:** portaat, patja ja lemmikkitahrat ovat etusivun käyttökohdelistassa, mutta niillä ei ole omaa sivua eikä hakudataa.
 ## Linkkikartta
 
-Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin sisäiset linkit ilman valikkoa ja murupolkua, yksi rivi kohdetta kohden (154 linkkiä).
+Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin sisäiset linkit ilman valikkoa ja murupolkua, yksi rivi kohdetta kohden (156 linkkiä).
 
 | Mistä | Mihin | Ankkuri | Linkki-intentti |
 |---|---|---|---|
@@ -59,14 +59,16 @@ Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin
 | `/` | `/karcher-se-3-compact/` | Kärcher SE 3 Compact | Sivuttain |
 | `/` | `/karcher-se-4-plus/` | SE 4 | Sivuttain |
 | `/` | `/bissell-spotclean-pro/` | Bissell SpotClean Pro | Sivuttain |
+| `/` | `/bissell-tekstiilipesurit/` | Bissellillä | Alas (tuki) |
+| `/` | `/karcher-se-6-signature-line/` | Kärcher SE 6 Signature Line | Sivuttain |
+| `/` | `/tefal-tekstiilipesurit/` | Tefalin | Alas (tuki) |
+| `/` | `/shark-tekstiilipesurit/` | Sharkin | Alas (tuki) |
+| `/` | `/karcher-se-2/` | Kärcher SE 2 Spot Care | Sivuttain |
 | `/` | `/karcher-tekstiilipesurit/` | Kärcher-opas → | Alas (tuki) |
 | `/` | `/akkukayttoinen-tekstiilipesuri/` | Akkukäyttöinen tekstiilipesuri Ei johtoa, joten sopii autoon ja paikkoihin ilman | Alas (tuki) |
 | `/` | `/tekstiilipesuri-vai-hoyrypesuri/` | tekstiilipesuri vai höyrypesuri | Alas (tuki) |
-| `/` | `/shark-tekstiilipesurit/` | Sharkin | Alas (tuki) |
-| `/` | `/tefal-tekstiilipesurit/` | Tefalin | Alas (tuki) |
 | `/` | `/ryobi-tekstiilipesurit/` | Ryobin | Alas (tuki) |
 | `/` | `/strome-tekstiilipesurit/` | Strömen | Alas (tuki) |
-| `/` | `/bissell-tekstiilipesurit/` | Bissellillä | Alas (tuki) |
 | `/akkukayttoinen-tekstiilipesuri/` | `/ryobi-tekstiilipesurit/` | Ryobi-tekstiilipesurien sivulla | Sivuttain |
 | `/akkukayttoinen-tekstiilipesuri/` | `/karcher-se-3-compact/` | SE 3 Compactin sivulla | Sivuttain |
 | `/akkukayttoinen-tekstiilipesuri/` | `/auton-penkkien-pesu-tekstiilipesurilla/` | auton penkkien pesu -sivulla | Sivuttain |
