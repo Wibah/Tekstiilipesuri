@@ -7,6 +7,7 @@ import Layout from '../layouts/Layout.astro';
 import Murupolku from '../components/Murupolku.astro';
 import Otsikkonauha from '../components/Otsikkonauha.astro';
 import Korttirivi from '../components/tuote/Korttirivi.astro';
+import Tuotekaruselli from '../components/tuote/Tuotekaruselli.astro';
 import Ukk from '../components/Ukk.astro';
 import { tuote, luku, euroa, mallisivut } from '../lib/tuotteet';
 
@@ -16,9 +17,18 @@ const se318home = await tuote('se-3-18-compact-home-akulla');
 const se3 = await tuote('se-3-compact');
 const cordless = await tuote('bissell-spotclean-cordless-3681n');
 const autoPro = await tuote('bissell-spotclean-auto-pro-select-3730n');
+const miniCordless = await tuote('bissell-spotclean-mini-cordless-4065n');
 // Akun kapasiteetti toimitussisällöstä: "Akku: 18 V / 2.5 Ah Battery Power -akku (1 kpl)" → "2,5".
 const ah = (t: typeof se318) => luku(Number(t.toimitusSisaltaa.find((r) => r.startsWith('Akku:'))?.match(/([\d.]+) Ah/)?.[1]));
 
+// Karuselli sivun alussa (Villen pyyntö 2026-12-03): akkumallit ensin, sitten johdolliset automallit.
+const karuselli = [
+	{ tuote: cordless, otsikko: 'Bissell SpotClean Cordless', sivu: '/bissell-tekstiilipesurit/', ankkuri: cordless.id, tagi: 'Paras autoon', kuvaus: 'Parkersin (16.3.2026) ja CAR Magazinen (13.4.2026) testeissä paras autoon.' },
+	{ tuote: se318home, otsikko: 'Kärcher SE 3-18 Compact Home', sivu: mallisivut['SE 3'], tagi: 'Kärcherin akkumalli', kuvaus: `Mukana ${ah(se318home)} Ah:n akku ja pikalaturi.` },
+	{ tuote: autoPro, otsikko: 'Bissell SpotClean Auto Pro Select', sivu: '/bissell-tekstiilipesurit/', ankkuri: autoPro.id, tagi: 'Johdollinen', kuvaus: `Tehty auton penkkeihin ja mattoihin, johto ${luku(autoPro.tekniset.virtajohtoM!)} m.` },
+	{ tuote: se3, otsikko: 'Kärcher SE 3 Compact', sivu: mallisivut['SE 3'], tagi: 'Edullinen', kuvaus: 'Kompakti verkkovirtamalli, mukana suulake auton istuimille.' },
+	{ tuote: miniCordless, otsikko: 'Bissell SpotClean Mini Cordless', sivu: '/bissell-tekstiilipesurit/', ankkuri: miniCordless.id, tagi: 'Kevyin akkumalli', kuvaus: `Bissellin pienin akkumalli, paino ${luku(miniCordless.tekniset.painoKg!)} kg.` },
+];
 const ukk = [
 	{
 		kysymys: 'Mikä on paras tekstiilipesuri autoon?',
@@ -47,6 +57,8 @@ const ukk = [
 		<Otsikkonauha otsikko="Auton penkkien pesu tekstiilipesurilla" />
 		<p>Auton kangaspenkit ja tekstiilimatot pestään kannettavalla tekstiilipesurilla, jossa on pieni verhoilu- tai rakosuulake. Paras on akkukäyttöinen malli, koska autolla ei yleensä ole pistorasiaa lähellä. Brittiläisissä autotesteissä paras oli Bissell SpotClean Cordless, ja Kärcherin akkumalli SE 3-18 Compact sai hyvän arvion.</p>
 		<p>Imuroi auto ennen pesua, käytä vähän vaahtoavaa pesuainetta ja tee lopuksi vetoja pelkällä imulla, jotta penkit kuivuvat nopeammin.</p>
+
+		<Tuotekaruselli otsikko="Suosittelemamme tekstiilipesurit auton penkkien pesuun" id="suositellut" kohteet={karuselli} />
 
 		<h2>Millainen tekstiilipesuri autoon?</h2>
 		<p>Autossa pestään ahtaissa paikoissa: penkkien saumoja, istuinten väliä ja jalkatilaa. Siksi auton tekstiilipesurin tärkeimmät ominaisuudet ovat:</p>

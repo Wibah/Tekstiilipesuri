@@ -8,6 +8,7 @@ import Layout from '../layouts/Layout.astro';
 import Murupolku from '../components/Murupolku.astro';
 import Otsikkonauha from '../components/Otsikkonauha.astro';
 import Korttirivi from '../components/tuote/Korttirivi.astro';
+import Tuotekaruselli from '../components/tuote/Tuotekaruselli.astro';
 import Ukk from '../components/Ukk.astro';
 import { tuote, paatuote, versionimi, luku, euroa, mallisivut } from '../lib/tuotteet';
 
@@ -16,6 +17,16 @@ const se4 = await paatuote('SE 4');
 const floor = await tuote('se-3-compact-floor');
 const revolution = await tuote('bissell-revolution-hydrosteam-3670n');
 const proheat = await tuote('bissell-proheat-2x-revolution-1858n');
+const powerwash = await tuote('bissell-powerwash-pet-3878n');
+const se6 = await paatuote('SE 6');
+// Karuselli sivun alussa (Villen pyyntö 2026-12-03): mallit, joissa on lattiasuulake tai harjatela matoille.
+const karuselli = [
+	{ tuote: se4, otsikko: 'Kärcher SE 4', sivu: mallisivut['SE 4'], tagi: 'Matoille', kuvaus: `${luku(se4.tekniset.tyoleveysMm!)} mm:n lattiasuulake ja ${luku(se4.tekniset.puhdasvesiL!)} litran säiliöt.` },
+	{ tuote: floor, otsikko: 'Kärcher SE 3 Compact Floor', sivu: mallisivut['SE 3'], tagi: 'Pienille matoille', kuvaus: 'Kompakti malli, mukana 2-in-1 XXL -suutin ja jatkoputket.' },
+	{ tuote: proheat, otsikko: 'Bissell ProHeat 2x Revolution', sivu: '/bissell-tekstiilipesurit/', ankkuri: proheat.id, tagi: 'Kokolattiamatolle', kuvaus: 'Pystymalli, jonka harjatela pesee koko maton.' },
+	{ tuote: powerwash, otsikko: 'Bissell PowerWash Pet', sivu: '/bissell-tekstiilipesurit/', ankkuri: powerwash.id, tagi: 'Pystymalli', kuvaus: `Pystymalli, jossa on ${luku(powerwash.tekniset.puhdasvesiL!)} litran puhdasvesisäiliö.` },
+	{ tuote: se6, otsikko: 'Kärcher SE 6 Signature Line', sivu: mallisivut['SE 6'], tagi: 'Varustelluin', kuvaus: `${luku(se6.tekniset.tyoleveysMm!)} mm:n lattiasuulake, laakasuodatin ja litra pesuainetta.` },
+];
 const puzzi = await tuote('puzzi-8-1-anniversary-edition');
 
 const ukk = [
@@ -46,6 +57,8 @@ const ukk = [
 		<Otsikkonauha otsikko="Maton pesu tekstiilipesurilla" />
 		<p>Pieni tai keskikokoinen matto pestään tekstiilipesurilla, jossa on lattia- tai mattosuulake. Koko maton tai kokolattiamaton pesuun sopii paremmin pystymalli, jonka harjatela irrottaa likaa syvemmältä. Laitteeseen laitetaan vähän vaahtoavaa tekstiilipesuainetta. Ennen pesua matto imuroidaan ja pesuainetta kokeillaan maton reunaan.</p>
 		<p>Syväpesty matto kuivuu Telegraphin mukaan tyypillisesti 6–12 tunnissa, joten pese matto päivällä ja tuuleta huone.</p>
+
+		<Tuotekaruselli otsikko="Suosittelemamme tekstiilipesurit maton pesuun" id="suositellut" kohteet={karuselli} />
 
 		<h2>Tekstiilipesuri matto: kannettava vai pystymalli?</h2>
 		<p>Maton koko ratkaisee, millainen laite kannattaa valita:</p>

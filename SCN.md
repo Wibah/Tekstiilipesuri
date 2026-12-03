@@ -46,7 +46,7 @@ Kaikki 2026-10-11 suunnitellut sivut on tehty. Seuraavat mahdolliset solmut, kun
 3. **Käyttökohteet:** portaat, patja ja lemmikkitahrat ovat etusivun käyttökohdelistassa, mutta niillä ei ole omaa sivua eikä hakudataa.
 ## Linkkikartta
 
-Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin sisäiset linkit ilman valikkoa ja murupolkua, yksi rivi kohdetta kohden (158 linkkiä).
+Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin sisäiset linkit ilman valikkoa ja murupolkua, yksi rivi kohdetta kohden (159 linkkiä).
 
 | Mistä | Mihin | Ankkuri | Linkki-intentti |
 |---|---|---|---|
@@ -76,10 +76,10 @@ Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin
 | `/akkukayttoinen-tekstiilipesuri/` | `/tekstiilipesuri-vuokraus-vai-osto/` | vuokrata | Sivuttain |
 | `/akkukayttoinen-tekstiilipesuri/` | `/bissell-tekstiilipesurit/` | Bissell SpotClean Cordless | Sivuttain |
 | `/akkukayttoinen-tekstiilipesuri/` | `/sohvan-pesu-tekstiilipesurilla/` | sohvan pesu -sivulla | Sivuttain |
-| `/auton-penkkien-pesu-tekstiilipesurilla/` | `/akkukayttoinen-tekstiilipesuri/` | akkukäyttöisten tekstiilipesurien sivulla | Sivuttain |
-| `/auton-penkkien-pesu-tekstiilipesurilla/` | `/tekstiilipesurin-pesuaine/` | pesuaineoppaassa | Sivuttain |
 | `/auton-penkkien-pesu-tekstiilipesurilla/` | `/bissell-tekstiilipesurit/` | Bissell SpotClean Cordless | Sivuttain |
 | `/auton-penkkien-pesu-tekstiilipesurilla/` | `/karcher-se-3-compact/` | SE 3-18 Compact | Sivuttain |
+| `/auton-penkkien-pesu-tekstiilipesurilla/` | `/akkukayttoinen-tekstiilipesuri/` | akkukäyttöisten tekstiilipesurien sivulla | Sivuttain |
+| `/auton-penkkien-pesu-tekstiilipesurilla/` | `/tekstiilipesurin-pesuaine/` | pesuaineoppaassa | Sivuttain |
 | `/auton-penkkien-pesu-tekstiilipesurilla/` | `/sohvan-pesu-tekstiilipesurilla/` | sohvan pesu -sivulla | Sivuttain |
 | `/auton-penkkien-pesu-tekstiilipesurilla/` | `/` | tekstiilipesurivertailussa | Ylös (pilari) |
 | `/bissell-spotclean-pro/` | `/bissell-tekstiilipesurit/` | Bissellin pystymalli | Ylös (pilari) |
@@ -147,13 +147,14 @@ Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin
 | `/karcher-tekstiilipesurit/` | `/tekstiilipesurin-pesuaine/` | tekstiilipesurin pesuaineoppaassa | Sivuttain |
 | `/karcher-tekstiilipesurit/` | `/karcher-tekstiilipesuri-varaosat/` | Kärcher tekstiilipesuri varaosat -sivulla | Alas (tuki) |
 | `/karcher-tekstiilipesurit/` | `/karcher-tekstiilipesuri-ei-tule-vetta/` | Kärcherin vianetsintäohjeessa | Alas (tuki) |
+| `/maton-pesu-tekstiilipesurilla/` | `/karcher-se-4-plus/` | Kärcher SE 4 | Sivuttain |
+| `/maton-pesu-tekstiilipesurilla/` | `/karcher-se-3-compact/` | Kärcher SE 3 Compact Floor | Sivuttain |
+| `/maton-pesu-tekstiilipesurilla/` | `/bissell-tekstiilipesurit/` | Bissell PowerWash Pet | Sivuttain |
+| `/maton-pesu-tekstiilipesurilla/` | `/karcher-se-6-signature-line/` | Kärcher SE 6 Signature Line | Sivuttain |
 | `/maton-pesu-tekstiilipesurilla/` | `/karcher-puzzi-8-1/` | Kärcher Puzzi 8/1 | Sivuttain |
 | `/maton-pesu-tekstiilipesurilla/` | `/tekstiilipesurin-pesuaine/` | pesuaineoppaassa | Sivuttain |
 | `/maton-pesu-tekstiilipesurilla/` | `/karcher-tekstiilipesuri-varaosat/` | varaosasivulla | Sivuttain |
 | `/maton-pesu-tekstiilipesurilla/` | `/karcher-tekstiilipesurit/` | Kärcher-tekstiilipesurien sivulla | Sivuttain |
-| `/maton-pesu-tekstiilipesurilla/` | `/karcher-se-4-plus/` | Kärcher SE 4 | Sivuttain |
-| `/maton-pesu-tekstiilipesurilla/` | `/karcher-se-3-compact/` | Kärcher SE 3 Compact Floor | Sivuttain |
-| `/maton-pesu-tekstiilipesurilla/` | `/bissell-tekstiilipesurit/` | Bissell Revolution HydroSteam | Sivuttain |
 | `/maton-pesu-tekstiilipesurilla/` | `/sohvan-pesu-tekstiilipesurilla/` | sohvan pesu -sivulla | Sivuttain |
 | `/maton-pesu-tekstiilipesurilla/` | `/` | tekstiilipesurivertailussa | Ylös (pilari) |
 | `/maton-pesu-tekstiilipesurilla/` | `/tekstiilipesuri-vuokraus-vai-osto/` | vuokraus vai osto -sivulla | Sivuttain |
