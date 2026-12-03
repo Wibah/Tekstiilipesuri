@@ -1,5 +1,7 @@
 ---
-// Kärcherin tekstiilipesureiden pesu- ja hoitoaineet (kokoelma pesuaineet, npm run hae:pesuaineet).
+// Kärcherin tekstiilipesureiden pesu- ja hoitoaineet (kokoelma pesuaineet, npm run hae:pesuaineet). Oikeassa reunassa
+// vihreä "Katso tarjous" -nappi affiliate-linkillä myynnissä oleville aineille (Villen pyyntö 2026-12-03, poikkeus
+// "Siirry kauppaan" -säännöstä).
 import { getCollection } from 'astro:content';
 import { euroa, karcherLinkki } from '../../lib/tuotteet';
 
@@ -15,7 +17,7 @@ const aineet = (await getCollection('pesuaineet'))
 <div class="tp-taulu">
 	<table class="tp-versiot">
 		<thead>
-			<tr><th scope="col">Pesuaine</th><th scope="col">Koko</th><th scope="col">Hinta Kärcher.comissa</th><th scope="col">Valmistajan kuvaus</th></tr>
+			<tr><th scope="col">Pesuaine</th><th scope="col">Koko</th><th scope="col">Hinta Kärcher.comissa</th><th scope="col">Valmistajan kuvaus</th><th scope="col"><span class="tp-piilo">Osta</span></th></tr>
 		</thead>
 		<tbody>
 			{aineet.map((a) => {
@@ -25,7 +27,8 @@ const aineet = (await getCollection('pesuaineet'))
 					<th scope="row"><a href={linkki.url} target="_blank" rel={linkki.rel}>{a.merkki} {a.nimi.replace(/,\s*[\d.,]+\s*(l|ml|kg|Tablets)$/i, '')}</a></th>
 					<td>{a.pakkauskoko?.replace('Tablets', 'tablettia') ?? '–'}</td>
 					<td>{a.myynnissa && a.hinta != null ? euroa(a.hinta) : 'Ei myynnissä verkossa'}</td>
-					<td>{a.kuvaus}</td>
+					<td class="tp-sopii">{a.kuvaus}</td>
+					<td class="tp-varaosa-nappi">{a.myynnissa && a.hinta != null && <a href={linkki.url} target="_blank" rel={linkki.rel} class="mk-osta">Katso tarjous</a>}</td>
 				</tr>
 				);
 			})}

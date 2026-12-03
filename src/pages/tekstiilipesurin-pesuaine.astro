@@ -46,7 +46,7 @@ const ukk = [
 	},
 	{
 		kysymys: 'Mikä ero on Kärcherin RM 519:llä ja RM 519N:llä?',
-		vastaus: `Kumpikin on Kärcherin nestemäinen pesuaine kotikäyttöön tarkoitettuihin malleihin. RM 519N Beyond koostuu Kärcherin mukaan yli 99-prosenttisesti luonnollisista ainesosista, ja Kärcher markkinoi sitä perheille, allergikoille ja lemmikkikoteihin. Kärcher.comissa RM 519N maksaa ${euroa(rm519n.hinta!)} ja RM 519 ${euroa(rm519.hinta!)}.`,
+		vastaus: `Kumpikin on Kärcherin nestemäinen pesuaine kotikäyttöön tarkoitettuihin malleihin. RM 519N Beyond koostuu Kärcherin mukaan yli 99-prosenttisesti luonnollisista ainesosista, ja Kärcher markkinoi sitä perheille, allergikoille ja lemmikkikoteihin. ${rm519n.myynnissa && rm519n.hinta != null ? `Kärcher.comissa RM 519N maksaa ${euroa(rm519n.hinta)} ja RM 519 ${euroa(rm519.hinta!)}.` : `Kärcher.com ei nyt myy RM 519N:ää, ja RM 519 maksaa siellä ${euroa(rm519.hinta!)}.`}`,
 	},
 	{
 		kysymys: 'Sopiiko Kärcherin pesuaine Bissellin tekstiilipesuriin?',
@@ -65,14 +65,14 @@ const ukk = [
 	<main class="article-layout">
 		<Murupolku polku={[{ nimi: 'Etusivu', sivu: '/' }, { nimi: 'Tekstiilipesurin pesuaine', sivu: '/tekstiilipesurin-pesuaine/' }]} />
 		<Otsikkonauha otsikko="Tekstiilipesuri pesuaine – mitkä aineet sopivat mihinkin pesureihin?" />
-		<p>Tekstiilipesuriin laitetaan vähän vaahtoavaa tekstiilipesuainetta, joka on tehty juuri ruiskutus- ja imupesuun. Kärcherin kotikäyttöön tarkoitettuihin malleihin sopii RM 519 ({euroa(rm519.hinta!)} / litra) tai sen luonnollisista ainesosista valmistettu versio RM 519N ({euroa(rm519n.hinta!)} / litra). Puzzi-ammattilaitteisiin Kärcher myy RM 760 -pesuainetta tabletteina ja jauheena.</p>
+		<p>Tekstiilipesuriin laitetaan vähän vaahtoavaa tekstiilipesuainetta, joka on tehty juuri ruiskutus- ja imupesuun. Kärcherin kotikäyttöön tarkoitettuihin malleihin sopii RM 519 ({euroa(rm519.hinta!)} / litra) tai sen luonnollisista ainesosista valmistettu versio RM 519N{rm519n.myynnissa && rm519n.hinta != null ? ` (${euroa(rm519n.hinta)} / litra)` : ''}. Puzzi-ammattilaitteisiin Kärcher myy RM 760 -pesuainetta tabletteina ja jauheena.</p>
 		<p>Tällä sivulla ovat kaikki Kärcher.comin tekstiilipesuaineet ja -hoitoaineet, niiden erot ja annostelu. Lopussa on vinkkejä siihen, miten pesuainetta käytetään niin, ettei kankaaseen jää jäämiä.</p>
 
 		<h2>Kärcher tekstiilipesuri pesuaine kotikäyttöön sopiviin malleihin</h2>
-		<p>Kärcherin SE-mallien mukana tulee RM 519 -pesuainetta: SE 3 Compactin mukana 100 ml ja SE 4 Plussan mukana litra. Kärcher.com myy näihin malleihin kolmea ainetta:</p>
+		<p>Kärcherin SE-mallien mukana tulee RM 519 -pesuainetta: SE 3 Compactin mukana 100 ml ja SE 4 Plussan mukana litra. Kärcherin aineet näihin malleihin:</p>
 		<ul>
 			<li><strong>RM 519</strong> on nestemäinen pesuaine mattojen, huonekalujen verhoilujen ja auton penkkien ylläpitopesuun. Kärcherin mukaan se kuivuu nopeasti.</li>
-			<li><strong>RM 519N Beyond</strong> on Kärcherin mukaan yli 99-prosenttisesti luonnollisista ainesosista valmistettu pesuaine. Se on Kärcher.comissa RM 519:ää edullisempi ({euroa(rm519n.hinta!)} ja {euroa(rm519.hinta!)}).</li>
+			<li><strong>RM 519N Beyond</strong> on Kärcherin mukaan yli 99-prosenttisesti luonnollisista ainesosista valmistettu pesuaine. {rm519n.myynnissa && rm519n.hinta != null ? (rm519n.hinta < rm519.hinta! ? `Se on Kärcher.comissa RM 519:ää edullisempi (${euroa(rm519n.hinta)} ja ${euroa(rm519.hinta!)}).` : `Se maksaa Kärcher.comissa ${euroa(rm519n.hinta)}.`) : 'Kärcher.com ei nyt myy sitä.'}</li>
 			<li><strong>Tekstiilinhoitoaine RM 762</strong> ({rm762.pakkauskoko}, {euroa(rm762.hinta!)}) puhdistaa ja jättää kankaaseen suojan, joka Kärcherin mukaan hidastaa uudelleenlikaantumista.</li>
 		</ul>
 		<PesuaineTaulu ammatti={false} />
