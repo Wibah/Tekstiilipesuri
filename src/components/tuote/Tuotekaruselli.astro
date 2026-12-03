@@ -1,0 +1,91 @@
+---
+// Vaakasuunnassa vieritettävä tuotekorttikaruselli (Villen pyyntö 2026-12-03, ensimmäisenä sohvan pesu -sivulla).
+// Kortissa ovat kuva, merkintä, malli, lyhyt kuvaus, säiliöt ja paino, hinta sekä osto- ja tietonappi samoin
+// teksteinä ja rel-attribuutein kuin Korttirivissä. Vieritys: puhelimessa pyyhkäisy (scroll-snap), muuten myös
+// nuolinapit. Mallit ilman hintaa jätetään pois, koska kortit näytetään vain ostettavista malleista.
+import { Image } from 'astro:assets';
+import { euroa, luku, sailiot, ostonappi, type Tuote } from '../../lib/tuotteet';
+
+interface Kohde {
+	tuote: Tuote;
+	otsikko?: string; // oletus "<merkki> <nimi>"
+	sivu?: string; // mallin tai merkin sivu sivustolla
+	ankkuri?: string;
+	tagi?: string;
+	kuvaus?: string;
+}
+interface Props {
+	otsikko: string; // karusellin H2
+	id: string; // otsikon ankkuri, myös karusellin tunniste
+	kohteet: Kohde[];
+}
+
+const { otsikko, id, kohteet } = Astro.props;
+const kuvat = import.meta.glob<{ default: ImageMetadata }>('/src/assets/tuotteet/*', { eager: true });
+const kortit = kohteet
+	.filter((k) => k.tuote.myynnissa && k.tuote.hinta != null)
+	.map((k) => {
+		const t = k.tuote;
+		const tiedot = [sailiot(t) && `Säiliöt ${sailiot(t)}`, t.tekniset.painoKg != null && `${luku(t.tekniset.painoKg)} kg`].filter(Boolean).join(', ');
+		return {
+			...k,
+			nimi: k.otsikko ?? `${t.merkki} ${t.nimi}`,
+			kuva: t.kuva ? kuvat[`/src/assets/tuotteet/${t.kuva}`]?.default : undefined,
+			linkki: k.sivu && k.ankkuri ? `${k.sivu}#${k.ankkuri}` : k.sivu,
+			rel: t.affiliate ? 'sponsored nofollow noopener' : 'nofollow noopener',
+			alennus: t.hintaEnnenAlennusta != null && t.hintaEnnenAlennusta > t.hinta!,
+			tiedot,
+		};
+	});
+---
+<section class="kar" aria-labelledby={id}>
+	<div class="kar-otsikko">
+		<h2 id={id}>{otsikko}</h2>
+		<div class="kar-nuolet">
+			<button type="button" class="kar-nuoli" data-suunta="-1" aria-label="Edelliset tuotteet">‹</button>
+			<button type="button" class="kar-nuoli" data-suunta="1" aria-label="Seuraavat tuotteet">›</button>
+		</div>
+	</div>
+	<div class="kar-rata" tabindex="0" role="region" aria-label={otsikko}>
+		{kortit.map((k) => (
+			<article class="kar-kortti">
+				<a href={k.linkki ?? k.tuote.ostopaikka.url} {...(k.linkki ? {} : { target: '_blank', rel: k.rel })} class="kar-kuva">
+					{k.kuva && <Image src={k.kuva} alt={`${k.tuote.merkki} ${k.tuote.nimi} tekstiilipesuri`} width={320} loading="lazy" />}
+				</a>
+				{k.tagi && <span class="tp-tagi">{k.tagi}</span>}
+				<h3>{k.linkki ? <a href={k.linkki}>{k.nimi}</a> : k.nimi}</h3>
+				{k.kuvaus && <p class="kar-kuvaus">{k.kuvaus}</p>}
+				{k.tiedot && <p class="kar-tiedot">{k.tiedot}</p>}
+				<p class="kar-hinta">
+					{euroa(k.tuote.hinta!)}
+					{k.alennus && <s>{euroa(k.tuote.hintaEnnenAlennusta!)}</s>}
+				</p>
+				<div class="kar-napit">
+					<a href={k.tuote.ostopaikka.url} target="_blank" rel={k.rel} class="mk-osta">{ostonappi(k.tuote)}</a>
+					{k.linkki && <a href={k.linkki} class="mk-tiedot" aria-label={`Katso tiedot ja hinta: ${k.nimi}`}>Katso tiedot ja hinta</a>}
+				</div>
+			</article>
+		))}
+	</div>
+</section>
+
+<script>
+	document.querySelectorAll<HTMLElement>('.kar').forEach((kar) => {
+		const rata = kar.querySelector<HTMLElement>('.kar-rata')!;
+		const nuolet = kar.querySelectorAll<HTMLButtonElement>('.kar-nuoli');
+		const paivita = () => {
+			nuolet[0].disabled = rata.scrollLeft <= 2;
+			nuolet[1].disabled = rata.scrollLeft + rata.clientWidth >= rata.scrollWidth - 2;
+		};
+		nuolet.forEach((n) =>
+			n.addEventListener('click', () => {
+				const kortti = rata.querySelector<HTMLElement>('.kar-kortti');
+				const askel = kortti ? kortti.offsetWidth + 16 : rata.clientWidth;
+				rata.scrollBy({ left: Number(n.dataset.suunta) * askel, behavior: 'smooth' });
+			}),
+		);
+		rata.addEventListener('scroll', paivita, { passive: true });
+		window.addEventListener('resize', paivita);
+		paivita();
+	});
+</script>

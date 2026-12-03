@@ -46,7 +46,7 @@ Kaikki 2026-10-11 suunnitellut sivut on tehty. Seuraavat mahdolliset solmut, kun
 3. **Käyttökohteet:** portaat, patja ja lemmikkitahrat ovat etusivun käyttökohdelistassa, mutta niillä ei ole omaa sivua eikä hakudataa.
 ## Linkkikartta
 
-Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin sisäiset linkit ilman valikkoa ja murupolkua, yksi rivi kohdetta kohden (156 linkkiä).
+Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin sisäiset linkit ilman valikkoa ja murupolkua, yksi rivi kohdetta kohden (158 linkkiä).
 
 | Mistä | Mihin | Ankkuri | Linkki-intentti |
 |---|---|---|---|
@@ -172,7 +172,9 @@ Koottu valmiista sivustosta skriptillä `scripts/linkkikartta.py`. Leipätekstin
 | `/shark-tekstiilipesurit/` | `/maton-pesu-tekstiilipesurilla/` | maton pesu -sivulla | Sivuttain |
 | `/sohvan-pesu-tekstiilipesurilla/` | `/karcher-se-3-compact/` | Kärcher SE 3 Compact | Sivuttain |
 | `/sohvan-pesu-tekstiilipesurilla/` | `/bissell-spotclean-pro/` | Bissell SpotClean Pro | Sivuttain |
+| `/sohvan-pesu-tekstiilipesurilla/` | `/tefal-tekstiilipesurit/` | Tefal Clean It | Sivuttain |
 | `/sohvan-pesu-tekstiilipesurilla/` | `/bissell-tekstiilipesurit/` | Bissell SpotClean Plus | Sivuttain |
+| `/sohvan-pesu-tekstiilipesurilla/` | `/shark-tekstiilipesurit/` | Shark StainStriker | Sivuttain |
 | `/sohvan-pesu-tekstiilipesurilla/` | `/karcher-tekstiilipesurit/` | Kärcher SE 2 Spot Care | Sivuttain |
 | `/sohvan-pesu-tekstiilipesurilla/` | `/maton-pesu-tekstiilipesurilla/` | maton pesu -sivullaan | Sivuttain |
 | `/sohvan-pesu-tekstiilipesurilla/` | `/` | tekstiilipesurivertailussa | Ylös (pilari) |

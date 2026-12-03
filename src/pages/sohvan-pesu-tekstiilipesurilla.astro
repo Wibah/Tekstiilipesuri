@@ -7,6 +7,7 @@ import Layout from '../layouts/Layout.astro';
 import Murupolku from '../components/Murupolku.astro';
 import Otsikkonauha from '../components/Otsikkonauha.astro';
 import Korttirivi from '../components/tuote/Korttirivi.astro';
+import Tuotekaruselli from '../components/tuote/Tuotekaruselli.astro';
 import Ukk from '../components/Ukk.astro';
 import { merkinTuotteet, tuote, luku, euroa, mallisivut } from '../lib/tuotteet';
 
@@ -16,6 +17,16 @@ const se2 = await tuote('se-2-spot-care');
 const bissell = await merkinTuotteet('Bissell');
 const pro = bissell.find((t) => t.tuotenumero === '1558N')!;
 const plus = bissell.find((t) => t.tuotenumero === '3724N')!;
+const tefal = await tuote('tefal-clean-it-iz5020f0');
+const shark = await tuote('shark-px200eut');
+// Karuselli sivun alussa (Villen pyyntö 2026-12-03): sohvaan sopivat kannettavat mallit, joilla on verhoilu- tai tahrasuulake.
+const karuselli = [
+	{ tuote: se3, otsikko: 'Kärcher SE 3 Compact', sivu: mallisivut['SE 3'], tagi: 'Paras kotiin', kuvaus: 'Kompakti malli, mukana 88 mm:n verhoilusuulake.' },
+	{ tuote: pro, otsikko: 'Bissell SpotClean Pro', sivu: '/bissell-spotclean-pro/', tagi: 'Isot säiliöt', kuvaus: 'Bissellin kannettavista malleista suurimmat säiliöt.' },
+	{ tuote: tefal, otsikko: 'Tefal Clean It', sivu: '/tefal-tekstiilipesurit/', tagi: 'Neljä suulaketta', kuvaus: 'Kannettava malli, jossa on itsepuhdistus.' },
+	{ tuote: plus, otsikko: 'Bissell SpotClean Plus', sivu: '/bissell-tekstiilipesurit/', ankkuri: plus.id, tagi: 'Kevyt', kuvaus: 'Kevyt malli tahroihin ja nojatuoleille.' },
+	{ tuote: shark, otsikko: 'Shark StainStriker', sivu: '/shark-tekstiilipesurit/', tagi: 'Nopeisiin tahroihin', kuvaus: 'Independentin testissä (23.4.2026) paras nopeisiin tahroihin.' },
+];
 const letku = (t: typeof se3) => t.toimitusSisaltaa.find((r) => r.startsWith('Imuletkun pituus'))?.replace(/^Imuletkun pituus:\s*/, '').replace('.', ',');
 
 const ukk = [
@@ -46,6 +57,8 @@ const ukk = [
 		<Otsikkonauha otsikko="Sohvan pesu tekstiilipesurilla" />
 		<p>Sohva pestään kannettavalla tekstiilipesurilla tai monitoimimallilla, jossa on verhoilusuulake. Laite ruiskuttaa veden ja pesuaineen seosta kankaaseen ja imee sen heti takaisin irronneen lian kanssa. Laitteeseen laitetaan vähän vaahtoavaa tekstiilipesuainetta. Ennen pesua sohva imuroidaan, pesumerkintä tarkistetaan ja ainetta kokeillaan piilossa olevaan kohtaan.</p>
 		<p>Tuoreet tahrat lähtevät yleensä hyvin, mutta vanhat rasvatahrat usein vain vaalenevat. Kangas jää kosteaksi, joten varaa aikaa kuivumiselle.</p>
+
+		<Tuotekaruselli otsikko="Suosittelemamme tekstiilipesurit sohvan pesuun" id="suositellut" kohteet={karuselli} />
 
 		<h2>Mikä tekstiilipesuri sohvalle?</h2>
 		<p>Sohvan pesuun riittää kannettava tekstiilipesuri, jossa on verhoilusuulake. Isoa pystymallia ei tarvita, koska sohvassa pestään pystypintoja, tyynyjä ja saumoja. Katso valitessasi kolmea asiaa:</p>
