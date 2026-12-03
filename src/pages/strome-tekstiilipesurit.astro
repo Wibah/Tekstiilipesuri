@@ -6,6 +6,7 @@
 // Ströme PowerClean -tarvikesarja on pölynimureille. Kirjoitettu tekstiilipesuri-writer-skillillä. Tiedot:
 // npm run hae:strome (Verkkokauppa.comin tuotesivu ja käyttöohje, tarkistettu 2026-10-11).
 import Layout from '../layouts/Layout.astro';
+import stromeRaaka from '../data/tuotteet/strome.json';
 import Murupolku from '../components/Murupolku.astro';
 import TuoteSchema from '../components/tuote/TuoteSchema.astro';
 import TuoteHero from '../components/tuote/TuoteHero.astro';
@@ -45,6 +46,8 @@ const ukk = [
 ];
 // "4.3/5 (117 arviota)" → "4,3/5 tähteä 117 arviossa".
 const arviot = v('Arviot').replace(/^([\d.]+)\/5 \((\d+) arviota\)$/, (_, k, n) => `${k.replace('.', ',')}/5 tähteä ${n} arviossa`);
+// Tekniset tiedot ja käyttäjäarviot ovat raakadatasta (muunna_strome.py), hinta viikoittaisesta hausta (kauppahinnat.json).
+const arviotHaettu = stromeRaaka.find((t) => t.id === 'strome-powerclean-56a')!.haettu;
 ---
 <Layout
 	title="Ströme tekstiilipesuri kokemuksia – PowerClean 56A, käyttöohje ja hinta 2026"
@@ -65,10 +68,10 @@ const arviot = v('Arviot').replace(/^([\d.]+)\/5 \((\d+) arviota\)$/, (_, k, n) 
 		<h2>Tekniset tiedot ja toimitussisältö</h2>
 		<TeknisetTiedot tuote={s} />
 		<p>Lisäksi Verkkokauppa.com ilmoittaa imupaineeksi {v('Imupaine')}, suihkutusveden määräksi {v('Suihkutusveden määrä')}, melutasoksi {v('Melutaso')} ja suojausluokaksi {v('IP-suojausluokka')}. Pumppu on kalvopumppu.</p>
-		<p class="tp-lahde">Tiedot ja hinta: Verkkokauppa.com, tarkistettu {paiva(s.haettu)}.</p>
+		<p class="tp-lahde">Tiedot: Verkkokauppa.com, tarkistettu {paiva(arviotHaettu)}. Hinta tarkistettu {paiva(s.haettu)}.</p>
 
 		<h2>Ströme tekstiilipesuri kokemuksia ja arviot</h2>
-		<p>Ströme PowerClean 56A:sta ei ole julkaistu toimituksellisia testejä. Verkkokauppa.comissa laitteen käyttäjät olivat antaneet sille keskimäärin {arviot} (tarkistettu {paiva(s.haettu)}). Arviot ovat kaupan omia, ja ne koskevat Verkkokauppa.comin omaa tuotemerkkiä, mikä kannattaa pitää mielessä niitä lukiessa.</p>
+		<p>Ströme PowerClean 56A:sta ei ole julkaistu toimituksellisia testejä. Verkkokauppa.comissa laitteen käyttäjät olivat antaneet sille keskimäärin {arviot} (tarkistettu {paiva(arviotHaettu)}). Arviot ovat kaupan omia, ja ne koskevat Verkkokauppa.comin omaa tuotemerkkiä, mikä kannattaa pitää mielessä niitä lukiessa.</p>
 		<p>Jos sinulla on Ströme-tekstiilipesuri, kerro kokemuksesi sivun lopussa olevalla lomakkeella.</p>
 
 		<h2>Ströme tekstiilipesuri käyttöohje</h2>

@@ -21,4 +21,4 @@ import { euroa, paiva } from '../../lib/tuotteet';
 		</tbody>
 	</table>
 </div>
-<p class="tp-lahde">Hinnat tarkistettu {paiva(vuokrat[0].tarkistettu)} vuokraamoiden sivuilta. Tarkista ajantasainen hinta vuokraamolta ennen varausta.</p>
+<p class="tp-lahde">Hinnat tarkistettu {paiva(vuokrat.map((v) => v.tarkistettu).sort()[0])} vuokraamoiden sivuilta. Tarkista ajantasainen hinta vuokraamolta ennen varausta.</p>

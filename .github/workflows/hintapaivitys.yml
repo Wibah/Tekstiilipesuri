@@ -1,0 +1,95 @@
+# Viikoittainen hintapäivitys (Villen päätös 2026-12-03: kaikki hinnat päivitetään kerran viikossa, eikä sivuilla saa
+# näkyä vanhoja tarkistuspäiviä). Ajaa kaikki hintahaut ja vie muutokset tarkistushaaraan hinnat/PVM (ei mainiin).
+# Pull request kertoo hinta-, kauppa- ja saatavuusmuutokset; Ville hyväksyy julkaisun yhdistämällä sen.
+# Malli: ikkunanpesurobotti.fi:n .github/workflows/hintapaivitys.yml.
+name: Hintapäivitys
+
+on:
+  schedule:
+    - cron: '0 5 * * 1' # maanantaisin klo 5 UTC (7 Suomen talviaikaa)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: hintapaivitys
+  cancel-in-progress: false
+
+jobs:
+  paivitys:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Riippuvuudet
+        run: |
+          npm ci
+          pip install playwright
+          python3 -m playwright install --with-deps chromium
+
+      - name: Lataa kumppanifeedit
+        run: python3 scripts/lataa_feedit.py
+
+      - name: Hae hinnat
+        run: |
+          set -o pipefail
+          {
+            npm run --silent hae:karcher
+            npm run --silent hae:kumppanit
+            npm run --silent hae:karcher-affiliate
+            npm run --silent hae:varusteet
+            npm run --silent hae:pesuaineet
+            npm run --silent hae:bissell
+            npm run --silent hae:shark
+            npm run --silent hae:tefal
+            npm run --silent hae:kauppahinnat
+          } 2>&1 | tee "$RUNNER_TEMP/raportti.txt"
+
+      - name: Build (tarkistaa, ettei mikään sivu rikkoudu)
+        run: npm run build
+
+      - name: Tarkistushaara ja pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- src/data && [ -z "$(git ls-files --others --exclude-standard src/assets/tuotteet src/data)" ]; then
+            echo "Ei muutoksia." >> "$GITHUB_STEP_SUMMARY"; exit 0
+          fi
+          PVM=$(date -u +%Y-%m-%d)
+          HAARA="hinnat/$PVM"
+          git config user.name "Ville Hinkkanen"
+          git config user.email "ville.hinkkanen@gmail.com" # sama kuin Villen commiteissa, jotta Vercel tekee esikatselun
+          git checkout -b "$HAARA"
+          git add src/data src/assets/tuotteet
+          git commit -m "Weekly price update $PVM" -m "Prices, shops and stock from Kärcher.com, the partner feeds, shop pages and rental pages (.github/workflows/hintapaivitys.yml)."
+          git push -f origin "$HAARA"
+          {
+            echo "Viikoittainen hintapäivitys $PVM. Yhdistä, kun muutokset näyttävät oikeilta: yhdistäminen julkaisee ne tuotantoon."
+            echo
+            echo "Hinta-, kauppa- ja saatavuusmuutokset:"
+            echo
+            python3 scripts/hintamuutokset.py origin/main
+            echo
+            echo "Huomiot hauista (tyhjä = kaikki hinnat löytyivät):"
+            echo
+            echo '```'
+            grep -E "EI HINTAA|EI FEEDISSÄ|Ei feedissä|ei kumppanikaupoissa|virhehinta|Playwright puuttuu" "$RUNNER_TEMP/raportti.txt" || true
+            echo '```'
+          } > "$RUNNER_TEMP/pr.md"
+          cat "$RUNNER_TEMP/pr.md" >> "$GITHUB_STEP_SUMMARY"
+          gh pr create --base main --head "$HAARA" --title "Hintapäivitys $PVM" --body-file "$RUNNER_TEMP/pr.md" \
+            || echo "Pull requestia ei voitu avata (tarkista Settings → Actions → General → 'Allow GitHub Actions to create and approve pull requests'). Haara $HAARA on pushattu." >> "$GITHUB_STEP_SUMMARY"

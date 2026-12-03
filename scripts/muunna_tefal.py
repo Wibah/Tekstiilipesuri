@@ -14,6 +14,7 @@ provisiota, kuten Kärcher.com). OBH Nordicalla on affiliate-ohjelma, johon void
 Kirjoittaa tiedoston src/data/tuotteet/tefal.json. Älä muokkaa tulosta käsin.
 """
 
+import datetime
 import json
 import pathlib
 import re
@@ -24,6 +25,8 @@ JUURI = pathlib.Path(__file__).resolve().parent.parent
 RAAKA = sorted((JUURI / 'data/tefal').glob('obhnordica-*.json'))[-1]
 ULOS = JUURI / 'src/data/tuotteet/tefal.json'
 HAETTU = re.search(r'(\d{4}-\d{2}-\d{2})', RAAKA.name).group(1)
+# Sivulla näkyvä hinnan tarkistuspäivä on feedin latauspäivä, ei teknisten tietojen keruupäivä (2026-12-03).
+HINTA_HAETTU = datetime.date.fromtimestamp((JUURI / '.feedit/csmega.tsv').stat().st_mtime).isoformat()
 
 
 def slug(s):
@@ -65,7 +68,7 @@ for r in raaka:
         else {'nimi': 'OBH Nordica', 'url': r['u'], 'napinTeksti': 'Katso tarjous'},
         'valmistajanKuva': None,
         'lahde': r['u'],
-        'haettu': HAETTU,
+        'haettu': HINTA_HAETTU if paras else HAETTU,
     })
 tulos.sort(key=lambda t: t['nimi'])
 ULOS.write_text(json.dumps(tulos, ensure_ascii=False, indent='\t') + '\n', encoding='utf-8')

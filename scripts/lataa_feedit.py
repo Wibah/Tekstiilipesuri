@@ -27,7 +27,6 @@ KAUPAT = {
     'estore': ('1960533616', '2749', '2083764081'),
     'csmega': ('1811255735', '1684', '2137691255'),  # tekstiilipesuri.comin kanava, CS Megastore hyväksyi 2026-12-02
     'proshop': ('1875158453', '2143', PP),
-    'multitronic': ('1930975666', '2468', PP),
     'staypro': ('1263495577', '458', PP),
     'hobbybox': ('1728576333', '1342', PP),
     'virtasenkauppa': ('1637080519', '653', PP),

@@ -55,7 +55,7 @@ const ukk = [
 	},
 	{
 		kysymys: 'Paljonko tekstiilipesurin vuokraus maksaa?',
-		vastaus: `Tarkistamissamme vuokraamoissa Kärcher Puzzi 8/1 maksoi lokakuussa 2026 ${halvin}–${kallein} € vuorokaudelta. Kärcher Center Vantaa vuokraa sitä myös viikonlopuksi 60 eurolla ja viikoksi 150 eurolla.`,
+		vastaus: `Tarkistamissamme vuokraamoissa Kärcher Puzzi 8/1 maksaa ${halvin}–${kallein} € vuorokaudelta (tarkistettu ${paiva(vuokrahinnat.map((v) => v.tarkistettu).sort()[0])}).`,
 	},
 	{
 		kysymys: 'Mistä voi vuokrata Kärcher-tekstiilipesurin?',

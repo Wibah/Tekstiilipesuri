@@ -32,6 +32,17 @@ async function kumppanihinnat(): Promise<{ tuotteet: Record<string, any>; haettu
 		return { tuotteet: {}, haettu: '' };
 	}
 }
+// Hinnat kaupoista, joilla ei ole kumppanifeediä (Prisma, Verkkokauppa.com, OBH Nordica; npm run hae:kauppahinnat,
+// ajetaan viikoittain). Korvaavat merkkidatan käsin kirjatun hinnan ja tarkistuspäivän.
+async function kauppahinnat(): Promise<{ tuotteet: Record<string, any> }> {
+	try {
+		return JSON.parse(await readFile('src/data/kauppahinnat.json', 'utf8'));
+	} catch {
+		return { tuotteet: {} };
+	}
+}
+const kauppahinta = (t: any, k: any) =>
+	k ? { ...t, hinta: k.hinta, hintaEnnenAlennusta: k.hintaEnnenAlennusta, myynnissa: true, vainTuotetiedot: false, haettu: k.haettu } : t;
 const kumppani = (t: any, k: any, haettu: string) =>
 	k && !t.myynnissa
 		? { ...t, hinta: k.hinta, hintaEnnenAlennusta: k.hintaEnnenAlennusta, ostopaikka: k.ostopaikka, myynnissa: true, vainTuotetiedot: false, kumppanikauppa: true, affiliate: Boolean(k.affiliate), haettu }
@@ -63,12 +74,14 @@ const tuotteet = defineCollection({
 		);
 		const a = await affiliate();
 		const kh = await kumppanihinnat();
+		const kauppa = await kauppahinnat();
 		// Käsin lisätyt tuotekuvat: tiedosto src/assets/tuotteet/<tuotteen id>.<pääte>.
 		// Feedin kuva menee edelle, jos tuotteella on sellainen.
 		const kuvat = await readdir('src/assets/tuotteet').catch(() => [] as string[]);
 		const omaKuva = (id: string) => kuvat.find((k) => k.slice(0, k.lastIndexOf('.')) === id) ?? null;
 		return osat
 			.flat()
+			.map((t) => kauppahinta(t, kauppa.tuotteet[t.id]))
 			.map((t) => kumppani(t, kh.tuotteet[t.id], kh.haettu))
 			.map((t) => yhdista(t, a.tuotteet[t.id], a.haettu))
 			.map((t) => ({ ...t, kuva: t.kuva ?? omaKuva(t.id) }));

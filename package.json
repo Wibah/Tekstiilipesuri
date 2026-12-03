@@ -23,6 +23,7 @@
     "hae:tefal": "python3 scripts/muunna_tefal.py",
     "hae:kumppanit": "python3 scripts/hae_karcher_kumppanit.py",
     "hae:karcher-affiliate": "python3 scripts/hae_karcher_affiliate.py",
+    "hae:kauppahinnat": "python3 scripts/hae_kauppahinnat.py",
     "scn:linkit": "python3 scripts/linkkikartta.py",
     "hae:varusteet": "python3 scripts/hae_karcher_varusteet.py"
   },

@@ -21,6 +21,7 @@ tilaan vainTuotetiedot (ei hintaa, nappi vie bissell.de:n tuotesivulle).
 Saksankielinen toimitussisältö ("In der Box") jätetään pois.
 """
 
+import datetime
 import json
 import pathlib
 import re
@@ -31,6 +32,8 @@ JUURI = pathlib.Path(__file__).resolve().parent.parent
 RAAKA = sorted((JUURI / 'data/bissell').glob('bissell-de-*.json'))[-1]
 ULOS = JUURI / 'src/data/tuotteet/bissell.json'
 HAETTU = re.search(r'(\d{4}-\d{2}-\d{2})', RAAKA.name).group(1)
+# Sivulla näkyvä hinnan tarkistuspäivä on feedin latauspäivä, ei teknisten tietojen keruupäivä (2026-12-03).
+HINTA_HAETTU = datetime.date.fromtimestamp((JUURI / '.feedit/csmega.tsv').stat().st_mtime).isoformat()
 def luku(arvo):
     """'2.8 l' → 2.8, '725 ml' → 0.725, '750 W' → 750"""
     if not arvo:
@@ -100,7 +103,7 @@ for r in raaka:
         else {'nimi': 'Bissell.de', 'url': r['u'], 'napinTeksti': 'Katso tuotetiedot'},
         'valmistajanKuva': None,
         'lahde': r['u'],
-        'haettu': HAETTU,
+        'haettu': HINTA_HAETTU if paras else HAETTU,
     })
 tulos.sort(key=lambda t: t['nimi'])
 ULOS.write_text(json.dumps(tulos, ensure_ascii=False, indent='\t') + '\n', encoding='utf-8')

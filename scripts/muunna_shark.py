@@ -10,6 +10,7 @@ ilmoitettu paino 6,53 kg on todennäköisesti pakkauksen paino (PX250EUT samanko
 Kirjoittaa tiedoston src/data/tuotteet/shark.json. Älä muokkaa tulosta käsin.
 """
 
+import datetime
 import json
 import pathlib
 import re
@@ -20,6 +21,8 @@ JUURI = pathlib.Path(__file__).resolve().parent.parent
 RAAKA = sorted((JUURI / 'data/shark').glob('sharkninja-de-*.json'))[-1]
 ULOS = JUURI / 'src/data/tuotteet/shark.json'
 HAETTU = re.search(r'(\d{4}-\d{2}-\d{2})', RAAKA.name).group(1)
+# Sivulla näkyvä hinnan tarkistuspäivä on feedin latauspäivä, ei teknisten tietojen keruupäivä (2026-12-03).
+HINTA_HAETTU = datetime.date.fromtimestamp((JUURI / '.feedit/csmega.tsv').stat().st_mtime).isoformat()
 EI_PAINOA = {'PX200EUT'}
 
 
@@ -62,7 +65,7 @@ for r in raaka:
         'myynnissa': bool(paras), 'vainTuotetiedot': not paras, 'kumppanikauppa': bool(paras), 'affiliate': bool(paras and paras.get('affiliate')),
         'ostopaikka': {'nimi': paras['nimi'], 'url': paras['url'], 'napinTeksti': 'Katso tarjous'} if paras
         else {'nimi': 'SharkNinja', 'url': r['u'], 'napinTeksti': 'Katso tuotetiedot'},
-        'valmistajanKuva': None, 'lahde': r['u'], 'haettu': HAETTU,
+        'valmistajanKuva': None, 'lahde': r['u'], 'haettu': HINTA_HAETTU if paras else HAETTU,
     })
 tulos.sort(key=lambda t: t['nimi'])
 ULOS.write_text(json.dumps(tulos, ensure_ascii=False, indent='\t') + '\n', encoding='utf-8')

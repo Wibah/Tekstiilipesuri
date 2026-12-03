@@ -29,11 +29,15 @@ const t4 = se4.tekniset;
 // Halvimman vuorokausivuokran (Pesurivuokraus.fi 39 €) ja ostohinnan suhde.
 const vuorokausi = Math.min(...vuokrahinnat.flatMap((v) => v.hinnat).filter((h) => /vuorokausi|24 h/.test(h.kesto)).map((h) => h.hinta));
 const kertaa = Math.round(suositus.hinta! / vuorokausi);
+const vuorokausiKallein = Math.max(...vuokrahinnat.flatMap((v) => v.hinnat).filter((h) => /vuorokausi|24 h/.test(h.kesto)).map((h) => h.hinta));
+const v247 = vuokrahinnat.find((v) => v.vuokraamo === 'Vuokraamo 24/7')!;
+// Vanhin vuokraamon tarkistuspäivä, jotta teksti ei väitä tarkistetuksi hintaa, jota ei ole tarkistettu.
+const vuokraTarkistettu = vuokrahinnat.map((v) => v.tarkistettu).sort()[0];
 
 const ukk = [
 	{
 		kysymys: 'Paljonko Kärcher Puzzi 8/1:n vuokraus maksaa?',
-		vastaus: `Tarkistamissamme vuokraamoissa Puzzi 8/1 maksoi lokakuussa 2026 noin 39–45 € vuorokaudelta. Kärcher Center Vantaa vuokraa sitä 60 eurolla perjantaista maanantaihin ja 150 eurolla viikoksi. Vuokraamo 24/7 Raisiossa vuokraa sitä alkaen 25 € neljäksi tunniksi. Vuokraamot ovat taulukossa tällä sivulla.`,
+		vastaus: `Tarkistamissamme vuokraamoissa Puzzi 8/1 maksaa ${vuorokausi}–${vuorokausiKallein} € vuorokaudelta (tarkistettu ${paiva(vuokraTarkistettu)}). Vuokraamo 24/7 Raisiossa vuokraa sitä alkaen ${v247.hinnat[0].hinta} € (${v247.hinnat[0].kesto}). Vuokraamot ovat taulukossa tällä sivulla.`,
 	},
 	{
 		kysymys: 'Mikä ero on Puzzi 8/1:llä ja Puzzi 8/1 Adv:lla?',

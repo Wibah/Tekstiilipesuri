@@ -23,8 +23,9 @@ const patruuna = v('28633030');
 const verhoilu = v('28633590');
 const xxl = v('28633760');
 const tukikahva = v('28633580');
-const kengat = v('28633700');
-const kengat18 = v('28633690');
+// Shoe!Cleanerit puuttuivat Kärcherin feedistä 2026-12-03, joten lause näytetään vain, kun molemmat ovat datassa.
+const kengat = varusteet.find((x) => x.id === '28633700');
+const kengat18 = varusteet.find((x) => x.id === '28633690');
 const haettu = varusteet[0].haettu;
 
 const karcher = (await merkinTuotteet('Kärcher')).filter((t) => !t.ammattilaite);
@@ -93,7 +94,7 @@ const ukk = [
 		<p>SE 2- ja SE 3 -malleille Kärcher.comissa ei ole erillisiä suodattimia lisävarusteena.</p>
 
 		<h2>Kärcher tekstiilipesuri suutin ja suulake</h2>
-		<p>SE 2:n, SE 3 Compactin ja SE 4 Plussan mukana tulee 88 mm:n verhoilusuulake. Lisävarusteena Kärcher myy SE 4-, SE 5- ja SE 6 -malleihin erillisen verhoilusuuttimen ({euroa(verhoilu.hinta)}), jonka työleveys on myös 88 mm. Suuttimessa on läpinäkyvä kansi, josta näkee pesun edistymisen. Kenkien pesuun on Shoe!Cleaner, jota myydään erikseen SE 3 Compactiin, SE 4:ään, SE 5:een ja SE 6:een ({euroa(kengat.hinta)}) sekä akkukäyttöiseen SE 3-18 Compactiin ({euroa(kengat18.hinta)}). Isojen mattojen pesua helpottaa SE 4-, SE 5- ja SE 6 -malleihin sopiva tukikahva ({euroa(tukikahva.hinta)}), jolla lattiasuulaketta voi ohjata kahdella kädellä.</p>
+		<p>SE 2:n, SE 3 Compactin ja SE 4 Plussan mukana tulee 88 mm:n verhoilusuulake. Lisävarusteena Kärcher myy SE 4-, SE 5- ja SE 6 -malleihin erillisen verhoilusuuttimen ({euroa(verhoilu.hinta)}), jonka työleveys on myös 88 mm. Suuttimessa on läpinäkyvä kansi, josta näkee pesun edistymisen. {kengat && kengat18 ? `Kenkien pesuun on Shoe!Cleaner, jota myydään erikseen SE 3 Compactiin, SE 4:ään, SE 5:een ja SE 6:een (${euroa(kengat.hinta)}) sekä akkukäyttöiseen SE 3-18 Compactiin (${euroa(kengat18.hinta)}). ` : ''}Isojen mattojen pesua helpottaa SE 4-, SE 5- ja SE 6 -malleihin sopiva tukikahva ({euroa(tukikahva.hinta)}), jolla lattiasuulaketta voi ohjata kahdella kädellä.</p>
 		<p>Kärcherin ilmoituksen mukaan verhoilusuutin SE (2.885-018.0) sopii vain myynnistä poistuneisiin malleihin, joten se ei sovi nykyisiin SE-malleihin.</p>
 
 		<h3>Kärcher tekstiilipesuri mattosuulake</h3>
