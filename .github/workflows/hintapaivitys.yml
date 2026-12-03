@@ -5,8 +5,11 @@
 name: Hintapäivitys
 
 on:
+  # Maanantaisin klo 11 Suomen aikaa (Villen pyyntö 2026-12-03). GitHubin cron on UTC-aikaa, joten ajoja on kaksi
+  # (8 ja 9 UTC), ja ajastus-työ päästää läpi vain sen, joka osuu Helsingin aikaa klo 11:een (kesä- tai talviaika).
   schedule:
-    - cron: '0 5 * * 1' # maanantaisin klo 5 UTC (7 Suomen talviaikaa)
+    - cron: '0 8 * * 1'
+    - cron: '0 9 * * 1'
   workflow_dispatch:
 
 permissions:
@@ -18,7 +21,22 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  ajastus:
+    runs-on: ubuntu-latest
+    outputs:
+      aja: ${{ steps.kello.outputs.aja }}
+    steps:
+      - id: kello
+        run: |
+          if [ "${{ github.event_name }}" != schedule ] || [ "$(TZ=Europe/Helsinki date +%H)" = 11 ]; then
+            echo aja=true >> "$GITHUB_OUTPUT"
+          else
+            echo aja=false >> "$GITHUB_OUTPUT"
+          fi
+
   paivitys:
+    needs: ajastus
+    if: needs.ajastus.outputs.aja == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
