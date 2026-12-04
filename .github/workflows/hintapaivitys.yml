@@ -91,7 +91,12 @@ jobs:
           HAARA="hinnat/$PVM"
           git config user.name "Ville Hinkkanen"
           git config user.email "ville.hinkkanen@gmail.com" # sama kuin Villen commiteissa, jotta Vercel tekee esikatselun
-          git checkout -b "$HAARA"
+          # Haara tehdään tuoreimman mainin päälle: jos main muuttui ajon aikana (esim. työnkulkutiedosto), vanhaan
+          # pohjaan tehty haara näyttäisi muuttavan työnkulkua, ja GitHub hylkää pushin (2026-12-03).
+          git fetch origin main
+          git stash push --include-untracked -- src/data src/assets/tuotteet
+          git checkout -b "$HAARA" origin/main
+          git stash pop
           git add src/data src/assets/tuotteet
           git commit -m "Weekly price update $PVM" -m "Prices, shops and stock from Kärcher.com, the partner feeds, shop pages and rental pages (.github/workflows/hintapaivitys.yml)."
           git push -f origin "$HAARA"
