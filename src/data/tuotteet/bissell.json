@@ -38,7 +38,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 158.53,
+		"hinta": 172.1,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -51,7 +51,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/multiclean-spot-stain",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-powerwash-compact-pet-4058n",
@@ -145,7 +145,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 559.02,
+		"hinta": 559.07,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -158,7 +158,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/powerwash-hydrosteamtm",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-powerwash-pet-3878n",
@@ -198,7 +198,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 265.32,
+		"hinta": 265.35,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -211,7 +211,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/powerwash-pet",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-proheat-2x-lift-off-2072n",
@@ -306,7 +306,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 373.02,
+		"hinta": 499.77,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -319,7 +319,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/proheat-2x-revolution",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-proheat-revolution-18582",
@@ -411,20 +411,20 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": null,
+		"hinta": 484.28,
 		"hintaEnnenAlennusta": null,
-		"myynnissa": false,
-		"vainTuotetiedot": true,
-		"kumppanikauppa": false,
-		"affiliate": false,
+		"myynnissa": true,
+		"vainTuotetiedot": false,
+		"kumppanikauppa": true,
+		"affiliate": true,
 		"ostopaikka": {
-			"nimi": "Bissell.de",
-			"url": "https://www.bissell.de/produkte/revolutiontm-hydrosteamtm",
-			"napinTeksti": "Katso tuotetiedot"
+			"nimi": "CS Megastore",
+			"url": "https://go.csmegastore.fi/t/t?a=1811255740&as=2137691255&t=2&tk=1&cupa_sku=20835152&fid=1684&url=https://www.csmegastore.fi/i/20835152/bissell-revolution-hydrosteam-3670n-pystysuora-matonpuhdistin",
+			"napinTeksti": "Katso tarjous"
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/revolutiontm-hydrosteamtm",
-		"haettu": "2026-10-11"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-spotclean-auto-pro-select-3730n",
@@ -465,7 +465,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 262.27,
+		"hinta": 262.07,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -478,7 +478,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/spotclean-auto-pro-select",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-spotclean-c5-3861n",
@@ -570,7 +570,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 199.06,
+		"hinta": 258.19,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -583,7 +583,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/spotcleanr-c5-pro",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-spotclean-cordless-3681n",
@@ -622,7 +622,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 181.17,
+		"hinta": 196.85,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -635,7 +635,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/spotcleanr-cordless",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-spotclean-hydrosteam-3689n",
@@ -723,7 +723,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 295.53,
+		"hinta": 290.06,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -736,7 +736,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/spotcleanr-hydrosteamtm-pro",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-spotclean-hydrosteam-select-3697n",
@@ -774,7 +774,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 291.01,
+		"hinta": 305.15,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -787,7 +787,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/spotcleanr-hydrosteamtm-select",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-spotclean-mini-cordless-4065n",
@@ -826,7 +826,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 160.13,
+		"hinta": 155.86,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -834,12 +834,12 @@
 		"affiliate": true,
 		"ostopaikka": {
 			"nimi": "CS Megastore",
-			"url": "https://go.csmegastore.fi/t/t?a=1811255740&as=2137691255&t=2&tk=1&cupa_sku=24778305&fid=1684&url=https://www.csmegastore.fi/i/24778305/bissell-spotclean-mini-4065n-matonpuhdistin-165-w-langaton-18-v-enint%c3%a4%c3%a4n-20-min",
+			"url": "https://go.csmegastore.fi/t/t?a=1811255740&as=2137691255&t=2&tk=1&cupa_sku=24778305&fid=1684&url=https://www.csmegastore.fi/i/24778305/bissell-spotclean-mini-4065n-tekstiilipesuri-165-w-langaton-18-v-enint%c3%a4%c3%a4n-20-min",
 			"napinTeksti": "Katso tarjous"
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/spotclean-4065n",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-spotclean-pet-plus-37241",
@@ -880,7 +880,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 165.79,
+		"hinta": 222.01,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -893,7 +893,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/spotcleantm-pet-plus",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-spotclean-pet-pro-15585",
@@ -934,7 +934,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 274.09,
+		"hinta": 296.11,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -947,7 +947,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/spotclean-pet-pro",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-spotclean-pet-pro-plus-37252",
@@ -988,7 +988,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 245.0,
+		"hinta": 246.61,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -1001,7 +1001,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/spotcleantm-pet-pro-plus",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-spotclean-pet-select-37288",
@@ -1042,7 +1042,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 220.58,
+		"hinta": 220.57,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -1055,7 +1055,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/spotclean-pet-select",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-spotclean-plus-3724n",
@@ -1096,7 +1096,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 184.66,
+		"hinta": 188.13,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -1109,7 +1109,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/spotclean-plus",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-spotclean-pro-1558n",
@@ -1150,7 +1150,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 173.22,
+		"hinta": 192.79,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -1163,7 +1163,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.bissell.de/produkte/spotcleantm-pro",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "bissell-spotclean-proheat-36988",

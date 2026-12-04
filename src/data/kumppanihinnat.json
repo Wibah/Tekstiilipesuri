@@ -1,8 +1,8 @@
 {
-	"haettu": "2026-12-02",
+	"haettu": "2026-12-04",
 	"tuotteet": {
 		"puzzi-8-1-adv": {
-			"hinta": 653.77,
+			"hinta": 653.7,
 			"hintaEnnenAlennusta": null,
 			"ostopaikka": {
 				"nimi": "CS Megastore",
@@ -12,7 +12,7 @@
 			"affiliate": true
 		},
 		"puzzi-9-1-bp-runkomalli": {
-			"hinta": 767.96,
+			"hinta": 876.82,
 			"hintaEnnenAlennusta": null,
 			"ostopaikka": {
 				"nimi": "CS Megastore",
@@ -22,7 +22,7 @@
 			"affiliate": true
 		},
 		"puzzi-9-1-bp-adv-runkomalli": {
-			"hinta": 792.78,
+			"hinta": 822.08,
 			"hintaEnnenAlennusta": null,
 			"ostopaikka": {
 				"nimi": "CS Megastore",
@@ -31,8 +31,18 @@
 			},
 			"affiliate": true
 		},
+		"puzzi-10-1": {
+			"hinta": 1083.3,
+			"hintaEnnenAlennusta": null,
+			"ostopaikka": {
+				"nimi": "CS Megastore",
+				"url": "https://go.csmegastore.fi/t/t?a=1811255740&as=2137691255&t=2&tk=1&cupa_sku=7741906&fid=1684&url=https://www.csmegastore.fi/i/7741906/k%c3%a4rcher-puzzi-10-1-tekstiilipesukone-1250-w-10-l-edition",
+				"napinTeksti": "Katso tarjous"
+			},
+			"affiliate": true
+		},
 		"puzzi-10-2-adv": {
-			"hinta": 1158.99,
+			"hinta": 1107.71,
 			"hintaEnnenAlennusta": null,
 			"ostopaikka": {
 				"nimi": "CS Megastore",
@@ -41,18 +51,8 @@
 			},
 			"affiliate": true
 		},
-		"se-3-compact-home-shoe": {
-			"hinta": 208.33,
-			"hintaEnnenAlennusta": null,
-			"ostopaikka": {
-				"nimi": "Proshop",
-				"url": "https://www.proshop.fi/Tekstiilipesuri/Kaercher-Tekstiilipesuri-Karcher-SE-3-Compact-Home-Shoe-N1-1081-5400/3436603",
-				"napinTeksti": "Katso tarjous"
-			},
-			"affiliate": false
-		},
 		"se-4-plus": {
-			"hinta": 255.96,
+			"hinta": 288.93,
 			"hintaEnnenAlennusta": null,
 			"ostopaikka": {
 				"nimi": "CS Megastore",
@@ -72,7 +72,7 @@
 			"affiliate": false
 		},
 		"se-5-car": {
-			"hinta": 273.65,
+			"hinta": 290.04,
 			"hintaEnnenAlennusta": null,
 			"ostopaikka": {
 				"nimi": "CS Megastore",

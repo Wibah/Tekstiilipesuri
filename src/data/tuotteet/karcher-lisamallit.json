@@ -33,7 +33,7 @@
 			"2 in 1, integroitu paine- ja imuletku"
 		],
 		"ominaisuudet": [],
-		"hinta": 135.14,
+		"hinta": 143.86,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -46,7 +46,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/datasheets/machines/fi_FI/1.081-410.0_PI_fi_FI.pdf",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "se-2-spot-pure",
@@ -77,7 +77,7 @@
 		},
 		"toimitusSisaltaa": [],
 		"ominaisuudet": [],
-		"hinta": 148.64,
+		"hinta": 148.53,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -90,7 +90,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/manuals/html/BTA-5939401-000-04/FI.html",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "se-5",
@@ -132,7 +132,7 @@
 			"2 in 1, integroitu paine- ja imuletku"
 		],
 		"ominaisuudet": [],
-		"hinta": 303.01,
+		"hinta": 316.91,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -145,7 +145,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/datasheets/machines/sv_SE/1.081-230.0_PI_sv_SE.pdf",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "se-3-compact-home-n1",
@@ -182,7 +182,7 @@
 			"2 in 1, integroitu paine- ja imuletku"
 		],
 		"ominaisuudet": [],
-		"hinta": 197.14,
+		"hinta": 216.81,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -195,7 +195,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/datasheets/machines/de_DE/1.081-539.0_PI_de_DE.pdf",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "se-3-18-compact-ilman-akkua",
@@ -234,7 +234,7 @@
 			"Toimii myös märkäkuivaimurina"
 		],
 		"ominaisuudet": [],
-		"hinta": 147.99,
+		"hinta": 157.03,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -247,6 +247,6 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://s1.kaercher-media.com/documents/datasheets/machines/fi_FI/1.081-500.0_PI_fi_FI.pdf",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	}
 ]

@@ -1,5 +1,5 @@
 {
-	"haettu": "2026-12-02",
+	"haettu": "2026-12-04",
 	"kanava": "2137691255",
 	"tuotteet": {
 		"puzzi-2-1-bp": {
@@ -32,24 +32,14 @@
 			"hintaEnnenAlennusta": null,
 			"kuva": null
 		},
-		"puzzi-10-1": {
-			"ostopaikka": {
-				"nimi": "Kärcher.com",
-				"url": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=11001310&fid=2231&url=https://www.karcher.com/fi/professional/mattojen-ja-tekstiilien-puhdistuslaitteet/painehuuhtelukoneet/puzzi-10-1-11001310.html",
-				"napinTeksti": "Siirry kauppaan"
-			},
-			"hinta": 1084.51,
-			"hintaEnnenAlennusta": null,
-			"kuva": null
-		},
 		"se-2-spot-care": {
 			"ostopaikka": {
 				"nimi": "Kärcher.com",
 				"url": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=10814200&fid=2231&url=https://www.karcher.com/fi/home-garden/tekstiilipesurit/se-2-spot-care-10814200.html",
 				"napinTeksti": "Siirry kauppaan"
 			},
-			"hinta": 159,
-			"hintaEnnenAlennusta": null,
+			"hinta": 135.15,
+			"hintaEnnenAlennusta": 159,
 			"kuva": null
 		},
 		"se-3-compact": {
@@ -68,8 +58,8 @@
 				"url": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=10815330&fid=2231&url=https://www.karcher.com/fi/home-garden/tekstiilipesurit/se-3-compact-floor-10815330.html",
 				"napinTeksti": "Siirry kauppaan"
 			},
-			"hinta": 259,
-			"hintaEnnenAlennusta": null,
+			"hinta": 207.2,
+			"hintaEnnenAlennusta": 259,
 			"kuva": null
 		},
 		"se-3-18-compact-akulla": {
@@ -98,8 +88,8 @@
 				"url": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=10812340&fid=2231&url=https://www.karcher.com/fi/home-garden/tekstiilipesurit/se-5-upholstery-10812340.html",
 				"napinTeksti": "Siirry kauppaan"
 			},
-			"hinta": 409,
-			"hintaEnnenAlennusta": null,
+			"hinta": 327.2,
+			"hintaEnnenAlennusta": 409,
 			"kuva": null
 		},
 		"se-6-signature-line": {
@@ -130,7 +120,6 @@
 		"10565300": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=10565300&fid=2231&url=https://www.karcher.com/fi/home-garden/hoeyrypuhdistimet/scv-4-10565300.html",
 		"10649000": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=10649000&fid=2231&url=https://www.karcher.com/fi/professional/painepesurit/kuumavesipesurit/pystymalliset/hds-5-11-u-10649000.html",
 		"10649010": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=10649010&fid=2231&url=https://www.karcher.com/fi/professional/painepesurit/kuumavesipesurit/pystymalliset/hds-5-11-ux-10649010.html",
-		"10649120": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=10649120&fid=2231&url=https://www.karcher.com/fi/professional/painepesurit/kuumavesipesurit/pystymalliset/hds-5-15-u-10649120.html",
 		"10649130": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=10649130&fid=2231&url=https://www.karcher.com/fi/professional/painepesurit/kuumavesipesurit/pystymalliset/hds-5-15-ux-10649130.html",
 		"10719390": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=10719390&fid=2231&url=https://www.karcher.com/fi/professional/painepesurit/kuumavesipesurit/mediumsarja/hds-10-21-4-m-10719390.html",
 		"10811900": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=10811900&fid=2231&url=https://www.karcher.com/fi/home-garden/tekstiilipesurit/se-6-signature-line-10811900.html",
@@ -141,7 +130,6 @@
 		"10815300": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=10815300&fid=2231&url=https://www.karcher.com/fi/home-garden/tekstiilipesurit/se-3-compact-10815300.html",
 		"10815330": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=10815330&fid=2231&url=https://www.karcher.com/fi/home-garden/tekstiilipesurit/se-3-compact-floor-10815330.html",
 		"10923010": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=10923010&fid=2231&url=https://www.karcher.com/fi/professional/hoeyrypuhdistimet-ja-hoeyryimurit/hoeyrypuhdistimet/sg-4-2-classic-10923010.html",
-		"11001310": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=11001310&fid=2231&url=https://www.karcher.com/fi/professional/mattojen-ja-tekstiilien-puhdistuslaitteet/painehuuhtelukoneet/puzzi-10-1-11001310.html",
 		"11002400": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=11002400&fid=2231&url=https://www.karcher.com/fi/professional/mattojen-ja-tekstiilien-puhdistuslaitteet/painehuuhtelukoneet/puzzi-8-1-11002400.html",
 		"11002490": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=11002490&fid=2231&url=https://www.karcher.com/fi/professional/mattojen-ja-tekstiilien-puhdistuslaitteet/painehuuhtelukoneet/puzzi-8-1-go-further-11002490.html",
 		"11017500": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=11017500&fid=2231&url=https://www.karcher.com/fi/professional/mattojen-ja-tekstiilien-puhdistuslaitteet/painehuuhtelukoneet/puzzi-2-1-bp-11017500.html",
@@ -186,6 +174,7 @@
 		"13248000": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=13248000&fid=2231&url=https://www.karcher.com/fi/home-garden/painepesurit/k-5-comfort-premium-13248000.html",
 		"13248070": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=13248070&fid=2231&url=https://www.karcher.com/fi/home-garden/painepesurit/k-5-comfort-premium-car-13248070.html",
 		"13248400": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=13248400&fid=2231&url=https://www.karcher.com/fi/home-garden/painepesurit/k-5-comfort-premium-connect-13248400.html",
+		"13281100": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=13281100&fid=2231&url=https://www.karcher.com/fi/home-garden/matalapainepesurit/akkupainepesurit/khb-6-akkupainepesuri-13281100.html",
 		"13281200": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=13281200&fid=2231&url=https://www.karcher.com/fi/home-garden/matalapainepesurit/akkupainepesurit/oc-handheld-compact-13281200.html",
 		"13281450": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=13281450&fid=2231&url=https://www.karcher.com/fi/home-garden/matalapainepesurit/akkupainepesurit/oc-7-18-handheld-akulla-13281450.html",
 		"13285210": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=13285210&fid=2231&url=https://www.karcher.com/fi/home-garden/matalapainepesurit/akkupainepesurit/oc-6-18-premium-akulla-13285210.html",
@@ -193,7 +182,6 @@
 		"13492500": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=13492500&fid=2231&url=https://www.karcher.com/fi/home-garden/poelynimurit/vcs-5-28-infinity-13492500.html",
 		"13492520": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=13492520&fid=2231&url=https://www.karcher.com/fi/home-garden/poelynimurit/vcs-5-28-infinity-boost-13492520.html",
 		"13492700": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=13492700&fid=2231&url=https://www.karcher.com/fi/home-garden/poelynimurit/vcs-7-28-infinity-signature-line-13492700.html",
-		"13679330": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=13679330&fid=2231&url=https://www.karcher.com/fi/professional/painepesurit/kylmaevesipesurit/mediumsarja/hd-9-18-4-m-st-classic-13679330.html",
 		"13786100": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=13786100&fid=2231&url=https://www.karcher.com/fi/professional/imurit/maerkae-kuivaimurit/ap-sarja/nt-22-1-ap-te-l-13786100.html",
 		"13942740": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=13942740&fid=2231&url=https://www.karcher.com/fi/professional/imurit/poelynimurit/akkukaeyttoeiset-poelynimurit/bvl-5-1-bp-runkomalli-13942740.html",
 		"13943000": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=13943000&fid=2231&url=https://www.karcher.com/fi/professional/imurit/poelynimurit/akkukaeyttoeiset-poelynimurit/bvl-3-1-bp-runkomalli-13943000.html",
@@ -283,7 +271,6 @@
 		"17832130": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=17832130&fid=2231&url=https://www.karcher.com/fi/professional/siivouskoneet/kompaktit-yhdistelmaekoneet/br-30-4-c-adv-17832130.html",
 		"19507020": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=19507020&fid=2231&url=https://www.karcher.com/fi/home-garden/painepesurit/k-5-classic-home-19507020.html",
 		"19507060": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=19507060&fid=2231&url=https://www.karcher.com/fi/home-garden/painepesurit/k-5-classic-car-home-19507060.html",
-		"20420220": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=20420220&fid=2231&url=https://www.karcher.com/fi/varuste/akku-battery-power-36-60-20420220.html",
 		"20550060": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=20550060&fid=2231&url=https://www.karcher.com/fi/varuste/mikrokuiturullasetti-keltainen-20550060.html",
 		"20550210": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=20550210&fid=2231&url=https://www.karcher.com/fi/varuste/mikrokuiturullasetti-kivilattioille-20550210.html",
 		"22691310": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=22691310&fid=2231&url=https://www.karcher.com/fi/varuste/rvm-4-accessories-set-22691310.html",
@@ -432,6 +419,7 @@
 		"28633350": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=28633350&fid=2231&url=https://www.karcher.com/fi/varuste/tehoharjasetti-28633350.html",
 		"28633360": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=28633360&fid=2231&url=https://www.karcher.com/fi/varuste/comfort-ikkunasuutin-28633360.html",
 		"28633370": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=28633370&fid=2231&url=https://www.karcher.com/fi/varuste/easyfix-lattiasuutinsetti-28633370.html",
+		"28633390": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=28633390&fid=2231&url=https://www.karcher.com/fi/varuste/easyfix-yleisliinasetti-lattiasuuttimeen-28633390.html",
 		"28633410": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=28633410&fid=2231&url=https://www.karcher.com/fi/varuste/easyfix-monitoimiliinasetti-lattiapinnoille-28633410.html",
 		"28633420": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=28633420&fid=2231&url=https://www.karcher.com/fi/varuste/easyfix-lattialiinasetti-karkea-28633420.html",
 		"28633430": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=28633430&fid=2231&url=https://www.karcher.com/fi/varuste/liinasetti-nivellettyyn-kaesisuuttimeen-28633430.html",
@@ -439,7 +427,6 @@
 		"28633450": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=28633450&fid=2231&url=https://www.karcher.com/fi/varuste/liinasetti-isoon-kohdeharjaan-28633450.html",
 		"28633460": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=28633460&fid=2231&url=https://www.karcher.com/fi/varuste/easyfix-liinasetti-28633460.html",
 		"28633550": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=28633550&fid=2231&url=https://www.karcher.com/fi/varuste/poelypussi-wd-4-6-renovation-28633550.html",
-		"28633560": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=28633560&fid=2231&url=https://www.karcher.com/fi/varuste/suulakesetti-28633560.html",
 		"28633580": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=28633580&fid=2231&url=https://www.karcher.com/fi/varuste/tukikahva-28633580.html",
 		"28633590": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=28633590&fid=2231&url=https://www.karcher.com/fi/varuste/verhoilusuutin-28633590.html",
 		"28633600": "https://to.karcher.com/t/t?a=1855383371&as=2137691255&t=2&tk=1&cupa_sku=28633600&fid=2231&url=https://www.karcher.com/fi/varuste/rakosuulake-28633600.html",
