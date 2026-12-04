@@ -35,7 +35,7 @@
 		"ominaisuudet": [
 			"Itsepuhdistus (autoclean-lisäosa)"
 		],
-		"hinta": 142.3,
+		"hinta": 158.68,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -48,7 +48,7 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.obhnordica.fi/tefal/tefal-shop/imurit-ja-siivous/spot-cleaners/clean-it-compact",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	},
 	{
 		"id": "tefal-clean-it-hot-cold-iz7021f0",
@@ -144,7 +144,7 @@
 			"Auto-clean-itsepuhdistus",
 			"Johdon säilytystila"
 		],
-		"hinta": 175.42,
+		"hinta": 180.48,
 		"hintaEnnenAlennusta": null,
 		"myynnissa": true,
 		"vainTuotetiedot": false,
@@ -157,6 +157,6 @@
 		},
 		"valmistajanKuva": null,
 		"lahde": "https://www.obhnordica.fi/tefal/tefal-shop/imurit-ja-siivous/spot-cleaners/clean-it-spot-cleaner",
-		"haettu": "2026-12-02"
+		"haettu": "2026-12-04"
 	}
 ]

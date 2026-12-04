@@ -11,7 +11,7 @@
 		],
 		"lisat": "Pesuaineen voi ostaa varauksen yhteydessä.",
 		"lahde": "https://pesurivuokraus.fi/",
-		"tarkistettu": "2026-12-03"
+		"tarkistettu": "2026-12-04"
 	},
 	{
 		"vuokraamo": "Kärcher Center Vantaa",
@@ -40,6 +40,6 @@
 		],
 		"lisat": "Lopullinen hinta näkyy varauskalenterissa.",
 		"lahde": "https://vuokraamo247.fi/",
-		"tarkistettu": "2026-12-03"
+		"tarkistettu": "2026-12-04"
 	}
 ]
