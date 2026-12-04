@@ -417,7 +417,7 @@ footer { margin-top: 5rem; padding: 3rem 2rem 1.5rem 2rem; border-top: 1px solid
 .kar { margin: 2rem 0; }
 .kar-otsikko { border-bottom: 2px solid var(--vari-viiva-vaalea); margin: 2.5rem 0 1rem; padding-bottom: 0.5rem; }
 .kar-runko { position: relative; }
-.kar-nuoli { position: absolute; top: calc(1.25rem + 75px); transform: translateY(-50%); z-index: 2; display: flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; padding: 0; border-radius: 50%; border: 0; background: var(--vari-korostus); color: #fff; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); cursor: pointer; transition: opacity 0.2s, background 0.2s; }
+.kar-nuoli { position: absolute; top: calc(50% - 0.5rem); transform: translateY(-50%); z-index: 2; display: flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; padding: 0; border-radius: 50%; border: 0; background: var(--vari-korostus); color: #fff; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); cursor: pointer; transition: opacity 0.2s, background 0.2s; }
 .kar-nuoli svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .kar-nuoli-vasen { left: -0.9rem; }
 .kar-nuoli-oikea { right: -0.9rem; }
@@ -441,7 +441,8 @@ footer { margin-top: 5rem; padding: 3rem 2rem 1.5rem 2rem; border-top: 1px solid
 @media (max-width: 960px) { .kar-rata { grid-auto-columns: calc((100% - 1rem) / 2); } }
 @media (max-width: 560px) {
 	.kar-rata { grid-auto-columns: 80%; }
-	.kar-nuoli { width: 2.4rem; height: 2.4rem; }
+	/* Puhelimessa nuolet kuvan korkeudella, jottei vasen nuoli peitä kortin tekstiä. */
+	.kar-nuoli { width: 2.4rem; height: 2.4rem; top: calc(1.25rem + 75px); }
 	.kar-nuoli-vasen { left: -0.5rem; }
 	.kar-nuoli-oikea { right: -0.5rem; }
 }
