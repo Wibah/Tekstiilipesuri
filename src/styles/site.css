@@ -242,7 +242,8 @@ td:first-child { font-weight: 600; color: var(--vari-teksti-2); }
 .kl-nappi:hover { background: var(--vari-korostus-tumma); }
 .kl-nappi:focus-visible { outline: 3px solid #f2c200; outline-offset: 2px; }
 
-.tp-taulu { width: 100%; overflow-x: auto; }
+.tp-taulu { position: relative; width: 100%; overflow-x: auto; } /* relative: piilotettu otsikko (.tp-piilo) pysyy vierityslaatikon sisällä */
+.tp-versiot th small { font-size: 0.8rem; }
 .tp-taulu table { box-shadow: none; }
 .tp-spec th { background: var(--vari-tausta); color: var(--vari-teksti-3); font-weight: 500; width: 50%; }
 .tp-spec td { font-weight: 700; color: var(--vari-teksti); font-variant-numeric: tabular-nums; }
