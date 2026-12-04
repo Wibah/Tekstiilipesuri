@@ -32,6 +32,8 @@ const ta = akku.tekniset;
 const tah = akkuHome.tekniset;
 const t4 = se4.tekniset;
 const floorLisa = suositus.hinta! - perus.hinta!;
+// Hintajärjestys vaihtelee viikoittain (Floor oli 2026-12-04 perusversiota halvempi), joten vertailu muodostetaan hinnoista.
+const floorEro = floorLisa > 0 ? `${euroa(floorLisa)} enemmän kuin perusversio` : floorLisa < 0 ? `${euroa(-floorLisa)} vähemmän kuin perusversio` : 'saman verran kuin perusversio';
 const rm519 = (await getEntry('pesuaineet', 'rm-519-tekstiilien-puhdistusaine-62960310'))!.data;
 // "n. 12 (2,5 Ah)" → "12"
 const minuutit = (s: string | null) => s?.match(/\d+/)?.[0] ?? '–';
@@ -39,7 +41,7 @@ const minuutit = (s: string | null) => s?.match(/\d+/)?.[0] ?? '–';
 const ukk = [
 	{
 		kysymys: 'Mikä ero on Kärcher SE 3 Compactilla ja SE 3 Compact Floorilla?',
-		vastaus: `Laite on sama: ${luku(t.tehoW!)} W, ${luku(t.puhdasvesiL!)} litran puhdasvesisäiliö ja ${luku(t.painoKg!)} kg. Floor-versiossa on lisäksi 2-in-1-tekstiilisuutin XXL ja kaksi 0,5 metrin jatkoputkea, joten mattoa voi pestä seisaaltaan. Kärcher.comissa Floor maksaa ${euroa(floorLisa)} enemmän kuin perusversio.`,
+		vastaus: `Laite on sama: ${luku(t.tehoW!)} W, ${luku(t.puhdasvesiL!)} litran puhdasvesisäiliö ja ${luku(t.painoKg!)} kg. Floor-versiossa on lisäksi 2-in-1-tekstiilisuutin XXL ja kaksi 0,5 metrin jatkoputkea, joten mattoa voi pestä seisaaltaan. Kärcher.comissa Floor maksaa ${floorEro}.`,
 	},
 	{
 		kysymys: 'Mikä on Kärcher SE 3 Compact Home Floor?',
@@ -68,7 +70,7 @@ const ukk = [
 		<TuoteSchema tuote={suositus} />
 		<TuoteHero tuote={suositus} otsikko="Kärcher SE 3 Compact -tekstiilipesuri – Home, Floor ja SE 3-18" merkinta="Suosituksemme">
 			<p>Kärcher SE 3 Compact on Kärcherin kompakti tekstiilipesuri sohvan, nojatuolin, patjan ja auton penkkien pesuun. Laite ruiskuttaa veden ja pesuaineen kankaaseen ja imee sen heti takaisin. Puhdasvesisäiliö on {luku(t.puhdasvesiL!)} litraa, likavesisäiliö {luku(t.likavesiL!)} litraa, ja laite painaa {luku(t.painoKg!)} kg.</p>
-			<p>Suosittelemme Floor-versiota. Sen lattiasuulakkeella pesee myös pienen maton, ja hintaero perusversioon on {euroa(floorLisa)}.</p>
+			<p>Suosittelemme Floor-versiota. Sen lattiasuulakkeella pesee myös pienen maton, {floorLisa > 0 ? `ja hintaero perusversioon on ${euroa(floorLisa)}` : 'eikä se nyt maksa perusversiota enempää'}.</p>
 		</TuoteHero>
 
 		<h2>Kenelle SE 3 Compact sopii?</h2>
@@ -96,7 +98,7 @@ const ukk = [
 		<p>SE 3 Compactia myydään useana verkkovirtaversiona ja akkuversiona (SE 3-18). Verkkovirtaversioissa on sama {luku(t.tehoW!)} watin moottori ja samat säiliöt, ja ne eroavat toisistaan vain mukana tulevien suulakkeiden ja pesuaineen osalta. Home Shoe -versiossa on mukana Shoe!Cleaner kenkien pesuun ja litra luonnollista RM 519N -pesuainetta, ja se maksaa {kauppa(homeShoe)} {euroa(homeShoe.hinta!)}. Kaupoissa myydään myös SE 3 Compact Home N1:tä ({homeN1.tuotenumero}), jonka mukana tulee perusversion suulakkeiden lisäksi litra RM 519N -pesuainetta. Se maksaa {kauppa(homeN1)} {euroa(homeN1.hinta!)}. Osa kaupoista myy perusversiota {perus.tuotenumero} nimellä SE 3 Compact Home, joten tarkista versio tuotenumerosta.</p>
 
 		<h3>Kärcher SE 3 Compact Floor eli Home Floor</h3>
-		<p>SE 3 Compact Floor ({suositus.tuotenumero}) on suosittelemamme versio. Kaupat myyvät sitä myös nimellä SE 3 Compact Home Floor. Floorin mukana tulevat perusversion suulakkeiden lisäksi 2-in-1 XXL -tekstiilisuutin ja kaksi 0,5 metrin jatkoputkea, joten mattoa voi pestä seisaaltaan. Floor maksaa {kauppa(suositus)} {euroa(suositus.hinta!)}, eli {euroa(floorLisa)} enemmän kuin perusversio.</p>
+		<p>SE 3 Compact Floor ({suositus.tuotenumero}) on suosittelemamme versio. Kaupat myyvät sitä myös nimellä SE 3 Compact Home Floor. Floorin mukana tulevat perusversion suulakkeiden lisäksi 2-in-1 XXL -tekstiilisuutin ja kaksi 0,5 metrin jatkoputkea, joten mattoa voi pestä seisaaltaan. Floor maksaa {kauppa(suositus)} {euroa(suositus.hinta!)}, eli {floorEro}.</p>
 
 		<h3>Kärcher SE 3-18 Compact – akkuversio</h3>
 		<p>Akkuversio SE 3-18 painaa {luku(ta.painoKg!)} kg ja sen teho on {luku(ta.tehoW!)} W. Kärcher.comin kumpaankin akkuversioon kuuluvat akku ja laturi. SE 3-18 Compact Home akulla maksaa {euroa(akkuHome.hinta!)} ja SE 3-18 Compact akulla {euroa(akku.hinta!)}. {akkuHome.hinta! <= akku.hinta! ? (akkuHome.hinta! < akku.hinta! ? 'Home-versiossa on suurempi 5,0 Ah:n akku ja pikalaturi, ja se on nyt halvempi, joten valitse Home.' : 'Home-versiossa on suurempi 5,0 Ah:n akku ja pikalaturi samaan hintaan, joten valitse Home.') : `Home-versiossa on suurempi 5,0 Ah:n akku ja pikalaturi ${euroa(akkuHome.hinta! - akku.hinta!)} kalliimmalla.`} Jos sinulla on jo Kärcherin 18 voltin akku, SE 3-18 Compact ilman akkua maksaa {kauppa(ilmanAkkua)} {euroa(ilmanAkkua.hinta!)}.</p>

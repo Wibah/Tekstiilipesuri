@@ -99,7 +99,7 @@ const ukk = [
 	},
 	{
 		kysymys: 'Mikä on paras edullinen tekstiilipesuri?',
-		vastaus: `Useimpiin koteihin paras edullinen tekstiilipesuri on <a href="${mallisivut['SE 3']}">Kärcher SE 3 Compactin perusversio</a> (${euroa(se3perus.hinta!)}). Se pesee sohvan, tuolit ja auton penkit, ja siinä on itsepuhdistus. Lattiasuulakkeen saa Floor-versiossa (${euroa(se3.hinta!)}). Halvempi SE 2 Spot Care (${euroa(se2.hinta!)}) sopii vain tuoreisiin tahroihin, koska sen puhdasvesisäiliö on ${luku(se2.tekniset.puhdasvesiL!)} litraa.`,
+		vastaus: `${se3.hinta! <= se3perus.hinta! ? `Useimpiin koteihin paras edullinen tekstiilipesuri on <a href="${mallisivut['SE 3']}">Kärcher SE 3 Compact Floor</a> (${euroa(se3.hinta!)}). Se pesee sohvan, tuolit ja auton penkit, siinä on itsepuhdistus, ja lattiasuulakkeella pesee myös pienen maton. Se maksaa nyt ${se3.hinta! < se3perus.hinta! ? 'vähemmän kuin' : 'saman verran kuin'} perusversio (${euroa(se3perus.hinta!)}).` : `Useimpiin koteihin paras edullinen tekstiilipesuri on <a href="${mallisivut['SE 3']}">Kärcher SE 3 Compactin perusversio</a> (${euroa(se3perus.hinta!)}). Se pesee sohvan, tuolit ja auton penkit, ja siinä on itsepuhdistus. Lattiasuulakkeen saa Floor-versiossa (${euroa(se3.hinta!)}).`} Halvempi SE 2 Spot Care (${euroa(se2.hinta!)}) sopii vain tuoreisiin tahroihin, koska sen puhdasvesisäiliö on ${luku(se2.tekniset.puhdasvesiL!)} litraa.`,
 	},
 	{
 		kysymys: 'Mikä on tarpeeksi tehokas tekstiilipesuri minun käyttööni?',
