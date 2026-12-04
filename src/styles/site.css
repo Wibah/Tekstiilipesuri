@@ -415,12 +415,14 @@ footer { margin-top: 5rem; padding: 3rem 2rem 1.5rem 2rem; border-top: 1px solid
 
 /* --- TUOTEKARUSELLI (Tuotekaruselli.astro) --- */
 .kar { margin: 2rem 0; }
-.kar-otsikko { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; border-bottom: 2px solid var(--vari-viiva-vaalea); margin: 2.5rem 0 1rem; padding-bottom: 0.5rem; }
-.kar-otsikko h2 { margin: 0; border: 0; padding: 0; }
-.kar-nuolet { display: flex; gap: 0.4rem; flex-shrink: 0; }
-.kar-nuoli { width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid var(--vari-viiva); background: var(--vari-pinta); color: var(--vari-korostus-tumma); font-size: 1.5rem; line-height: 1; cursor: pointer; }
-.kar-nuoli:hover:not(:disabled) { background: var(--vari-korostus); border-color: var(--vari-korostus); color: #fff; }
-.kar-nuoli:disabled { opacity: 0.35; cursor: default; }
+.kar-otsikko { border-bottom: 2px solid var(--vari-viiva-vaalea); margin: 2.5rem 0 1rem; padding-bottom: 0.5rem; }
+.kar-runko { position: relative; }
+.kar-nuoli { position: absolute; top: calc(1.25rem + 75px); transform: translateY(-50%); z-index: 2; display: flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; padding: 0; border-radius: 50%; border: 0; background: var(--vari-korostus); color: #fff; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); cursor: pointer; transition: opacity 0.2s, background 0.2s; }
+.kar-nuoli svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.kar-nuoli-vasen { left: -0.9rem; }
+.kar-nuoli-oikea { right: -0.9rem; }
+.kar-nuoli:hover:not(:disabled) { background: var(--vari-korostus-tumma); }
+.kar-nuoli:disabled { opacity: 0; pointer-events: none; }
 .kar-nuoli:focus-visible, .kar-rata:focus-visible { outline: 3px solid #f2c200; outline-offset: 2px; }
 .kar-rata { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 2rem) / 3); gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding: 0.25rem 0.1rem 1rem; scrollbar-width: thin; }
 .kar-kortti { scroll-snap-align: start; display: flex; flex-direction: column; background: var(--vari-pinta); border: 1px solid var(--vari-viiva); border-radius: 12px; padding: 1rem; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04); }
@@ -439,5 +441,7 @@ footer { margin-top: 5rem; padding: 3rem 2rem 1.5rem 2rem; border-top: 1px solid
 @media (max-width: 960px) { .kar-rata { grid-auto-columns: calc((100% - 1rem) / 2); } }
 @media (max-width: 560px) {
 	.kar-rata { grid-auto-columns: 80%; }
-	.kar-nuolet { display: none; }
+	.kar-nuoli { width: 2.4rem; height: 2.4rem; }
+	.kar-nuoli-vasen { left: -0.5rem; }
+	.kar-nuoli-oikea { right: -0.5rem; }
 }

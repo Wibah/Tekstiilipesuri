@@ -1,8 +1,8 @@
 ---
 // Vaakasuunnassa vieritettävä tuotekorttikaruselli (Villen pyyntö 2026-12-03, ensimmäisenä sohvan pesu -sivulla).
 // Kortissa ovat kuva, merkintä, malli, lyhyt kuvaus, säiliöt ja paino, hinta sekä osto- ja tietonappi samoin
-// teksteinä ja rel-attribuutein kuin Korttirivissä. Vieritys: puhelimessa pyyhkäisy (scroll-snap), muuten myös
-// nuolinapit. Mallit ilman hintaa jätetään pois, koska kortit näytetään vain ostettavista malleista.
+// teksteinä ja rel-attribuutein kuin Korttirivissä. Vieritys: pyyhkäisy (scroll-snap) ja radan
+// vasemmassa ja oikeassa reunassa näkyvät nuolinapit, jotta karuselli erottuu (Villen pyyntö 2026-12-03). Mallit ilman hintaa jätetään pois, koska kortit näytetään vain ostettavista malleista.
 import { Image } from 'astro:assets';
 import { euroa, luku, sailiot, ostonappi, type Tuote } from '../../lib/tuotteet';
 
@@ -39,13 +39,10 @@ const kortit = kohteet
 	});
 ---
 <section class="kar" aria-labelledby={id}>
-	<div class="kar-otsikko">
-		<h2 id={id}>{otsikko}</h2>
-		<div class="kar-nuolet">
-			<button type="button" class="kar-nuoli" data-suunta="-1" aria-label="Edelliset tuotteet">‹</button>
-			<button type="button" class="kar-nuoli" data-suunta="1" aria-label="Seuraavat tuotteet">›</button>
-		</div>
-	</div>
+	<h2 id={id} class="kar-otsikko">{otsikko}</h2>
+	<div class="kar-runko">
+	<button type="button" class="kar-nuoli kar-nuoli-vasen" data-suunta="-1" disabled aria-label="Edelliset tuotteet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
+	<button type="button" class="kar-nuoli kar-nuoli-oikea" data-suunta="1" aria-label="Seuraavat tuotteet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
 	<div class="kar-rata" tabindex="0" role="region" aria-label={otsikko}>
 		{kortit.map((k) => (
 			<article class="kar-kortti">
@@ -66,6 +63,7 @@ const kortit = kohteet
 				</div>
 			</article>
 		))}
+	</div>
 	</div>
 </section>
 
