@@ -59,7 +59,7 @@ const kortit = kohteet
 				</p>
 				<div class="kar-napit">
 					<a href={k.tuote.ostopaikka.url} target="_blank" rel={k.rel} class="mk-osta">{ostonappi(k.tuote)}</a>
-					{k.linkki && <a href={k.linkki} class="mk-tiedot" aria-label={`Katso tiedot ja hinta: ${k.nimi}`}>Katso tiedot ja hinta</a>}
+					{k.linkki && <a href={k.linkki} class="mk-tiedot" aria-label={`Arvostelu: ${k.nimi}`}>Arvostelu</a>}
 				</div>
 			</article>
 		))}
